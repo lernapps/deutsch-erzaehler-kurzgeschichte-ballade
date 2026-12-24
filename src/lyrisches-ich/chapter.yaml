@@ -2,3 +2,8 @@
 title: Das lyrische Ich
 summary: Auch im Gedicht steht jemand, der spricht.
 pages: [wer-spricht, sprechsituation]
+selfAssessment:
+  pages:
+    - exercises:
+        - /lyrisches-ich/wer-spricht/#sortieren
+        - /lyrisches-ich/wer-spricht/#kaktus

@@ -2,3 +2,11 @@
 title: Die Ballade
 summary: Erzählen, dichten und spielen in einem.
 pages: [das-brauchst-du, merkmale, erlkoenig, john-maynard]
+selfAssessment:
+  pages:
+    - exercises:
+        - /ballade/merkmale/#sortieren
+        - /ballade/merkmale/#nur-reim
+    - exercises:
+        - /ballade/erlkoenig/#sortieren
+        - /ballade/erlkoenig/#figurenkarte

@@ -2,3 +2,13 @@
 title: Erzählform
 summary: Ich oder er? Innen oder außen? Die Kamera bekommt ihre Regler.
 pages: [ich-oder-er, kamera]
+selfAssessment:
+  pages:
+    - exercises:
+        - /erzaehlform/ich-oder-er/#sortieren
+        - /erzaehlform/ich-oder-er/#erzaehler-kamera
+        - /erzaehlform/ich-oder-er/#ich-und-autorin
+    - exercises:
+        - /erzaehlform/kamera/#erzaehler-kamera
+        - /erzaehlform/kamera/#erzaehler-kamera-2
+        - /erzaehlform/kamera/#welche-kamera

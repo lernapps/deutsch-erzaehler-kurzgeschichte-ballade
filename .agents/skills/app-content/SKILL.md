@@ -83,3 +83,5 @@ Die Kamera-Zeichnung in der Komponente schmückt nur. Sonst Tabellen; keine frem
 - Auswahl nie mit „✓“ markieren, sondern mit Rahmen und ➜.
 - Keine verschachtelten „ “ in zitierten Karten: innen ‚ ‘.
 - Beispiele aus Übungen nicht in Fragen oder Erklärungen vorwegnehmen.
+
+Selbsteinschätzung: jedes Kapitel hat in `chapter.yaml` ein `selfAssessment`. Bei neuen Seiten 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.

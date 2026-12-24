@@ -2,3 +2,11 @@
 title: Die Kurzgeschichte
 summary: Mittenrein, wenige Figuren, ein Wendepunkt und ein offenes Ende.
 pages: [das-brauchst-du, merkmale, aufbau, das-brot]
+selfAssessment:
+  pages:
+    - exercises:
+        - /kurzgeschichte/merkmale/#steckbrief
+        - /kurzgeschichte/merkmale/#steckbrief-2
+    - exercises:
+        - /kurzgeschichte/aufbau/#erzaehlkurve
+        - /kurzgeschichte/aufbau/#handlungstreppe
