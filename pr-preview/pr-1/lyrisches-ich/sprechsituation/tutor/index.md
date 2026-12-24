@@ -81,7 +81,7 @@ Interaktiv: Der du von dem Himmel bist, Alles Leid und Schmerzen stillest, Den, 
 
 ### Aufgabe brunnen-fragen
 
-- Aufgabe: Denk an „Der römische Brunnen“. Zu wem spricht die Stimme dort, und wann?
+- Aufgabe: In Meyers „Der römische Brunnen“ beschreibt eine Stimme, wie das Wasser von Schale zu Schale fließt. Ein „du“ und eine Uhrzeit kommen nicht vor. Zu wem spricht die Stimme dort, und wann?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zu niemandem Bestimmten, und wann, bleibt offen. – Richtig: Es gibt kein „du“ und keine Zeitangabe. Auch das ist eine Antwort.
@@ -130,7 +130,7 @@ Interaktiv: Der du von dem Himmel bist, Alles Leid und Schmerzen stillest, Den, 
 
 ### Aufgabe neues-gedicht
 
-- Aufgabe: Ein Gedicht, das du noch nicht kennst: „Der Stuhl am Fenster steht noch da, die Tasse ist schon lange kalt. Ich zähle jeden Schritt im Flur, doch vor der Tür macht keiner Halt.“ Schreib zwei Dinge auf, die im Gedicht **stehen**, und zwei, die du nur **vermutest**. Begründe eine Vermutung mit einem Vers.
+- Aufgabe: Ein Gedicht, das du noch nicht kennst: „Der Stuhl am Fenster steht noch da,\ die Tasse ist schon lange kalt.\ Ich zähle jeden Schritt im Flur,\ doch vor der Tür macht keiner Halt.“ Schreib zwei Dinge auf, die im Gedicht **stehen**, und zwei, die du nur **vermutest**. Begründe eine Vermutung mit einem Vers.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Zwei Aussagen stehen wörtlich im Gedicht. Quelle: [/lyrisches-ich/wer-spricht/#regel](../../../lyrisches-ich/wer-spricht/#regel)

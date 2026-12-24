@@ -80,10 +80,10 @@ Interaktiv: Dreimal war der Kater Mimo durch den Regen gelaufen, immer am falsch
 - Aufgabe: Worin unterscheidet sich die Stimmung der Ankunft am stärksten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im „Koffer“ ist alles gedämpft, beim Kater wird laut gefreut und geschimpft. – Richtig: Schweigen und Zucker dort, Ruf, Lachen und Weinen hier.
+  - ✓ Im „Koffer“ ist alles gedämpft, beim Kater wird laut gerufen, gelacht und geweint und geschimpft. – Richtig: Schweigen und Zucker dort, Ruf, Lachen und Weinen hier.
   - ✗ Im „Koffer“ wird gestritten, beim Kater bleibt alles stumm. – Umgekehrt. Die Schwester schreit nicht, Frau Berg ruft sehr wohl.
   - ✗ Beide Ankünfte sind genau gleich erzählt. – Vergleiche, wie laut und wie ausführlich die Figuren reagieren.
-- Lösung: Im „Koffer“ ist alles gedämpft, beim Kater wird laut gefreut und geschimpft.
+- Lösung: Im „Koffer“ ist alles gedämpft, beim Kater wird laut gerufen, gelacht und geweint und geschimpft.
 - Erklärung: Dasselbe Motiv kann ganz verschieden klingen.
 - Link: [../?via=tutor#unterschied](../?via=tutor#unterschied)
 

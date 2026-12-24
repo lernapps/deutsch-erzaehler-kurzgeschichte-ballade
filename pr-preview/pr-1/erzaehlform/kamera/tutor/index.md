@@ -73,7 +73,7 @@ erzählt von innen.
 
 Interaktiv: Die Szene „Der letzte Bus“ in mehreren Fassungen, zum Beispiel von innen: „Ich schämte mich.“ Von außen steht nur da, was man sieht: das Mädchen zieht das Handy aus der Tasche.
 
-Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann zurück auf innen und den Abstand auf fern: Jetzt erzählt die Stimme einen ganzen Winter auf einmal.
+Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann zurück auf innen und den Abstand auf fern (von außen und fern gibt es diese Szene nicht): Jetzt erzählt die Stimme einen ganzen Winter auf einmal.
 
 ### Was die Regler bewirken
 

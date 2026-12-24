@@ -76,7 +76,7 @@ Interaktiv: Aufsteigt der Strahl und fallend gießt Er voll der Marmorschale Run
 - Aufgabe: Ein Gedicht beginnt: „Ich bin ein Kaktus und sammle Regen.“ Wer ist „ich“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Dichterin, die in einem Bild von sich selbst erzählt – Vielleicht meint sie auch etwas Eigenes, aber das steht nicht da. Sprechen tut die Stimme im Gedicht.
+  - ✗ Die Dichterin selbst, so wie sie im Alltag ist – Im Alltag ist sie kein Kaktus. Sprechen tut die Stimme, die sie erfunden hat.
   - ✓ Eine Sprechstimme, die die Dichterin erfunden hat – Richtig: Das Ich im Gedicht darf alles sein.
   - ✗ Ein echter Kaktus, denn so steht es da – Gedichte dürfen alles sprechen lassen. Der Kaktus ist die Stimme, aber erfunden.
 - Lösung: Eine Sprechstimme, die die Dichterin erfunden hat

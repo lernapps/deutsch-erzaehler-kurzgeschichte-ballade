@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ich-Erzähler und Er-/Sie-Erzähler unterscheiden und ihre Wirkung beschreiben.
 
-### Zwei Sätze, eine Szene
+### Drei Sätze, eine Szene
 
 - Aufgabe `wer-erzaehlt` (unten)
 

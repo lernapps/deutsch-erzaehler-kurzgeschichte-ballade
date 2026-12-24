@@ -67,7 +67,7 @@ Interaktiv: John Maynard! „Wer ist John Maynard?“ „John Maynard war unser 
 Derselbe Augenblick:
 - Fassung | Wortlaut
 - Erzählung | Der Steuermann hielt das Steuer fest, obwohl der Rauch ihn kaum atmen ließ. Er wusste, dass der Strand die einzige Hoffnung war.
-- Ballade | „Noch da, John Maynard?“ Und Antwort schallt’s / Mit ersterbender Stimme: „Ja, Herr, ich halt’s“
+- Ballade | „„Noch da, John Maynard?““ Und Antwort schallt’s / Mit ersterbender Stimme: „Ja, Herr, ich halt’s“
 
 - Aufgabe `ballade-vergleichen` (unten)
 
@@ -141,19 +141,19 @@ Derselbe Augenblick:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ohne sie ginge nur die Information verloren, wie weit Buffalo ist. – Die Zeilen nennen Minuten, nicht Meilen, und sie kehren wieder. Das hat eine Wirkung.
   - ✓ Ohne sie fehlte der Takt der ablaufenden Zeit, der die Spannung steigert. – Richtig: Die kleiner werdende Zahl drängt zum Höhepunkt.
-  - ✗ Die Ballade wird dadurch zu einem Bericht. – Ein Bericht zählt nicht so feierlich mit. Die Wiederholung ist ein Mittel der Ballade.
+  - ✗ Ohne sie wäre die Ballade keine Ballade mehr, sondern ein Gespräch. – Erzählung und Verse blieben. Es fehlte aber die Wirkung der wiederkehrenden Zeile.
 - Lösung: Ohne sie fehlte der Takt der ablaufenden Zeit, der die Spannung steigert.
 - Erklärung: Wiederholungen mit kleinen Änderungen bauen Spannung auf.
 - Link: [../?via=tutor#countdown](../?via=tutor#countdown)
 
 ### Aufgabe ende-zuerst
 
-- Aufgabe: Schon die erste Strophe verrät, dass John Maynard das Schiff gerettet hat und gestorben ist. Was bewirkt das?
+- Aufgabe: Schon der Anfang verrät, dass John Maynard das Schiff gerettet hat und gestorben ist. Was bewirkt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Spannung ist weg, deshalb ist die Strophe ein Fehler. – Die Spannung verschiebt sich: Du fragst nicht ob, sondern wie.
   - ✓ Du liest mit der Frage, wie er das geschafft hat, und ahnst bei jeder Minute, was es kostet. – Richtig: Wissen macht die Minuten noch schwerer.
-  - ✗ Du erfährst dadurch, was er beim Steuern denkt. – Gedanken nennt die erste Strophe nicht.
+  - ✗ Du erfährst dadurch, was er beim Steuern denkt. – Gedanken nennt der Anfang nicht.
 - Lösung: Du liest mit der Frage, wie er das geschafft hat, und ahnst bei jeder Minute, was es kostet.
 - Erklärung: Ein vorweggenommenes Ende lenkt den Blick auf das Wie.
 - Link: [../?via=tutor#ende-zuerst](../?via=tutor#ende-zuerst)
