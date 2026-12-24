@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "John Maynard: Ballade und Bericht"
+description: Fontanes „John Maynard“ lesen, die Handlung ordnen und mit einer Erzählung vergleichen.
+competencies: [ballade]
+scope: |
+  „John Maynard“: Handlung in Stufen, Höhepunkt, Vergleich mit einer Erzählung über dasselbe Geschehen.
+blocks:
+  - type: section
+    id: text
+    title: Der Text
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du **die Handlung einer Ballade ordnen** und erklären, was die Ballade anders kann als
+          eine Erzählung.
+      - type: vue-component
+        component: TextReader
+        props:
+          id: john-maynard
+          name: John Maynard
+          categories:
+            - { id: rede, name: Rede }
+            - { id: zeit, name: Zeitangabe }
+            - { id: frage, name: Frage }
+          text: { file: john-maynard }
+          credit: { file: john-maynard, as: credit }
+        nojs: { file: john-maynard }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: Handlungstreppe
+        props:
+          modus: ordnen
+          geschichten: { data: handlungen }
+          auswahl: maynard
+          hoehepunktMarkieren: true
+          texte:
+            aufgabe: "Ordne die Schritte aus „{titel}“ von unten nach oben. Markiere dann den Höhepunkt."
+            stufe: "Stufe {n} von {von}: {name}"
+            ablegen: hier ablegen
+            vorrat: Schritte
+            hoch: hoch
+            runter: runter
+            hoehepunkt: Höhepunkt
+            fuss: Angaben
+            ort: Ort
+            zeit: Zeit
+            bitteWaehlen: bitte wählen
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            lehre: Lehre
+            gelegt: Schritt gelegt.
+            zurueck: Schritt zurückgelegt.
+            falschFolge: "„{schritt}“ liegt noch falsch. {grund}"
+            falschHoehepunkt: "„{schritt}“ ist nicht der Höhepunkt. {grund}"
+            falschFuss: "{was} stimmt noch nicht."
+            falschLehre: "{lehre}: {grund}"
+            unbeantwortet: Lege alle Schritte und markiere den Höhepunkt.
+        examples:
+          accepted: [{ answer: { "folge": ["a", "b", "c", "d", "e", "f"], "hoehepunkt": "d" }, seed: 1 }]
+          rejected: [{ answer: { "folge": ["b", "a", "c", "d", "e", "f"], "hoehepunkt": "d" }, seed: 1 }]
+      - type: single-choice
+        id: countdown
+        text: "In mehreren Strophen heißt es „Und noch … Minuten bis Buffalo“. Was bewirkt das?"
+        options:
+          - text: Du erfährst, wie das Schiff heißt.
+            correct: false
+            info: Den Namen erfährst du schon vorher, „Schwalbe“. Die Zeile nennt Minuten.
+          - text: Die Zeit läuft ab, die Spannung steigt.
+            correct: true
+            info: "Richtig: Die kleiner werdende Zahl drängt zum Höhepunkt."
+          - text: Die Ballade wird dadurch zu einem Bericht.
+            correct: false
+            info: Ein Bericht zählt nicht so feierlich mit. Die Wiederholung ist ein Mittel der Ballade.
+        explanation: Wiederholungen mit kleinen Änderungen bauen Spannung auf.
+  - type: section
+    id: vergleich
+    title: Ballade und Erzählung
+    blocks:
+      - type: table
+        caption: Derselbe Augenblick
+        header: ["Fassung", "Wortlaut"]
+        rows:
+          - [
+              "Erzählung",
+              "Der Steuermann hielt das Steuer fest, obwohl der Rauch ihn kaum atmen ließ. Er wusste, dass der Strand die einzige Hoffnung war.",
+            ]
+          - [
+              "Ballade",
+              "„„Noch da, John Maynard?““ Und Antwort schallt’s / Mit ersterbender Stimme: „Ja, Herr, ich halt’s“",
+            ]
+      - type: open-task
+        id: ballade-vergleichen
+        task: |
+          Was kann die Ballade an dieser Stelle, was die Erzählung nicht so kann? Nenne zwei Dinge und belege sie mit
+          Versen aus „John Maynard“.
+        points:
+          - { text: "Du nennst zwei Unterschiede.", source: /ballade/merkmale/#regel }
+          - { text: "Zu beiden gibt es einen Vers als Beleg.", source: /ballade/john-maynard/#text }
+          - { text: "Du erklärst, was der Unterschied beim Lesen bewirkt.", source: /ballade/john-maynard/#vergleich }
+        solution: |
+          Zum Beispiel:
+
+          1. Die Ballade lässt die Figuren direkt sprechen: „„Noch da, John Maynard?““ So hörst du die Angst und den Mut.
+          2. Sie reimt und zählt die Minuten: „Und noch zehn Minuten bis Buffalo.“ Der Rhythmus treibt voran wie ein Takt.
+
+          Die Erzählung erklärt dagegen ruhig, was der Steuermann weiß.
+        hint: Achte auf die wörtliche Rede und auf die wiederkehrende Zeile.

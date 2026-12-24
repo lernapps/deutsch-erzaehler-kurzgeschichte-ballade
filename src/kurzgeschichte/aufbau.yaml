@@ -99,6 +99,7 @@ blocks:
         props:
           modus: ordnen
           geschichten: { data: handlungen }
+          auswahl: bank
           hoehepunktMarkieren: true
           texte:
             aufgabe: "Ordne die Schritte aus „{titel}“ von unten nach oben. Markiere dann den Wendepunkt."

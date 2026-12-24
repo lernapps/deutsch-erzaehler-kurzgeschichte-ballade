@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Erlkönig: Stimmen in der Nacht"
+description: Goethes „Erlkönig“ lesen und die Stimmen der Ballade unterscheiden.
+competencies: [ballade]
+scope: |
+  „Erlkönig“: Rede und Gegenrede von Vater, Sohn und Erlkönig, die Erzählstimme, die Figur Erlkönig.
+blocks:
+  - type: section
+    id: text
+    title: Der Text
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du **sagen, wer in einer Ballade spricht**, und zeigen, was daran erzählt und was gespielt wirkt.
+      - type: vue-component
+        component: TextReader
+        props:
+          id: erlkoenig
+          name: Erlkönig
+          categories:
+            - { id: vater, name: Vater }
+            - { id: sohn, name: Sohn }
+            - { id: koenig, name: Erlkönig }
+          text: { file: erlkoenig }
+          credit: { file: erlkoenig, as: credit }
+        nojs: { file: erlkoenig }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: sprecher
+          anzahl: 6
+          texte:
+            karte: Wer spricht diese Zeile?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Karte an: „{karte}“. „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: Ordne jede Zeile zu.
+            grenzfall: Gut gelöst. Diese Zeilen waren knifflig
+        examples:
+          accepted:
+            [
+              {
+                answer:
+                  {
+                    "va1": "vater",
+                    "er2": "erzaehler",
+                    "ko2": "koenig",
+                    "ko1": "koenig",
+                    "so2": "sohn",
+                    "er3": "erzaehler",
+                  },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer:
+                  {
+                    "va1": "erzaehler",
+                    "er2": "erzaehler",
+                    "ko2": "koenig",
+                    "ko1": "koenig",
+                    "so2": "sohn",
+                    "er3": "erzaehler",
+                  },
+                seed: 1,
+              },
+            ]
+      - type: vue-component
+        component: Figurenkarte
+        props:
+          modus: felder
+          figuren: { data: figuren }
+          anzahl: 4
+          texte:
+            aufgabe: "Lege die Textstellen auf die Felder der Figurenkarte von {name}."
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Was kann man sehen?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Wie steht sie zu anderen?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "{feld}, {n} Stellen"
+            gelegt: Stelle gelegt.
+            zurueck: Stelle zurückgelegt.
+            falschFeld: "„{stelle}“ passt dort nicht. {grund}"
+            falschEigenschaft: "{handlung}: „{wort}“ passt nicht. {grund}"
+            unbeantwortet: Lege zuerst alle Stellen.
+        examples:
+          accepted:
+            [{ answer: { "k2": "eigenschaften", "k1": "aussehen", "k6": "beziehungen", "k5": "wuensche" }, seed: 1 }]
+          rejected: [{ answer: { "k2": "aussehen", "k1": "aussehen", "k6": "beziehungen", "k5": "wuensche" }, seed: 1 }]
+      - type: single-choice
+        id: ende
+        text: Der Vater sagt mehrmals, es sei nur Nebel oder Wind. Was zeigt das Ende darüber?
+        options:
+          - text: Der Vater hat recht, das Kind ist gesund am Hof.
+            correct: false
+            info: Lies den letzten Vers. Er sagt etwas anderes.
+          - text: Die Ballade lässt offen, ob das Kind den Erlkönig wirklich sah, aber das Kind stirbt.
+            correct: true
+            info: "Richtig: Der Vater erklärt alles natürlich, trotzdem endet es mit dem Tod. Ob es den Erlkönig gibt, bleibt offen."
+          - text: Der Erlkönig erklärt am Schluss, dass alles ein Traum war.
+            correct: false
+            info: Der Erlkönig sagt am Ende nichts davon. Die letzten Verse gehören der Erzählstimme.
+        explanation: Die Spannung entsteht, weil Vater und Sohn verschiedene Dinge wahrnehmen.

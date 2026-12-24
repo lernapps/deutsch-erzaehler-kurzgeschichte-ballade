@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Drei in einem
+description: Merkmale der Ballade nennen.
+competencies: [ballade]
+scope: |
+  Die Ballade verbindet Erzählen (Handlung), Gedicht (Vers, Strophe, Reim) und Drama (Rede und Gegenrede).
+blocks:
+  - type: section
+    id: einstieg
+    title: Was ist das für ein Text?
+    blocks:
+      - type: single-choice
+        id: drei-dinge
+        text: "„‚Wer ist da?‘ – ‚Ich! Lass mich ein, der Regen rinnt, ich bin allein.‘ Sie schob den Riegel nicht zurück.“ Was steckt alles darin?"
+        options:
+          - text: Nur ein Gespräch, wie im Theater
+            correct: false
+            info: Am Ende wird auch erzählt, was sie tut, und die Zeilen reimen sich.
+          - text: Ein Gespräch, eine Handlung und Reime
+            correct: true
+            info: "Richtig: „ein“ und „allein“ reimen sich, zwei sprechen, und etwas geschieht."
+          - text: Nur eine Erzählung in Sätzen
+            correct: false
+            info: Erzählt wird auch, aber die Rede und die Reime gehören ebenso dazu.
+        explanation: Diese Mischung ist typisch für Balladen.
+  - type: section
+    id: regel
+    title: Erzählen, dichten, spielen
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du **die Merkmale einer Ballade nennen** und zeigen, wie sie drei Dinge verbindet.
+      - type: table
+        caption: Was die Ballade verbindet
+        header: ["Feld", "Zeichen"]
+        rows:
+          - ["erzählend", "Handlung mit Höhepunkt"]
+          - ["lyrisch", "Verse, Strophen, oft Reime"]
+          - ["dramatisch", "Rede und Gegenrede"]
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Es reimt sich, also ist es eine Ballade.“
+
+              Falsch: Auch ein Liebesgedicht reimt sich. Erst zusammen mit Handlung und Rede wird daraus eine Ballade.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: ballade
+          anzahl: 6
+          texte:
+            aufgabe: "Welches Feld der {gattung} zeigt jede Textstelle? Tippe eine Karte und dann ein Feld an."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "Frag dich: Wird erzählt, spricht eine Figur, oder ist es die Gedichtform? Schau auf {signal}: {grund}"
+            falschGattung: "{karte} liegt nicht richtig: {unterschied}"
+            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
+            weitere: "Insgesamt liegen {n} Karten noch falsch."
+        examples:
+          accepted:
+            [
+              {
+                answer:
+                  {
+                    "ba-e2": "erzaehlend",
+                    "ba-d1": "dramatisch",
+                    "ba-d2": "dramatisch",
+                    "ba-e3": "erzaehlend",
+                    "ba-d3": "dramatisch",
+                    "ba-l2": "lyrisch",
+                  },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer:
+                  {
+                    "ba-e2": "lyrisch",
+                    "ba-d1": "dramatisch",
+                    "ba-d2": "dramatisch",
+                    "ba-e3": "erzaehlend",
+                    "ba-d3": "dramatisch",
+                    "ba-l2": "lyrisch",
+                  },
+                seed: 1,
+              },
+            ]
+      - type: single-choice
+        id: nur-reim
+        text: "Ein Gedicht beschreibt in vier gereimten Versen eine Wiese. Niemand handelt, niemand spricht. Ist es eine Ballade?"
+        options:
+          - text: Ja, denn es reimt sich.
+            correct: false
+            info: Reime haben viele Gedichte. Die Ballade braucht außerdem eine Handlung und oft Rede.
+          - text: Nein, es fehlen Handlung und Rede.
+            correct: true
+            info: "Richtig: Die Form allein reicht nicht."
+          - text: Ja, denn eine Wiese kommt in Balladen vor.
+            correct: false
+            info: Ein Ort sagt nichts über die Gattung.
+        explanation: Alle drei Seiten zusammen machen die Ballade aus.
+      - type: open-task
+        id: eigene-ballade
+        task: |
+          Schreib vier Verse, in denen alle drei Felder vorkommen: Etwas geschieht, jemand spricht, und zwei Verse reimen
+          sich. Sag danach, wo du welches Feld findest.
+        points:
+          - { text: "Es geschieht etwas.", source: /ballade/merkmale/#regel }
+          - { text: "Eine Figur spricht in wörtlicher Rede.", source: /ballade/merkmale/#regel }
+          - { text: "Mindestens zwei Verse reimen sich.", source: /ballade/merkmale/#regel }
+        solution: |
+          Zum Beispiel:
+
+          „Am Morgen fiel der erste Schnee,
+          da rief der Knecht: ‚Das Eis am See!‘
+          Er lief und zog den Jungen raus,
+          und trug ihn nass nach Haus.“
+
+          Erzählend: Der Knecht rettet. Dramatisch: Er ruft. Lyrisch: Schnee/See, raus/Haus.
+        hint: Beginne mit einem Ruf, dann erzähle, was die Figur tut.

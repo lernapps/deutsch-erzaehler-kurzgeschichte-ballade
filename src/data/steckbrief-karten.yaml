@@ -216,3 +216,85 @@
         },
       ],
   }
+- {
+    "id": "ba-e1",
+    "text": "Am Abend zog der Sturm herauf, und die Fischer ruderten hinaus, um das Boot zu holen.",
+    "zeigt":
+      [
+        {
+          "gattung": "ballade",
+          "merkmal": "erzaehlend",
+          "grund": "„zog … herauf“ und „ruderten hinaus“: Es geschieht etwas, Schritt für Schritt.",
+        },
+      ],
+  }
+- {
+    "id": "ba-e2",
+    "text": "Sie gingen drei Tage, dann sahen sie die Stadt brennen.",
+    "zeigt":
+      [
+        {
+          "gattung": "ballade",
+          "merkmal": "erzaehlend",
+          "grund": "„Sie gingen … dann sahen sie“: Eine Handlung läuft ab.",
+        },
+      ],
+  }
+- {
+    "id": "ba-e3",
+    "text": "Zuletzt stand nur noch einer auf der Mauer.",
+    "zeigt":
+      [{ "gattung": "ballade", "merkmal": "erzaehlend", "grund": "„Zuletzt“ zeigt den Ausgang einer Handlung." }],
+  }
+- {
+    "id": "ba-l1",
+    "text": "Die Glocke klang, die Welle sang, die Nacht war lang.",
+    "zeigt":
+      [
+        {
+          "gattung": "ballade",
+          "merkmal": "lyrisch",
+          "grund": "„klang“, „sang“, „lang“ reimen sich: Das ist die Sprache eines Gedichts.",
+        },
+      ],
+  }
+- {
+    "id": "ba-l2",
+    "text": "Jede Strophe hat vier Verse, und die Zeilen reimen sich paarweise.",
+    "zeigt":
+      [{ "gattung": "ballade", "merkmal": "lyrisch", "grund": "Strophe, Vers und Reim sind Zeichen der Gedichtform." }],
+  }
+- {
+    "id": "ba-l3",
+    "text": "Und horch, und horch, und horch im Moor.",
+    "zeigt":
+      [
+        {
+          "gattung": "ballade",
+          "merkmal": "lyrisch",
+          "grund": "Die Wiederholung „und horch“ gibt einen Rhythmus wie im Lied.",
+        },
+      ],
+  }
+- {
+    "id": "ba-d1",
+    "text": "„Halt an!“, rief der Wächter. „Ich halte nicht!“",
+    "zeigt":
+      [
+        {
+          "gattung": "ballade",
+          "merkmal": "dramatisch",
+          "grund": "„Halt an!“ und die Antwort „Ich halte nicht!“: Rede und Gegenrede.",
+        },
+      ],
+  }
+- {
+    "id": "ba-d2",
+    "text": "„Wer klopft?“ – „Ich bin’s, mach auf!“ – „Nein, niemals!“",
+    "zeigt": [{ "gattung": "ballade", "merkmal": "dramatisch", "grund": "Frage und Antwort wie auf einer Bühne." }],
+  }
+- {
+    "id": "ba-d3",
+    "text": "„Gib mir den Ring!“ – „Du bekommst ihn nie.“",
+    "zeigt": [{ "gattung": "ballade", "merkmal": "dramatisch", "grund": "Zwei Stimmen stoßen direkt aufeinander." }],
+  }

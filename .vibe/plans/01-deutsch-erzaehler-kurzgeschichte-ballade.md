@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 3 }
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: deutsch-erzaehler-kurzgeschichte-ballade, first version
@@ -181,8 +181,8 @@ Weiteres Kapitel: neuer Ordner in src/, in app.yaml und chapter.yaml eintragen, 
 - [x] Kapitel 2 zweite Seite: Sicht, Abstand und Wirkung mit der Kamera
 - [x] Kapitel 3 Kurzgeschichte: Steckbrief, Kurve, Treppe, Das Brot mit Markierübung und offener Aufgabe
 - [x] Kapitel 4 Motive: Steckbrief Motive, zwei Geschichten vergleichen
-- [ ] Kapitel 5 Ballade: Steckbrief, Erlkönig (Figurenkarte, Treppe), John Maynard
-- [ ] Kapitel 6 Lyrisches Ich: Sortieren, Sprechsituation, offene Aufgabe
+- [x] Kapitel 5 Ballade: Steckbrief, Erlkönig (Figurenkarte, Treppe), John Maynard
+- [x] Kapitel 6 Lyrisches Ich: Sortieren, Sprechsituation, offene Aufgabe
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

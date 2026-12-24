@@ -25,3 +25,38 @@
       }
   hoehepunkt: d
   hoehepunktFrage: "An welcher Stelle merkst du, dass sie sich beide etwas Falsches gedacht haben?"
+- id: maynard
+  titel: John Maynard
+  schritte:
+    - {
+        id: a,
+        text: "Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See.",
+        grund: "Am Anfang ist noch alles gut: Erst danach kommt das Feuer.",
+      }
+    - {
+        id: b,
+        text: "Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff.",
+        grund: "Das Feuer bricht erst aus, als alle noch froh sind.",
+      }
+    - {
+        id: c,
+        text: "Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet.",
+        grund: "Der Befehl kommt, weil das Feuer schon brennt.",
+      }
+    - {
+        id: d,
+        text: "Maynard jagt das Schiff in die Brandung bis an den Strand.",
+        grund: "Er führt den Befehl aus, nachdem er ihn bekommen hat.",
+      }
+    - {
+        id: e,
+        text: "Alle sind gerettet, nur einer fehlt.",
+        grund: "Das zeigt sich erst, wenn das Schiff geborsten ist.",
+      }
+    - {
+        id: f,
+        text: "Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift.",
+        grund: "Die Ehrung kommt ganz am Ende, nach dem Tod.",
+      }
+  hoehepunkt: d
+  hoehepunktFrage: "Wo entscheidet sich, ob alle gerettet werden?"

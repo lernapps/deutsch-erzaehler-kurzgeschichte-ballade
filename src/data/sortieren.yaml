@@ -212,3 +212,137 @@
         text: "Über dem Text in der Zeitschrift steht klein: „Erzählung“.",
         hinweis: "Welches Wort nennt die Textsorte?",
       }
+- id: sprecher
+  auftrag: Wer spricht diese Zeile im „Erlkönig“?
+  faecher:
+    - { id: vater, name: Der Vater }
+    - { id: sohn, name: Der Sohn }
+    - { id: koenig, name: Der Erlkönig }
+    - { id: erzaehler, name: Die Erzählstimme }
+  karten:
+    - {
+        "id": "so1",
+        "fach": "sohn",
+        "text": "Siehst, Vater, du den Erlkönig nicht?",
+        "hinweis": "Wer spricht den Vater direkt an?",
+      }
+    - {
+        "id": "so2",
+        "fach": "sohn",
+        "text": "Mein Vater, mein Vater, und hörest du nicht, was Erlenkönig mir leise verspricht?",
+        "hinweis": "Wer sagt „Mein Vater“?",
+      }
+    - {
+        "id": "so3",
+        "fach": "sohn",
+        "text": "Mein Vater, mein Vater, jetzt fasst er mich an!",
+        "hinweis": "Wer fühlt sich angegriffen?",
+      }
+    - {
+        "id": "va1",
+        "fach": "vater",
+        "text": "Mein Sohn, es ist ein Nebelstreif.",
+        "hinweis": "Wer beruhigt mit einer Erklärung aus der Natur?",
+      }
+    - {
+        "id": "va2",
+        "fach": "vater",
+        "text": "Sei ruhig, bleibe ruhig, mein Kind; in dürren Blättern säuselt der Wind.",
+        "hinweis": "Wer will ein Kind beruhigen?",
+      }
+    - {
+        "id": "va3",
+        "fach": "vater",
+        "text": "Es scheinen die alten Weiden so grau.",
+        "hinweis": "Wer erklärt, was der andere zu sehen glaubt?",
+      }
+    - {
+        "id": "ko1",
+        "fach": "koenig",
+        "text": "Du liebes Kind, komm, geh mit mir!",
+        "hinweis": "Wer lockt mit sich zu gehen?",
+      }
+    - {
+        "id": "ko2",
+        "fach": "koenig",
+        "text": "Willst, feiner Knabe, du mit mir gehn?",
+        "hinweis": "Wer spricht das Kind als „Knabe“ an?",
+      }
+    - {
+        "id": "ko3",
+        "fach": "koenig",
+        "text": "Ich liebe dich, mich reizt deine schöne Gestalt.",
+        "hinweis": "Wer begehrt das Kind?",
+      }
+    - {
+        "id": "er1",
+        "fach": "erzaehler",
+        "text": "Wer reitet so spät durch Nacht und Wind?",
+        "hinweis": "Spricht hier eine Figur oder eine Stimme, die von außen berichtet?",
+        "grenzfall": "ist eine Frage der Erzählstimme, obwohl sie wie Rede klingt: Sie stellt die Szene vor.",
+      }
+    - {
+        "id": "er2",
+        "fach": "erzaehler",
+        "text": "In seinen Armen das Kind war tot.",
+        "hinweis": "Wer berichtet, wie es ausgeht?",
+      }
+    - {
+        "id": "er3",
+        "fach": "erzaehler",
+        "text": "Dem Vater grauset’s; er reitet geschwind.",
+        "hinweis": "Wird hier über den Vater berichtet, oder spricht er selbst?",
+        "grenzfall": "gehört zur Erzählstimme: Sie berichtet über den Vater in der dritten Person.",
+      }
+- id: lyrisch
+  auftrag: Gehört die Aussage zum Dichter oder zum lyrischen Ich?
+  faecher:
+    - { id: dichter, name: Dichterin oder Dichter }
+    - { id: ich, name: lyrisches Ich }
+  karten:
+    - {
+        id: ly1,
+        fach: dichter,
+        text: "Hat das Gedicht in einem Buch drucken lassen.",
+        hinweis: "Wer kann ein Buch drucken lassen?",
+      }
+    - {
+        id: ly2,
+        fach: dichter,
+        text: "Hat sich für Reime am Ende der Verse entschieden.",
+        hinweis: "Wer entscheidet über die Form?",
+        grenzfall: "gehört zum Dichter: Die Form wählt, wer schreibt, auch wenn die Stimme im Gedicht spricht.",
+      }
+    - { id: ly3, fach: dichter, text: "Lebte von 1749 bis 1832.", hinweis: "Wer hat ein Leben in unserer Welt?" }
+    - {
+        id: ly4,
+        fach: dichter,
+        text: "Hat mit 30 Jahren ein Mädchen sprechen lassen, obwohl er ein Mann war.",
+        hinweis: "Wer lässt hier wen sprechen?",
+        grenzfall: "gehört zum Dichter: Er ist es, der die Stimme erfindet.",
+      }
+    - {
+        id: ly5,
+        fach: ich,
+        text: "Sitzt im Regen auf einem Kaktus und wartet auf den Frühling.",
+        hinweis: "Kommt das in unserer Welt oder nur im Gedicht vor?",
+      }
+    - {
+        id: ly6,
+        fach: ich,
+        text: "Bittet in Vers 5 bis 8 um Ruhe für die eigene Brust.",
+        hinweis: "Wer spricht in den Versen „ich“?",
+      }
+    - {
+        id: ly7,
+        fach: ich,
+        text: "Sagt: „Ich bin des Treibens müde.“",
+        hinweis: "Wer spricht innerhalb des Gedichts?",
+        grenzfall: "gehört zum lyrischen Ich: Die Stimme im Gedicht sagt es, ob der Dichter selbst müde war, steht da nicht.",
+      }
+    - {
+        id: ly8,
+        fach: ich,
+        text: "Friert unter dem Sternenhimmel und spricht den Mond mit „du“ an.",
+        hinweis: "Wer steht da und redet?",
+      }

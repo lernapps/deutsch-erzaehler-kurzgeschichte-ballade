@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Sprechsituation
+description: Die Sprechsituation eines Gedichts beschreiben.
+competencies: [lyrisches-ich]
+scope: |
+  Sprechsituation: Wer spricht, zu wem, wo und wann, in welcher Lage und Stimmung; mit Versen belegen.
+blocks:
+  - type: section
+    id: regel
+    title: Fünf Fragen
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du **die Sprechsituation eines Gedichts beschreiben**.
+      - type: table
+        caption: Fünf Fragen an ein Gedicht
+        header: ["Frage", "Du suchst"]
+        rows:
+          - ["Wer?", "die Sprechstimme"]
+          - ["Zu wem?", "ein „du“, ein Name, eine Anrede"]
+          - ["Wo und wann?", "Ort und Zeit"]
+          - ["Was?", "die Lage der Stimme"]
+          - ["Wie?", "die Stimmung"]
+      - type: example
+        title: Nicht alles steht da
+        blocks:
+          - type: text
+            text: |
+              Manchmal verrät ein Gedicht nicht, wo oder wann. Schreib dann „bleibt offen“, statt etwas zu erfinden.
+  - type: section
+    id: gedicht
+    title: Ein Gedicht
+    blocks:
+      - type: vue-component
+        component: TextReader
+        props:
+          id: wandrers-nachtlied
+          name: Wandrers Nachtlied
+          categories:
+            - { id: anrede, name: Anrede }
+            - { id: stimmung, name: Stimmung }
+          text: { file: wandrers-nachtlied }
+          credit: { file: wandrers-nachtlied, as: credit }
+        nojs: { file: wandrers-nachtlied }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: zu-wem
+        text: Zu wem spricht die Stimme in „Wandrers Nachtlied“?
+        options:
+          - text: Zum Wanderer, der das Lied hören soll
+            correct: false
+            info: Der Wanderer steht im Titel. Lies die Anrede „du“ und die letzten beiden Verse.
+          - text: Zum Frieden, den sie herbeiruft
+            correct: true
+            info: "Richtig: „Süßer Friede, komm“ ist die Anrede."
+          - text: Zu den Lesern des Gedichts
+            correct: false
+            info: Die Leser werden nicht angeredet, es gibt aber ein bestimmtes „du“.
+        explanation: Die Anrede zeigt, an wen sich die Stimme wendet.
+      - type: single-choice
+        id: stimmung
+        text: Welche Stimmung passt am besten, und welcher Vers belegt sie?
+        options:
+          - text: "Fröhlich, belegt mit „Doppelt mit Erquickung füllest“"
+            correct: false
+            info: Die Erquickung ist eine Bitte, keine Freude, die schon da ist.
+          - text: "Gelangweilt, belegt mit „Der du von dem Himmel bist“"
+            correct: false
+            info: Dieser Vers ist nur die Anrede und sagt nichts über Langeweile.
+          - text: "Müde und sehnsüchtig, belegt mit „Ach ich bin des Treibens müde!“"
+            correct: true
+            info: "Richtig: Die Stimme ist müde und ruft nach Ruhe."
+        explanation: Ein Vers als Beleg macht die Deutung nachprüfbar.
+      - type: open-task
+        id: sprechsituation-beschreiben
+        task: |
+          Beschreibe in zwei bis drei Sätzen die Sprechsituation von „Wandrers Nachtlied“: Wer spricht, zu wem, in welcher
+          Lage und Stimmung? Belege mit mindestens einem Vers.
+        points:
+          - { text: "Du sprichst vom lyrischen Ich, nicht vom Dichter.", source: /lyrisches-ich/wer-spricht/#regel }
+          - { text: "Anrede, Lage und Stimmung sind genannt.", source: /lyrisches-ich/sprechsituation/#regel }
+          - { text: "Ein Vers belegt deine Aussage.", source: /lyrisches-ich/sprechsituation/#gedicht }
+        solution: |
+          Das lyrische Ich wendet sich an den Frieden („Süßer Friede, / Komm, ach komm in meine Brust!“). Es fühlt sich
+          unruhig und müde („Ach ich bin des Treibens müde!“) und sehnt sich nach Ruhe. Wann und wo es spricht, bleibt
+          offen.
+        hint: Beginne mit „Das lyrische Ich …“ und suche zuerst den Vers, der sagt, wie es sich fühlt.
