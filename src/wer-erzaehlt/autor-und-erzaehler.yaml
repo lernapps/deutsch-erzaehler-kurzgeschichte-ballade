@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wer hat es geschrieben, wer erzählt?
+description: Autorin oder Autor und Erzählstimme unterscheiden.
+competencies: [erzaehler-und-autor]
+scope: |
+  Autorin oder Autor lebt in unserer Welt und erfindet; die Erzählstimme gehört zur erzählten Welt. Auch ein „Ich“ ist nicht die Autorin.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Satz, zwei Personen
+    blocks:
+      - type: single-choice
+        id: kuehlschrank
+        text: "Die Erzählung von Ute Sommer, geboren 1975, beginnt: „Ich bin Kalle, ich bin elf, und mein Kühlschrank redet nur dienstags.“ Was stimmt?"
+        options:
+          - text: Ute Sommer hat einen Kühlschrank, der dienstags redet.
+            correct: false
+            info: Sie hat den Kühlschrank nur erfunden. In unserer Welt redet keiner.
+          - text: Ute Sommer lässt eine Figur namens Kalle erzählen.
+            correct: true
+            info: "Richtig: Kalle gehört zur Geschichte, Ute Sommer hat ihn erdacht."
+          - text: Ute Sommer war als Kind ein Junge namens Kalle.
+            correct: false
+            info: Das steht nirgends. Die Stimme im Text ist eine erfundene Figur.
+        explanation: Wer „ich“ sagt, gehört zur erzählten Welt.
+  - type: section
+    id: regel
+    title: Die Kamera und ihr Bauherr
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du **Autorin oder Autor und Erzählstimme auseinanderhalten**.
+
+          Stell dir eine Kamera vor, die **in der erzählten Welt** steht. Sie zeigt dir alles, was du liest.
+          Sie heißt **Erzählerin**, **Erzähler** oder **Erzählstimme**.
+
+          **Autorin** oder **Autor** ist der Mensch, der die Kamera gebaut und die Welt erfunden hat. Er oder sie lebt in unserer
+          Welt und steht draußen.
+      - type: note
+        title: Die Probe
+        blocks:
+          - type: text
+            text: |
+              Frage: Lebt diese Person in unserer Welt, oder lebt sie nur in der Geschichte? Nur ein Mensch in unserer Welt kann
+              ein Buch schreiben, ein Honorar bekommen und in der Bücherei vorlesen.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Die Autorin hat Angst im dunklen Wald.“
+
+              Falsch gedacht: Angst hat die Figur, die erzählt. Die Autorin saß vielleicht mit Tee am Küchentisch, als sie
+              den Satz schrieb.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: autor
+          anzahl: 6
+          texte:
+            karte: Zu wem gehört der Satz?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Karte an: „{karte}“. „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: Ordne jeden Satz zu.
+            grenzfall: Gut gelöst. Diese Sätze waren knifflig
+        examples:
+          accepted:
+            [
+              {
+                answer: { "a3": "autor", "a2": "autor", "a4": "autor", "a6": "autor", "a9": "stimme", "a10": "stimme" },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer:
+                  { "a3": "stimme", "a2": "autor", "a4": "autor", "a6": "autor", "a9": "stimme", "a10": "stimme" },
+                seed: 1,
+              },
+            ]
+      - type: single-choice
+        id: alte-stimme
+        text: "Der Autor ist 14 und schreibt: „Seit ich im Altenheim wohne, schmeckt mir der Tee nicht mehr.“ Wie kann das sein?"
+        options:
+          - text: Der Autor wohnt selbst heimlich in einem Altenheim.
+            correct: false
+            info: Das verrät der Satz nicht. Er gehört zur erzählten Welt.
+          - text: Der Satz ist ein Fehler, denn „ich“ muss zum Alter des Autors passen.
+            correct: false
+            info: Eine Erzählstimme darf jedes Alter haben, auch achtzig.
+          - text: Der Autor hat eine alte Erzählerfigur erfunden, die aus ihrem Leben spricht.
+            correct: true
+            info: "Richtig: Autor und Erzählstimme müssen nichts gemeinsam haben."
+        explanation: Autorin oder Autor dürfen jede Stimme erfinden, jünger, älter oder auch ein Tier.
+      - type: single-choice
+        id: sicher-wissen
+        text: "Ein Buch von Jan Roth beginnt: „Mein Vater ist Leuchtturmwärter, und ich habe Angst vor Wasser.“ Was weißt du damit sicher über Jan Roth?"
+        options:
+          - text: Jan Roth hat Angst vor Wasser.
+            correct: false
+            info: Angst hat die Figur, die erzählt. Über Jan Roth sagt das nichts.
+          - text: Jan Roth hat diese Stimme so erzählen lassen.
+            correct: true
+            info: "Richtig: Sicher ist nur, was zum Schreiben gehört. Alles andere gehört zur erzählten Welt."
+          - text: Jan Roths Vater arbeitet auf einem Leuchtturm.
+            correct: false
+            info: Der Vater gehört zur Geschichte. Ob Jan Roths Vater so arbeitet, steht nirgends.
+        explanation: Aus der erzählten Welt folgt nichts über das Leben der Autorin oder des Autors.

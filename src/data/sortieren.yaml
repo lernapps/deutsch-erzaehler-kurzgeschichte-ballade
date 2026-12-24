@@ -84,3 +84,131 @@
         "text": "Dass der Hamster Klavier spielen konnte, überraschte sogar mich.",
         "hinweis": "Achte auch auf Wörter wie „mir“ und „mich“.",
       }
+- id: autor
+  auftrag: Lebt die Person in unserer Welt oder in der erzählten Welt?
+  faecher:
+    - { id: autor, name: Autorin oder Autor }
+    - { id: stimme, name: Erzählstimme }
+  karten:
+    - {
+        id: a1,
+        fach: autor,
+        text: "Sie hat diese Geschichte am Schreibtisch erfunden.",
+        hinweis: "Wer kann etwas erfinden, das es vorher nicht gab?",
+      }
+    - {
+        id: a2,
+        fach: autor,
+        text: "Sein Name steht vorn auf dem Buch.",
+        hinweis: "Wessen Name gehört zum Buch als Gegenstand?",
+      }
+    - {
+        id: a3,
+        fach: autor,
+        text: "Sie hat vom Verlag Geld für das Buch bekommen.",
+        hinweis: "In welcher Welt gibt es diesen Verlag?",
+      }
+    - {
+        id: a4,
+        fach: autor,
+        text: "Er liest am Freitag in der Stadtbücherei aus seinem Buch vor.",
+        hinweis: "Wen kannst du dort besuchen?",
+      }
+    - {
+        id: a5,
+        fach: autor,
+        text: "Sie hat entschieden, dass die Geschichte in der Ich-Form erzählt wird.",
+        hinweis: "Wer baut die Kamera?",
+        grenzfall: "gehört zur Autorin, obwohl von der Ich-Form die Rede ist: Sie entscheidet, wie erzählt wird.",
+      }
+    - {
+        id: a6,
+        fach: autor,
+        text: "Er ist 1950 geboren und schreibt aus der Sicht eines Kindes.",
+        hinweis: "Wer hat ein Geburtsjahr in unserer Welt?",
+        grenzfall: "gehört zum Autor: Er ist erwachsen, auch wenn er ein Kind erzählen lässt.",
+      }
+    - {
+        id: a7,
+        fach: stimme,
+        text: "„Ich“ ist zehn und sucht seit gestern den linken Turnschuh.",
+        hinweis: "Wo wird gesucht: in unserer Welt oder in der Geschichte?",
+      }
+    - {
+        id: a8,
+        fach: stimme,
+        text: "„Ich“ wohnt über einer Bäckerei, in der die Brötchen singen.",
+        hinweis: "Gibt es so eine Bäckerei in unserer Welt?",
+      }
+    - {
+        id: a9,
+        fach: stimme,
+        text: "„Ich“ weiß noch nicht, wie die Geschichte ausgeht.",
+        hinweis: "Wer steckt mitten in der Geschichte?",
+        grenzfall: "gehört zur Erzählstimme: Wer die Geschichte erfindet, kennt oder wählt das Ende, die Stimme darin nicht.",
+      }
+    - {
+        id: a10,
+        fach: stimme,
+        text: "„Ich“ sitzt im ersten Kapitel auf dem Dach der Schule.",
+        hinweis: "In welcher Welt liegt dieses Dach?",
+      }
+- id: signale
+  auftrag: Woran merkst du, dass hier erzählt wird?
+  faecher:
+    - { id: unmoeglich, name: Unmögliches geschieht }
+    - { id: gedanken, name: Gedanken von anderen }
+    - { id: anfang, name: typischer Anfang }
+    - { id: gattung, name: Gattungsangabe }
+  karten:
+    - {
+        id: s1,
+        fach: unmoeglich,
+        text: "Die Straßenbahn gähnte und legte sich für ein Nickerchen auf die Wiese.",
+        hinweis: "Kann das in unserer Welt geschehen?",
+      }
+    - {
+        id: s2,
+        fach: unmoeglich,
+        text: "Um Punkt acht lief der Schatten meiner Tante ohne sie zum Bäcker.",
+        hinweis: "Kann das in unserer Welt geschehen?",
+      }
+    - {
+        id: s3,
+        fach: gedanken,
+        text: "Herr Aydin dachte an die kaputte Heizung, während seine Nachbarin heimlich hoffte, er werde nicht klingeln.",
+        hinweis: "Wer kann wissen, was beide im Kopf haben?",
+        grenzfall: "zeigt Gedanken von zwei Menschen: Alles könnte so geschehen, aber wissen kann das nur eine erfundene Stimme.",
+      }
+    - {
+        id: s4,
+        fach: gedanken,
+        text: "Lina lächelte, doch innen zählte sie die Sekunden, bis Onkel Max endlich ginge.",
+        hinweis: "Woher weiß jemand, was in Lina vorgeht?",
+      }
+    - {
+        id: s5,
+        fach: anfang,
+        text: "Es war einmal eine Müllerin, die hatte drei Siebe.",
+        hinweis: "Achte auf die ersten drei Wörter.",
+        grenzfall: "beginnt typisch für ein Märchen: „Es war einmal“ kündigt an, dass erzählt wird.",
+      }
+    - {
+        id: s6,
+        fach: anfang,
+        text: "Vor langer, langer Zeit, als die Flüsse noch bergauf flossen, lebte ein Fischer.",
+        hinweis: "Womit fängt der Satz an?",
+        grenzfall: "hat zwei Signale. Der Anfang „Vor langer, langer Zeit“ steht aber vorn und stellt dich sofort auf Erzähltes ein.",
+      }
+    - {
+        id: s7,
+        fach: gattung,
+        text: "Auf dem Buchdeckel steht unter dem Titel: „Roman“.",
+        hinweis: "Was sagt das Wort über die ganze Textsorte?",
+      }
+    - {
+        id: s8,
+        fach: gattung,
+        text: "Über dem Text in der Zeitschrift steht klein: „Erzählung“.",
+        hinweis: "Welches Wort nennt die Textsorte?",
+      }

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Was erfunden ist und was berichtet wird."
+recap: deutsch/fiktion-und-wirklichkeit
+scope: |
+  Wiederholung: Eine erzählte Welt ist erfunden, auch wenn sie unserer Welt ähnelt. Ein Bericht will sagen, was wirklich war.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann unterscheiden, ob ein Text von Fiktion und Wirklichkeit erzählt.
+
+      - **Fiktional** ist ein Text, dessen Welt erfunden ist, zum Beispiel ein Märchen oder ein Roman.
+      - **Nicht fiktional** ist ein Text, der über unsere Welt Auskunft geben will, zum Beispiel ein Bericht.
+
+      Auch eine erfundene Geschichte kann ganz alltäglich sein. Und sie kann echte Orte nennen.
+  - type: single-choice
+    id: erfunden
+    text: "„Am Kölner Hauptbahnhof verpasste Mila den Zug, den es nur in ihrem Buch gab.“ Aus welchem Text könnte der Satz stammen?"
+    options:
+      - text: Aus einem Roman
+        correct: true
+        info: "Richtig: Den Bahnhof gibt es, Mila und ihr Zug sind erfunden."
+      - text: Aus einem Fahrplan
+        correct: false
+        info: Ein Fahrplan nennt Züge, die fahren. Er erzählt nichts über eine Mila.
+      - text: Aus einem Unfallbericht der Polizei
+        correct: false
+        info: Ein Bericht schreibt nur auf, was geschehen ist, und erfindet keinen Zug.
+    explanation: Ein echter Ort macht eine Geschichte noch nicht wahr.

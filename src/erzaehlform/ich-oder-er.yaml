@@ -20,6 +20,7 @@ blocks:
             rows:
               - ["1", "„Ich habe Waldi schon gefüttert!“, rief Lena und zog die Decke über den Kopf."]
               - ["2", "„Lena!“, rief Mama. „Hast du Waldi gefüttert?“ Ich zog mir die Decke über den Kopf."]
+              - ["3", "„Mir ist schlecht, ich kann nicht Gassi gehen“, sagte Lena und hielt sich den Bauch."]
         options:
           - text: In Text 2
             correct: true
@@ -27,9 +28,9 @@ blocks:
           - text: In Text 1
             correct: false
             info: Das „Ich“ in Text 1 ruft Lena in wörtlicher Rede. Erzählt wird mit „rief Lena“.
-          - text: In beiden Texten
+          - text: In Text 3
             correct: false
-            info: Ein „ich“ in Anführungszeichen ist etwas, das eine Figur sagt. Damit erzählt sie noch nicht.
+            info: Hier ruft nur Lena „mir“ und „ich“, in Anführungszeichen. Erzählt wird mit „sagte Lena“.
         explanation: Wer spricht, sagt „ich“. Wer erzählt, erkennst du erst an den Wörtern außerhalb der Anführungszeichen.
   - type: section
     id: regel

@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Signale für Erfundenes
+description: Erkennen, dass ein Text erzählt und erfindet.
+competencies: [fiktionalitaetssignale]
+scope: |
+  Fiktionalitätssignale: Unmögliches, Wissen über Gedanken anderer, typischer Anfang, Gattungsangabe. Ein Signal zeigt,
+  dass erzählt wird, nicht, ob es so passieren könnte.
+blocks:
+  - type: section
+    id: einstieg
+    title: Kann das sein?
+    blocks:
+      - type: single-choice
+        id: was-verraet
+        text: "„Frau Weiß schloss den Laden ab und dachte an das Abendbrot. Ihr Nachbar am Fenster überlegte, ob er sie grüßen sollte.“ Was verrät, dass der Text erzählt und erfindet?"
+        options:
+          - text: Die Stimme weiß, was beide denken.
+            correct: true
+            info: "Richtig: In unserer Welt sieht niemand in zwei Köpfe zugleich."
+          - text: Die Geschichte kann gar nicht so passieren.
+            correct: false
+            info: Laden abschließen und grüßen sind ganz alltäglich.
+          - text: Im Satz steht das Wort „ich“.
+            correct: false
+            info: Hier steht kein „ich“. Außerdem verrät „ich“ allein nichts Erfundenes.
+        explanation: Auch eine wahrscheinliche Geschichte kann erfunden sein. Ein Signal zeigt, dass erzählt wird.
+  - type: section
+    id: regel
+    title: Vier Signale
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du **Signale nennen**, die zeigen, dass ein Text erzählt und erfindet.
+      - type: table
+        caption: Woran du es merken kannst
+        header: ["Signal", "Beispiel", "Probe"]
+        rows:
+          - ["Unmögliches geschieht", "Ein Stuhl läuft davon.", "Kann das in unserer Welt sein?"]
+          - ["Gedanken von anderen", "„Er fürchtete sich“, sagt die Erzählstimme.", "Wer kann das wissen?"]
+          - ["typischer Anfang", "„Es war einmal …“", "Fängt so ein Bericht an?"]
+          - ["Gattungsangabe", "„Roman“ unter dem Titel", "Nennt das Wort eine erzählende Textsorte?"]
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Das ist ganz normal, das muss wahr sein.“
+
+              Falsch: Auch eine Geschichte über den Schulbus kann von vorn bis hinten erfunden sein. Ein fehlendes
+              Signal beweist nichts.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: signale
+          anzahl: 6
+          texte:
+            karte: Welches Signal ist es vor allem?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Karte an: „{karte}“. „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: Ordne jedem Satz ein Signal zu.
+            grenzfall: Gut gelöst. Diese Sätze waren knifflig
+        examples:
+          accepted:
+            [
+              {
+                answer:
+                  {
+                    "s5": "anfang",
+                    "s6": "anfang",
+                    "s7": "gattung",
+                    "s8": "gattung",
+                    "s3": "gedanken",
+                    "s2": "unmoeglich",
+                  },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer:
+                  {
+                    "s5": "gattung",
+                    "s6": "anfang",
+                    "s7": "gattung",
+                    "s8": "gattung",
+                    "s3": "gedanken",
+                    "s2": "unmoeglich",
+                  },
+                seed: 1,
+              },
+            ]
+  - type: section
+    id: textpaar
+    title: Ein Ereignis, zwei Texte
+    blocks:
+      - type: table
+        caption: Zwei Texte über denselben Stromausfall
+        header: ["Text", "Wortlaut"]
+        rows:
+          - [
+              "A",
+              "Am Dienstagabend fiel im Viertel Nord für 40 Minuten der Strom aus. Ursache war nach Angaben der Stadtwerke ein defektes Kabel.",
+            ]
+          - [
+              "B",
+              "Als das Licht ausging, war Jonas erleichtert. Endlich, dachte er, würde niemand seine Fünf in Mathe sehen. Seine Mutter suchte Kerzen und ahnte nichts.",
+            ]
+      - type: single-choice
+        id: textpaar-signal
+        text: "Text B ist eine Erzählung. Woran sieht man das am deutlichsten?"
+        options:
+          - text: An dem Stromausfall, denn den gibt es nur in Geschichten.
+            correct: false
+            info: Text A berichtet von demselben Stromausfall. Er kann also wirklich sein.
+          - text: An der Länge, denn Berichte sind immer kürzer.
+            correct: false
+            info: Berichte können lang sein, Erzählungen kurz. Die Länge sagt nichts.
+          - text: Die Stimme weiß, was Jonas denkt und was die Mutter nicht ahnt.
+            correct: true
+            info: "Richtig: Das kann nur eine erfundene Stimme wissen."
+        explanation: Text A nennt, was jemand prüfen kann, mit Zeit, Ort und Quelle. Text B schaut in Köpfe.
+      - type: open-task
+        id: signale-begruenden
+        task: |
+          Schreib zu Text A drei bis vier Sätze, die aus dem Bericht eine Erzählung machen. Nenne danach die Signale, die du
+          eingebaut hast, und erkläre, warum deine Sätze jetzt erzählt und erfunden klingen.
+        points:
+          - { text: "Deine Sätze enthalten mindestens eines der vier Signale.", source: /wer-erzaehlt/signale/#regel }
+          - { text: "Du nennst das Signal beim Namen.", source: /wer-erzaehlt/signale/#regel }
+          - {
+              text: "Du sagst, warum das Signal im Bericht nicht stehen könnte.",
+              source: /wer-erzaehlt/signale/#textpaar,
+            }
+        solution: |
+          Zum Beispiel: „Frau Krüger tastete nach dem Sicherungskasten. Sie hoffte, ihr Sohn werde ihr Zittern nicht sehen.
+          Der Kühlschrank seufzte erleichtert.“
+
+          Signale: Gedanken von anderen („Sie hoffte“) und Unmögliches („Der Kühlschrank seufzte“). Ein Bericht darf nur
+          aufschreiben, was jemand beobachten oder prüfen kann.
+        hint: Lass die Stimme in einen Kopf schauen oder etwas Unmögliches geschehen.
