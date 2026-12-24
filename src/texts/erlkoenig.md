@@ -2,7 +2,7 @@
 title: Erlkönig
 author: Johann Wolfgang von Goethe (1749–1832)
 year: 1815
-source: "Goethe, Werke, Stuttgart und Tübingen: Cotta 1815, S. 169 f. (Wortlaut nach de.wikisource.org)"
+source: "Goethe, Werke, Stuttgart und Tübingen: Cotta 1815, S. 169 f. (Wortlaut nach de.wikisource.org, Rechtschreibung angepasst)"
 licence: gemeinfrei
 ---
 

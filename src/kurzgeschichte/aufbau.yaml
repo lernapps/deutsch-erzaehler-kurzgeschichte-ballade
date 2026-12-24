@@ -128,15 +128,15 @@ blocks:
           rejected: [{ answer: { "folge": ["b", "a", "c", "d", "e"], "hoehepunkt": "d" }, seed: 1 }]
       - type: single-choice
         id: warum-offen
-        text: "Warum lassen viele Kurzgeschichten das Ende offen?"
+        text: "Jemand hängt an „Der Anruf“ an: „Finn rief an, die beiden vertrugen sich und lachten.“ Was geht dadurch verloren?"
         options:
-          - text: Weil die Autorin oder der Autor nicht mehr weiterwusste.
+          - text: "Der Wendepunkt, denn das Foto kommt dann nicht mehr vor."
             correct: false
-            info: Das Offene ist gewollt und gehört zur Form.
-          - text: Weil Kurzgeschichten immer genau eine Seite lang sein müssen.
+            info: "Das Foto steht weiter da. Der angehängte Satz kommt erst danach."
+          - text: "Nichts, denn jede Geschichte braucht so einen Schluss."
             correct: false
-            info: Eine feste Länge gibt es nicht.
-          - text: Weil du selbst über die Figuren nachdenken und deuten sollst.
+            info: "Kurzgeschichten kommen oft ohne ausgeführten Schluss aus."
+          - text: "Die offene Frage, was Finn jetzt tut: Du musst nicht mehr selbst darüber nachdenken."
             correct: true
-            info: "Richtig: Die Frage bleibt bei dir."
-        explanation: Ein offenes Ende gibt dir Raum zum Deuten.
+            info: "Richtig: Der neue Schluss beantwortet, was vorher offen war."
+        explanation: "Ein offenes Ende überlässt dir die Deutung."

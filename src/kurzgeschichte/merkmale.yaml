@@ -165,15 +165,15 @@ blocks:
             ]
       - type: single-choice
         id: kurz-allein
-        text: "Jana sagt: „Mein Text hat nur vier Sätze, also ist er eine Kurzgeschichte.“ Was fehlt in ihrer Begründung?"
+        text: "„Fritzchen kommt zu spät. ‚Warum?‘, fragt die Lehrerin. ‚Auf dem Schild stand: Schule, langsam fahren.‘ Alle lachen.“ Ist das eine Kurzgeschichte?"
         options:
-          - text: Nichts, die Länge ist das wichtigste Merkmal.
+          - text: "Ja, denn der Text ist kurz und hat wenige Figuren."
             correct: false
-            info: Auch ein Witz oder eine Fabel ist kurz. Die Länge allein sagt wenig.
-          - text: Sie muss prüfen, ob weitere Merkmale passen, zum Beispiel Anfang, Wendepunkt und Alltag.
+            info: "Zwei Merkmale reichen hier nicht. Der Text ist auf eine Pointe zum Lachen gebaut."
+          - text: "Eher nicht: Es ist ein Witz. Am Ende steht eine Pointe, nichts bleibt zum Deuten offen."
             correct: true
-            info: "Richtig: Erst mehrere Merkmale zusammen machen es aus."
-          - text: Sie muss nur nachsehen, ob ein Tier vorkommt.
+            info: "Richtig: Kürze und wenige Figuren hat auch ein Witz."
+          - text: "Nein, weil in Kurzgeschichten niemand spricht."
             correct: false
-            info: Tiere sind weder Voraussetzung noch Ausschluss.
-        explanation: Kurz sein ist ein Merkmal von vielen.
+            info: "In Kurzgeschichten wird oft viel gesprochen."
+        explanation: "Prüfe mehrere Merkmale und frag, worauf der Text hinauswill."

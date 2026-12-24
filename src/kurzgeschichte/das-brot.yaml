@@ -44,16 +44,16 @@ blocks:
           - text: Sie weiß, dass ihr Mann heimlich Brot gegessen hat, und deckt seine Ausrede.
             correct: true
             info: "Richtig: Sie spricht vom Wind und von der Dachrinne, statt ihn bloßzustellen."
-          - text: Sie weiß, dass ein Fremder im Haus war, und sucht ihn.
+          - text: Sie glaubt, ein Fremder war im Haus, und will ihn mit ihrem Gerede vom Wind vertreiben.
             correct: false
-            info: Sie sucht niemanden. Die Spuren zeigen, dass ihr Mann sich Brot geschnitten hat.
+            info: Von einem Fremden ist keine Rede. Die Spuren zeigen, dass ihr Mann sich Brot geschnitten hat.
           - text: Sie glaubt ihm und geht beruhigt schlafen.
             correct: false
             info: Sie merkt ausdrücklich, dass er lügt. Lies, was sie über seine Stimme denkt.
         explanation: Was die Figuren sagen, ist nicht immer, was sie meinen.
       - type: single-choice
         id: wende
-        text: Am nächsten Abend kippt etwas. Was tut die Frau?
+        text: Was tut die Frau am nächsten Abend, und warum?
         options:
           - text: Sie stellt ihn wegen der Lüge zur Rede.
             correct: false
@@ -74,7 +74,7 @@ blocks:
             - task: "Markiere, woran die Frau merkt, dass ihr Mann nicht neben ihr liegt."
               category: Zeichen
               passages: ["als sie mit der Hand über das Bett neben sich fuhr, fand sie es leer."]
-            - task: "Markiere, wo die Stimme verrät, was der Mann über das Aussehen seiner Frau denkt."
+            - task: "Markiere den Satz, in dem die Stimme zum ersten Mal verrät, was der Mann über das Aussehen seiner Frau denkt."
               category: Innensicht
               passages:
                 - "Sie sieht doch schon alt aus, dachte er, im Hemd sieht sie doch ziemlich alt aus."

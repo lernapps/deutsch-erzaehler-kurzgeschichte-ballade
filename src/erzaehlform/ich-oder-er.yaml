@@ -102,7 +102,7 @@ blocks:
         header: ["Form", "Wirkung", "Grenze"]
         rows:
           - ["Ich-Erzähler", "nah und persönlich", "weiß nur, was er erlebt, hört oder sich denkt"]
-          - ["Er-/Sie-Erzähler", "kann mehr Abstand halten und überblicken", "wirkt dann weniger vertraut"]
+          - ["Er-/Sie-Erzähler", "kann mehr Abstand halten und überblicken", "kann dann weniger vertraut wirken"]
       - type: example
         title: Überblicken
         blocks:
@@ -110,7 +110,7 @@ blocks:
             text: |
               „Mia wartete an der Haltestelle. Zur selben Zeit sah ihre Mutter zu Hause auf die Uhr.“
 
-              So kann nur ein Er-/Sie-Erzähler erzählen. Mia als Ich-Erzählerin könnte nicht sehen, was zu Hause geschieht.
+              So erzählt meist ein Er-/Sie-Erzähler. Mia als Ich-Erzählerin könnte nicht sehen, was zu Hause geschieht.
   - type: section
     id: uebung
     title: Übung

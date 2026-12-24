@@ -19,6 +19,18 @@
     - {
         id: k4,
         feld: beziehungen,
-        text: "Meine Töchter sollen dich warten schön",
+        text: "Meine Töchter führen den nächtlichen Reihn",
         grund: "Er hat Töchter, die zu ihm gehören.",
+      }
+    - {
+        id: k5,
+        feld: beziehungen,
+        text: "Meine Mutter hat manch gülden Gewand.",
+        grund: "Er spricht von seiner Mutter, also von seiner Familie.",
+      }
+    - {
+        id: k6,
+        feld: wuensche,
+        text: "Willst, feiner Knabe, du mit mir gehn?",
+        grund: "Er fragt, weil er will, dass das Kind mitgeht.",
       }

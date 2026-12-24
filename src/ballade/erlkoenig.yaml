@@ -81,7 +81,7 @@ blocks:
         props:
           modus: felder
           figuren: { data: figuren }
-          anzahl: 4
+          anzahl: 5
           texte:
             aufgabe: "Lege die Textstellen auf die Felder der Figurenkarte von {name}."
             haupt: Hauptfigur
@@ -101,9 +101,33 @@ blocks:
             unbeantwortet: Lege zuerst alle Stellen.
         examples:
           accepted:
-            [{ answer: { "k3": "wuensche", "k2": "eigenschaften", "k1": "aussehen", "k4": "beziehungen" }, seed: 1 }]
+            [
+              {
+                answer:
+                  {
+                    "k1": "aussehen",
+                    "k4": "beziehungen",
+                    "k2": "eigenschaften",
+                    "k6": "wuensche",
+                    "k5": "beziehungen",
+                  },
+                seed: 1,
+              },
+            ]
           rejected:
-            [{ answer: { "k3": "aussehen", "k2": "eigenschaften", "k1": "aussehen", "k4": "beziehungen" }, seed: 1 }]
+            [
+              {
+                answer:
+                  {
+                    "k1": "eigenschaften",
+                    "k4": "beziehungen",
+                    "k2": "eigenschaften",
+                    "k6": "wuensche",
+                    "k5": "beziehungen",
+                  },
+                seed: 1,
+              },
+            ]
       - type: single-choice
         id: wie-theater
         text: Welche Stelle wirkt am stärksten wie eine Szene auf der Bühne?

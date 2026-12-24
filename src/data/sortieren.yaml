@@ -196,9 +196,9 @@
     - {
         id: s6,
         fach: anfang,
-        text: "Vor langer, langer Zeit, als die Flüsse noch bergauf flossen, lebte ein Fischer.",
+        text: "Vor langer, langer Zeit lebte am Fluss ein Fischer.",
         hinweis: "Womit fängt der Satz an?",
-        grenzfall: "hat zwei Signale. Der Anfang „Vor langer, langer Zeit“ steht aber vorn und stellt dich sofort auf Erzähltes ein.",
+        grenzfall: "beginnt typisch für Erzähltes: „Vor langer, langer Zeit“ stellt dich sofort auf eine Geschichte ein.",
       }
     - {
         id: s7,

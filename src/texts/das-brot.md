@@ -2,7 +2,7 @@
 title: Das Brot
 author: Wolfgang Borchert (1921–1947)
 year: 1949
-source: "Wolfgang Borchert, Das Gesamtwerk, Hamburg: Rowohlt 1949/2009, S. 320–322 (Wortlaut nach teachsam.de)"
+source: "Wolfgang Borchert, Das Gesamtwerk, Hamburg: Rowohlt 1949/2009, S. 320–322 (Wortlaut nach teachsam.de; Zeilen dieser App)"
 licence: gemeinfrei
 ---
 

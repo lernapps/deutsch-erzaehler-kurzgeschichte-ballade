@@ -2,7 +2,7 @@
 title: John Maynard
 author: Theodor Fontane (1819–1898)
 year: 1905
-source: "Fontane, Gedichte, 10. Auflage, Stuttgart und Berlin: Cotta 1905, S. 205–207 (Wortlaut nach de.wikisource.org)"
+source: "Fontane, Gedichte, 10. Auflage, Stuttgart und Berlin: Cotta 1905, S. 205–207 (Wortlaut nach de.wikisource.org, Rechtschreibung angepasst)"
 licence: gemeinfrei
 ---
 

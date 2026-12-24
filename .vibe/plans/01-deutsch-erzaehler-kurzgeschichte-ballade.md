@@ -224,6 +224,15 @@ Weiteres Kapitel: neuer Ordner in src/, in app.yaml und chapter.yaml eintragen, 
 ```yaml
 ```
 
+
+### Prüfungen der ganzen App (2026-12-24)
+
+- Lernerprüfung: Lyrik-Karten bezogen sich auf das nächste Gedicht; Innen/Außen und Kamera-Anzeige unklar; Erzählkurve
+  verlangte eine feste Folge; Steckbrief-Karten mehrdeutig; Märchen nicht erklärt; Lesetexte ohne Titel. Behoben.
+- Fachprüfung: keine klar falsche Aussage; zu absolute Sätze, mehrdeutige Karten, triviale Fragen, Quellenvermerk ohne
+  „Rechtschreibung angepasst“. Behoben. Nicht geändert: „Das Brot“ bleibt ein Satz je Zeile (K-16 braucht Zeilen;
+  Vermerk „Zeilen dieser App“); Wortlaut „Das Brot“ nur gegen zwei Online-Kopien geprüft, nicht gegen die Druckausgabe.
+
 ## Retrospective
 
 <!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->

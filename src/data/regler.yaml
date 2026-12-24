@@ -3,7 +3,7 @@
   name: Form
   stufen:
     - { id: ich, wort: Ich }
-    - { id: er, wort: Er-/Sie }
+    - { id: er, wort: Er/Sie }
 - id: sicht
   name: Sicht
   stufen:

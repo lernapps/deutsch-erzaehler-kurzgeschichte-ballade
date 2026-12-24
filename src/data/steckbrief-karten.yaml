@@ -11,9 +11,15 @@
     ]
   unterschied: "Ein Märchen führt erst Zeit und Figur ein, die Kurzgeschichte beginnt mittendrin."
 - id: kg-ende
-  text: "Sie sah auf das Telefon und legte es, ohne zu wählen, wieder weg."
+  text: "So endet der Text: Sie sah lange auf das Telefon."
   zeigt:
-    [{ gattung: kurzgeschichte, merkmal: anfang-schluss, grund: "„ohne zu wählen“ lässt offen, wie es weitergeht." }]
+    [
+      {
+        gattung: kurzgeschichte,
+        merkmal: anfang-schluss,
+        grund: "„So endet der Text“, und wie es weitergeht, bleibt offen.",
+      },
+    ]
   unterschied: "Das Märchen erzählt sein Ende aus, die Kurzgeschichte lässt es oft offen."
 - id: kg-ort
   text: "Ihm blieben zehn Minuten, dann schloss der Supermarkt an der Ecke."
@@ -32,7 +38,7 @@
     - { gattung: kurzgeschichte, merkmal: figuren, grund: "Zwei gewöhnliche Menschen, „nur“ sie: wenige Figuren." }
     - { gattung: kurzgeschichte, merkmal: ort-zeit, grund: "Die „Küche“ ist ein alltäglicher Ort." }
 - id: kg-situation
-  text: "Beim Abendbrot ging es wieder einmal um die Fünf in Mathe."
+  text: "Wieder einmal ging es um die Fünf in Mathe."
   zeigt:
     [
       {
@@ -249,31 +255,31 @@
   }
 - {
     "id": "ba-l1",
-    "text": "Die Glocke klang, die Welle sang, die Nacht war lang.",
+    "text": "O Nacht, o Nacht, so weit und sacht.",
     "zeigt":
       [
         {
           "gattung": "ballade",
           "merkmal": "lyrisch",
-          "grund": "„klang“, „sang“, „lang“ reimen sich: Das ist die Sprache eines Gedichts.",
+          "grund": "„Nacht“ und „sacht“ reimen sich, und nichts geschieht: Das ist die Sprache eines Gedichts.",
         },
       ],
   }
 - {
     "id": "ba-l2",
-    "text": "Jede Strophe hat vier Verse, und die Zeilen reimen sich paarweise.",
+    "text": "Ach Mond, ach Mond, der einsam wohnt.",
     "zeigt":
-      [{ "gattung": "ballade", "merkmal": "lyrisch", "grund": "Strophe, Vers und Reim sind Zeichen der Gedichtform." }],
+      [{ "gattung": "ballade", "merkmal": "lyrisch", "grund": "„Mond“ und „wohnt“ reimen sich wie in einem Lied." }],
   }
 - {
     "id": "ba-l3",
-    "text": "Und horch, und horch, und horch im Moor.",
+    "text": "Im Wind, im Wind, da wiegt das Rind.",
     "zeigt":
       [
         {
           "gattung": "ballade",
           "merkmal": "lyrisch",
-          "grund": "Die Wiederholung „und horch“ gibt einen Rhythmus wie im Lied.",
+          "grund": "„Wind“ und „Rind“ reimen sich, und die Wiederholung gibt einen Rhythmus.",
         },
       ],
   }

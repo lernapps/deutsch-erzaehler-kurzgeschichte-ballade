@@ -2,7 +2,7 @@
 title: Der römische Brunnen
 author: Conrad Ferdinand Meyer (1825–1898)
 year: 1882
-source: "C. F. Meyer, Gedichte, Leipzig: Haessel 1882, S. 125 (Wortlaut nach de.wikisource.org)"
+source: "C. F. Meyer, Gedichte, Leipzig: Haessel 1882, S. 125 (Wortlaut nach de.wikisource.org, Rechtschreibung angepasst)"
 licence: gemeinfrei
 ---
 

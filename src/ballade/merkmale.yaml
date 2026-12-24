@@ -102,18 +102,18 @@ blocks:
             ]
       - type: single-choice
         id: nur-reim
-        text: "Ein Gedicht beschreibt in vier gereimten Versen eine Wiese. Niemand handelt, niemand spricht. Ist es eine Ballade?"
+        text: "„Der Müller lief die ganze Nacht, / er hat das Kind nach Haus gebracht.“ So geht es über sechs Strophen, doch niemand spricht. Was stimmt?"
         options:
-          - text: Ja, denn es reimt sich.
+          - text: "Keine Ballade, denn ohne wörtliche Rede gibt es keine."
             correct: false
-            info: Reime haben viele Gedichte. Die Ballade braucht außerdem eine Handlung und oft Rede.
-          - text: Nein, es fehlen Handlung und Rede.
+            info: "Rede ist häufig, aber nicht der einzige Teil. Handlung und Gedichtform sind hier da."
+          - text: "Ganz sicher eine Ballade, denn es reimt sich."
+            correct: false
+            info: "Reime allein reichen nicht. Entscheidend ist auch die Handlung."
+          - text: "Sie erzählt und ist ein Gedicht, das Spiel mit Rede fehlt: Zwei von drei Seiten sind erfüllt."
             correct: true
-            info: "Richtig: Die Form allein reicht nicht."
-          - text: Ja, denn eine Wiese kommt in Balladen vor.
-            correct: false
-            info: Ein Ort sagt nichts über die Gattung.
-        explanation: Alle drei Seiten zusammen machen die Ballade aus.
+            info: "Richtig: So kannst du genau begründen, was dafür und was dagegen spricht."
+        explanation: "Prüfe jedes der drei Felder einzeln."
       - type: open-task
         id: eigene-ballade
         task: |

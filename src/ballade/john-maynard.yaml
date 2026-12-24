@@ -67,12 +67,12 @@ blocks:
           rejected: [{ answer: { "folge": ["b", "a", "c", "d", "e", "f"], "hoehepunkt": "d" }, seed: 1 }]
       - type: single-choice
         id: countdown
-        text: "In mehreren Strophen heißt es „Und noch … Minuten bis Buffalo“. Was bewirkt das?"
+        text: "Stell dir die Ballade ohne die Zeilen „Und noch … Minuten bis Buffalo“ vor. Was ginge verloren?"
         options:
-          - text: Du erfährst, wie das Schiff heißt.
+          - text: Ohne sie ginge nur die Information verloren, wie weit Buffalo ist.
             correct: false
-            info: Den Namen erfährst du schon vorher, „Schwalbe“. Die Zeile nennt Minuten.
-          - text: Die Zeit läuft ab, die Spannung steigt.
+            info: Die Zeilen nennen Minuten, nicht Meilen, und sie kehren wieder. Das hat eine Wirkung.
+          - text: Ohne sie fehlte der Takt der ablaufenden Zeit, der die Spannung steigert.
             correct: true
             info: "Richtig: Die kleiner werdende Zahl drängt zum Höhepunkt."
           - text: Die Ballade wird dadurch zu einem Bericht.
