@@ -111,3 +111,20 @@ blocks:
             correct: false
             info: Der Vater gehört zur Geschichte. Ob Jan Roths Vater so arbeitet, steht nirgends.
         explanation: Aus der erzählten Welt folgt nichts über das Leben der Autorin oder des Autors.
+      - type: open-task
+        id: stimme-erfinden
+        task: |
+          Erfinde eine Erzählstimme, die ganz anders ist als du, zum Beispiel viel älter oder kein Mensch. Schreib zwei
+          Sätze in der Ich-Form. Sag danach in einem Satz, was diese Stimme von dir unterscheidet.
+        points:
+          - { text: "Deine zwei Sätze sagen „ich“.", source: /wer-erzaehlt/autor-und-erzaehler/#regel }
+          - { text: "Die Stimme ist eine erfundene Figur, nicht du.", source: /wer-erzaehlt/autor-und-erzaehler/#regel }
+          - {
+              text: "Dein dritter Satz nennt einen Unterschied zu dir.",
+              source: /wer-erzaehlt/autor-und-erzaehler/#regel,
+            }
+        solution: |
+          Zum Beispiel: „Ich bin seit hundert Jahren die Standuhr im Flur. Nachts zähle ich, wer zu spät nach Hause schleicht.“
+
+          Unterschied: Die Stimme ist eine Uhr und uralt. Geschrieben hat die Sätze trotzdem ein Mensch von heute.
+        hint: Frag dich zuerst, was deine Figur sehen kann und du nicht.
