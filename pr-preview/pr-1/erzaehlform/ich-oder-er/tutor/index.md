@@ -111,7 +111,7 @@ So kann nur ein Er-/Sie-Erzähler erzählen. Mia als Ich-Erzählerin könnte nic
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ In Text 2 – Richtig: Außerhalb der Anführungszeichen sagt die Stimme „ich“.
   - ✗ In Text 1 – Das „Ich“ in Text 1 ruft Lena in wörtlicher Rede. Erzählt wird mit „rief Lena“.
-  - ✗ In beiden Texten – Ein „ich“ in Anführungszeichen ist etwas, das eine Figur sagt. Damit erzählt sie noch nicht.
+  - ✗ In Text 3 – Hier ruft nur Lena „mir“ und „ich“, in Anführungszeichen. Erzählt wird mit „sagte Lena“.
 - Lösung: In Text 2
 - Erklärung: Wer spricht, sagt „ich“. Wer erzählt, erkennst du erst an den Wörtern außerhalb der Anführungszeichen.
 - Link: [../?via=tutor#wer-erzaehlt](../?via=tutor#wer-erzaehlt)

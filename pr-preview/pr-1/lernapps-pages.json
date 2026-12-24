@@ -4,6 +4,25 @@
   "recapSkip": true,
   "pages": [
     {
+      "path": "wer-erzaehlt/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/fiktion-und-wirklichkeit"
+    },
+    {
+      "path": "wer-erzaehlt/autor-und-erzaehler/",
+      "title": "Wer hat es geschrieben, wer erzählt?",
+      "competencies": [
+        "erzaehler-und-autor"
+      ]
+    },
+    {
+      "path": "wer-erzaehlt/signale/",
+      "title": "Signale für Erfundenes",
+      "competencies": [
+        "fiktionalitaetssignale"
+      ]
+    },
+    {
       "path": "erzaehlform/ich-oder-er/",
       "title": "Ich oder er?",
       "competencies": [
