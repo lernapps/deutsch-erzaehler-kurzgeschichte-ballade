@@ -178,7 +178,7 @@ Weiteres Kapitel: neuer Ordner in src/, in app.yaml und chapter.yaml eintragen, 
       and wait. A change: change the pattern first.
       Creator: Ja, die übrigen Seiten folgen diesem Muster. (Orchestrator) Eine Kleinigkeit: Ersetze im Einstieg „In beiden“ durch eine Fassung 3 mit „ich“ nur in wörtlicher Rede.
 - [x] Kapitel 1 Wer erzählt hier: Wiederholung, Autor und Erzähler, Signale (Sortieren, Textpaar)
-- [ ] Kapitel 2 zweite Seite: Sicht, Abstand und Wirkung mit der Kamera
+- [x] Kapitel 2 zweite Seite: Sicht, Abstand und Wirkung mit der Kamera
 - [ ] Kapitel 3 Kurzgeschichte: Steckbrief, Kurve, Treppe, Das Brot mit Markierübung und offener Aufgabe
 - [ ] Kapitel 4 Motive: Steckbrief Motive, zwei Geschichten vergleichen
 - [ ] Kapitel 5 Ballade: Steckbrief, Erlkönig (Figurenkarte, Treppe), John Maynard

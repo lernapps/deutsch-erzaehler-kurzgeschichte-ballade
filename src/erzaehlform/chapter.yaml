@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Erzählform
-summary: Ich oder er? Die Kamera bekommt ihren ersten Regler.
-pages: [ich-oder-er]
+summary: Ich oder er? Drinnen oder draußen? Die Kamera bekommt ihre Regler.
+pages: [ich-oder-er, kamera]
