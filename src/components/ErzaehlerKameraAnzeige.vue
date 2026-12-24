@@ -4,7 +4,7 @@
 import { computed, ref, useId } from "vue";
 import type { Szene } from "./ErzaehlerKamera.ts";
 import KameraBild from "./KameraBild.vue";
-import { naechste, stellungenVon } from "./ErzaehlerKameraAnzeige.ts";
+import { naechste, stellungenVon, teile } from "./ErzaehlerKameraAnzeige.ts";
 
 const props = defineProps<{
   regler: {
@@ -52,9 +52,13 @@ const fassung = ref(szene.value.fassungen[0]!);
 const ansage = ref("");
 const stellungen = computed(() => stellungenVon(fassung.value, gefragt.value));
 
+const vorher = ref(fassung.value);
+
 function stelle(regler: string, stufe: string): void {
   const neu = naechste(szene.value, fassung.value, regler, stufe, gefragt.value);
   if (neu === undefined) return;
+  if (neu === fassung.value) return;
+  vorher.value = fassung.value;
   fassung.value = neu;
   const worte = gefragt.value
     .map((r) => r.stufen.find((s) => s.id === stellungenVon(neu, gefragt.value)[r.id])?.wort)
@@ -68,7 +72,11 @@ const gibtEs = (regler: string, stufe: string) =>
 <template>
   <div class="ea">
     <div class="ea-kamera">
-      <KameraBild :sicht="stellungen['sicht'] ?? ''" :abstand="stellungen['abstand'] ?? ''" />
+      <KameraBild
+        v-if="/sicht|abstand/.test(fragen)"
+        :sicht="stellungen['sicht'] ?? ''"
+        :abstand="stellungen['abstand'] ?? ''"
+      />
       <fieldset v-for="r in gefragt" :key="r.id" class="ea-regler">
         <legend>{{ r.name }}</legend>
         <div class="ea-stufen">
@@ -88,7 +96,13 @@ const gibtEs = (regler: string, stufe: string) =>
     </div>
     <p class="ea-titel">{{ szene.titel }}</p>
     <ol class="ea-text">
-      <li v-for="(satz, i) in fassung.saetze" :key="i">{{ satz }}</li>
+      <li v-for="(satz, i) in fassung.saetze" :key="i">
+        <template v-for="(t, k) in teile(satz, vorher.saetze[i] ?? satz)" :key="k">
+          <mark v-if="t.neu" class="ea-neu">{{ t.wort }}</mark>
+          <template v-else>{{ t.wort }}</template>
+          {{ " " }}
+        </template>
+      </li>
     </ol>
     <p class="ea-ansage" role="status">{{ ansage }}</p>
   </div>
@@ -150,6 +164,12 @@ const gibtEs = (regler: string, stufe: string) =>
 }
 .ea-text {
   padding-left: 2.25rem;
+}
+.ea-neu {
+  background: transparent;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline 3px var(--page-accent);
 }
 .ea-ansage {
   font-size: 0.9rem;

@@ -20,3 +20,10 @@ export function naechste(
     .filter((f) => stufeVon(f, regler) === stufe)
     .sort((a, b) => nachbarn(jetzt, a, gefragt).length - nachbarn(jetzt, b, gefragt).length)[0];
 }
+
+/** Die Wörter eines Satzes; `neu` ist ein Wort, das im Satz davor nicht stand (ohne Satzzeichen verglichen). */
+export function teile(satz: string, davor: string): { wort: string; neu: boolean }[] {
+  const nackt = (w: string) => w.replace(/[^\p{L}\p{N}]/gu, "");
+  const alt = new Set(davor.split(" ").map(nackt));
+  return satz.split(" ").map((wort) => ({ wort, neu: !alt.has(nackt(wort)) }));
+}

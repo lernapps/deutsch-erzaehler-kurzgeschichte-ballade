@@ -1,4 +1,4 @@
-// Kopie in lernapps/deutsch-erzaehler-kurzgeschichte-ballade aus deutsch-geschichten-verstehen (work, c939533), unverändert bis auf diese Zeile.
+// Kopie in lernapps/deutsch-erzaehler-kurzgeschichte-ballade aus deutsch-geschichten-verstehen (work, c939533), mit einer Änderung: Wörtliche Rede in einer zitierten Karte bekommt halbe Anführungszeichen.
 // Die Logik von Sortieren.vue: Karten in Fächer legen. Zuerst gebaut in lernapps/deutsch-schreiben-planen-beschreiben
 // (E10, lernapps/apps#1485). Wer kopiert, nennt diese Herkunft; Runden, Karten und Texte sind Daten.
 //
@@ -66,7 +66,7 @@ export interface Task {
 export type Answer = Record<string, string>;
 
 /** Der Kartentext als Zitat im Satz: ohne Schlusspunkt (Amtliches Regelwerk: Der Punkt fällt, wenn der Satz weitergeht). */
-export const zitat = (text: string) => text.replace(/\.$/, "");
+export const zitat = (text: string) => text.replace(/\.$/, "").replaceAll("„", "‚").replaceAll("“", "‘");
 
 /** Die Runde mit den gebauten Karten. Gebaute Karten tragen den Startwert in der Kennung der Runde (`runde#n`). */
 export function rundeVon(props: Props, id: string): Runde | undefined {

@@ -2,7 +2,7 @@ import { expect, test } from "vite-plus/test";
 import { parse } from "yaml";
 import rohRegler from "../data/regler.yaml?raw";
 import rohSzenen from "../data/szenen.yaml?raw";
-import { naechste, stellungenVon } from "./ErzaehlerKameraAnzeige.ts";
+import { naechste, stellungenVon, teile } from "./ErzaehlerKameraAnzeige.ts";
 import { stufeVon, type Regler, type Szene } from "./ErzaehlerKamera.ts";
 
 const regler = parse(rohRegler) as Regler[];
@@ -17,4 +17,9 @@ test("jedes Verstellen führt zu einer Fassung mit der gewählten Stufe", () => 
           if (neu !== undefined) expect(stufeVon(neu, r.id)).toBe(s.id);
           expect(Object.keys(stellungenVon(von, regler))).toHaveLength(regler.length);
         }
+});
+
+test("nur die geänderten Wörter gelten als neu", () => {
+  const t = teile("Mia zog ihr Handy heraus.", "Ich zog mein Handy heraus.");
+  expect(t.filter((x) => x.neu).map((x) => x.wort)).toEqual(["Mia", "ihr"]);
 });

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Kopie in lernapps/deutsch-erzaehler-kurzgeschichte-ballade aus deutsch-geschichten-verstehen (work, c939533), unverändert bis auf diese Zeile.
+// Kopie in lernapps/deutsch-erzaehler-kurzgeschichte-ballade aus deutsch-geschichten-verstehen (work, c939533), unverändert bis auf diese Zeile; die Zitate kommen aus Sortieren.ts.
 // Karten in Fächer legen (E10). Je Karte eine Gruppe von Knöpfen, gleich viele bei jeder Karte; nichts ist vorgewählt.
 // Nach einer richtigen Antwort stehen die Erklärungen zu den Grenzfällen darunter.
 import { computed, ref, useId, watch } from "vue";

@@ -91,7 +91,11 @@ const fassung = (id: string) => fassungVon(szene.value, id);
       </div>
 
       <div class="ek-kamera">
-        <KameraBild :sicht="stufe('sicht') ?? ''" :abstand="stufe('abstand') ?? ''" />
+        <KameraBild
+          v-if="/sicht|abstand/.test(fragen)"
+          :sicht="stufe('sicht') ?? ''"
+          :abstand="stufe('abstand') ?? ''"
+        />
         <fieldset v-for="r in gefragt" :key="r.id" class="ek-regler" :disabled="task.modus === 'waehlen'">
           <legend>{{ r.name }}</legend>
           <div class="ek-stufen">

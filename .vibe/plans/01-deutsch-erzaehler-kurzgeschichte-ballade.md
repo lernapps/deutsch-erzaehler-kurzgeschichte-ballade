@@ -170,10 +170,10 @@ Weiteres Kapitel: neuer Ordner in src/, in app.yaml und chapter.yaml eintragen, 
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite erzaehlform/ich-oder-er mit ErzaehlerKamera (bestimmen, waehlen, verschieben), Sortieren der Fälle mit ich in wörtlicher Rede, Wirkung wählen, offene Aufgabe
+- [x] Musterseite erzaehlform/ich-oder-er mit ErzaehlerKamera (bestimmen, waehlen, verschieben), Sortieren der Fälle mit ich in wörtlicher Rede, Wirkung wählen, offene Aufgabe
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel 1 Wer erzählt hier: Wiederholung, Autor und Erzähler, Signale (Sortieren, Textpaar)

@@ -6,55 +6,81 @@
     - { id: er, name: Er-/Sie-Erzähler }
   karten:
     - {
-        id: f1,
-        fach: ich,
-        text: "Gestern fand ich im Keller eine Kiste voller Murmeln.",
-        hinweis: "Welches Wort steht für die Figur, die erzählt?",
+        "id": "f1",
+        "fach": "ich",
+        "text": "Seit Montag sammle ich Flaschendeckel, und keiner darf sie anfassen.",
+        "hinweis": "Welches Wort steht für die Figur, die erzählt?",
       }
     - {
-        id: f2,
-        fach: er,
-        text: "Ben fand im Keller eine Kiste voller Murmeln.",
-        hinweis: "Welches Wort steht für die Figur, um die es geht?",
+        "id": "f2",
+        "fach": "er",
+        "text": "Ben kippte die Kiste um und zählte jede einzelne Murmel.",
+        "hinweis": "Welches Wort steht für die Figur, um die es geht?",
       }
     - {
-        id: f3,
-        fach: er,
-        text: "„Ich komme gleich“, rief Ada und suchte weiter nach dem Schlüssel.",
-        hinweis: "Streiche die wörtliche Rede. Welches Wort bleibt für die Figur übrig?",
-        grenzfall: "erzählt in der Er-/Sie-Form: „ich“ steht nur in wörtlicher Rede, die Erzählstimme sagt „Ada“.",
+        "id": "f3",
+        "fach": "er",
+        "text": "„Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose.",
+        "hinweis": "Lass die wörtliche Rede weg. Welches Wort bleibt für die Figur übrig?",
+        "grenzfall": "erzählt in der Er-/Sie-Form: „Ich“ steht nur in wörtlicher Rede, die Erzählstimme sagt „Ada“.",
       }
     - {
-        id: f4,
-        fach: ich,
-        text: "„Du schaffst das“, sagte Oma, und ich glaubte ihr kein Wort.",
-        hinweis: "Streiche die wörtliche Rede. Welches Wort bleibt für die Figur übrig?",
-        grenzfall: "erzählt in der Ich-Form, obwohl Oma in der wörtlichen Rede „du“ sagt. Außerhalb steht „ich“.",
+        "id": "f4",
+        "fach": "ich",
+        "text": "„Du schaffst das“, sagte Oma, und ich glaubte ihr kein Wort.",
+        "hinweis": "Lass die wörtliche Rede weg. Welches Wort bleibt für die Figur übrig?",
+        "grenzfall": "erzählt in der Ich-Form, obwohl Oma in der wörtlichen Rede „du“ sagt. Außerhalb steht „ich“.",
       }
     - {
-        id: f5,
-        fach: er,
-        text: "Sie wusste nicht, warum ihr Fahrrad plötzlich blau war.",
-        hinweis: "Welches Wort steht für die Figur, um die es geht?",
+        "id": "f5",
+        "fach": "er",
+        "text": "Sie wusste nicht, warum ihr Fahrrad plötzlich blau war.",
+        "hinweis": "Welches Wort steht für die Figur, um die es geht?",
       }
     - {
-        id: f6,
-        fach: ich,
-        text: "Niemand hatte mir gesagt, dass der Turm ohne Geländer war.",
-        hinweis: "Achte auch auf „mir“, „mich“ und „mein“.",
-        grenzfall: "erzählt in der Ich-Form, denn auch „mir“ und „mein“ verraten die Ich-Erzählstimme.",
+        "id": "f6",
+        "fach": "ich",
+        "text": "Niemand hatte mir gesagt, dass der Turm ohne Geländer war.",
+        "hinweis": "Achte auch auf Wörter wie „mir“ und „mich“.",
+        "grenzfall": "erzählt in der Ich-Form, denn auch „mir“ verrät die Ich-Erzählstimme.",
       }
     - {
-        id: f7,
-        fach: er,
-        text: "„Wo ist meine Brille?“, fragte der alte Herr Petrov.",
-        hinweis: "Streiche die wörtliche Rede. Welches Wort bleibt für die Figur übrig?",
-        grenzfall: "erzählt in der Er-/Sie-Form: „meine“ gehört nur zur wörtlichen Rede.",
+        "id": "f7",
+        "fach": "er",
+        "text": "„Wo ist meine Brille?“, fragte der alte Herr Petrov.",
+        "hinweis": "Lass die wörtliche Rede weg. Welches Wort bleibt für die Figur übrig?",
+        "grenzfall": "erzählt in der Er-/Sie-Form: „meine“ gehört nur zur wörtlichen Rede.",
       }
     - {
-        id: f8,
-        fach: ich,
-        text: "Mein Bruder behauptet, sein Goldfisch könne rechnen.",
-        hinweis: "Achte auf „mein“, „mir“, „mich“.",
-        grenzfall: "erzählt in der Ich-Form, obwohl es um den Bruder geht: „Mein“ zeigt, dass die Erzählstimme dazugehört.",
+        "id": "f8",
+        "fach": "ich",
+        "text": "Mein Bruder behauptet, sein Goldfisch könne rechnen.",
+        "hinweis": "Achte auch auf Wörter wie „mein“ und „unser“.",
+        "grenzfall": "erzählt in der Ich-Form, obwohl es um den Bruder geht: „Mein“ zeigt, dass die Erzählstimme dazugehört.",
+      }
+    - {
+        "id": "f9",
+        "fach": "ich",
+        "text": "Am Abend saßen wir auf dem Dach, und unsere Füße baumelten.",
+        "hinweis": "Wer steckt in „wir“?",
+        "grenzfall": "erzählt in der Ich-Form: Wer „wir“ sagt, gehört selbst dazu.",
+      }
+    - {
+        "id": "f10",
+        "fach": "er",
+        "text": "Wer den Zettel geschrieben hatte, ahnte Frau Lange noch nicht.",
+        "hinweis": "Welches Wort steht für die Figur, um die es geht?",
+      }
+    - {
+        "id": "f11",
+        "fach": "er",
+        "text": "„Uns erwischt keiner“, flüsterte Pia ihrem Hund zu.",
+        "hinweis": "Lass die wörtliche Rede weg. Welches Wort bleibt für die Figur übrig?",
+        "grenzfall": "erzählt in der Er-/Sie-Form: „Uns“ sagt nur Pia in wörtlicher Rede.",
+      }
+    - {
+        "id": "f12",
+        "fach": "ich",
+        "text": "Dass der Hamster Klavier spielen konnte, überraschte sogar mich.",
+        "hinweis": "Achte auch auf Wörter wie „mir“ und „mich“.",
       }
