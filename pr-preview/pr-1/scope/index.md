@@ -59,6 +59,34 @@ Ein Motiv ist ein wiederkehrender Baustein von Geschichten: Freundschaft, Reise,
 
 Dasselbe Motiv (Heimkehr) in zwei Geschichten erkennen, belegen und die Gestaltung vergleichen.
 
+## Die Ballade
+
+### Das brauchst du hier
+
+Wiederholung: Vers, Strophe und Reim in einem Gedicht.
+
+### Drei in einem
+
+Die Ballade verbindet Erzählen (Handlung), Gedicht (Vers, Strophe, Reim) und Drama (Rede und Gegenrede).
+
+### Erlkönig: Stimmen in der Nacht
+
+„Erlkönig“: Rede und Gegenrede von Vater, Sohn und Erlkönig, die Erzählstimme, die Figur Erlkönig.
+
+### John Maynard: Ballade und Bericht
+
+„John Maynard“: Handlung in Stufen, Höhepunkt, Vergleich mit einer Erzählung über dasselbe Geschehen.
+
+## Das lyrische Ich
+
+### Wer spricht im Gedicht?
+
+Das lyrische Ich (lyrischer Sprecher) ist nicht die Autorin oder der Autor, auch im Gedicht ohne „ich“ spricht jemand.
+
+### Die Sprechsituation
+
+Sprechsituation: Wer spricht, zu wem, wo und wann, in welcher Lage und Stimmung; mit Versen belegen.
+
 ## Gehört nicht dazu
 
 - Erzählverhalten (auktorial, personal, neutral) und Erzählzeit

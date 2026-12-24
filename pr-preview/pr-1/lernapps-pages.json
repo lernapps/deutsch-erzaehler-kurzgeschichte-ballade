@@ -78,6 +78,46 @@
       "competencies": [
         "motiv-erkennen"
       ]
+    },
+    {
+      "path": "ballade/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/vers-strophe-reim"
+    },
+    {
+      "path": "ballade/merkmale/",
+      "title": "Drei in einem",
+      "competencies": [
+        "ballade"
+      ]
+    },
+    {
+      "path": "ballade/erlkoenig/",
+      "title": "Erlkönig: Stimmen in der Nacht",
+      "competencies": [
+        "ballade"
+      ]
+    },
+    {
+      "path": "ballade/john-maynard/",
+      "title": "John Maynard: Ballade und Bericht",
+      "competencies": [
+        "ballade"
+      ]
+    },
+    {
+      "path": "lyrisches-ich/wer-spricht/",
+      "title": "Wer spricht im Gedicht?",
+      "competencies": [
+        "lyrisches-ich"
+      ]
+    },
+    {
+      "path": "lyrisches-ich/sprechsituation/",
+      "title": "Die Sprechsituation",
+      "competencies": [
+        "lyrisches-ich"
+      ]
     }
   ]
 }
