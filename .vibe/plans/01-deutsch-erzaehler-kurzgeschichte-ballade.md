@@ -1,8 +1,8 @@
 ---
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
-archetype: null
-phase: explore
+archetype: explainer
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -34,6 +34,21 @@ Kinder fragen bei jedem Text: Wer erzählt oder spricht, und von wo aus? Sie unt
 - Modell: Erzähler-Kamera (K-08, noch in keiner App). Weiter K-06, K-07, K-05, K-16.
 - Quellen: Auftrag, Regeln und Überblick aus dem Spiegel `docs/konzepte/epic/` (app-templates, Branch konzepte/deutsch), Lernlandkarte https://lernapps.net/apps/map/deutsch.json.
 - Texte: gemeinfrei oder selbst geschrieben. Jeder Wortlaut wird vor dem Einbau an einer Quelle geprüft.
+- Üben (Muster): zuordnen und sortieren (Kamera, Steckbrief), ordnen (Treppe, Kurve), Stellen markieren (K-16), Erklärung oder Wirkung unter plausiblen Optionen wählen, am Kapitelende offene Aufgabe mit Checkliste und Musterlösung.
+
+Wie die Kinder zum Baustein kommen, und welche Fehlvorstellung die Rückmeldung fängt:
+
+- erzaehler-und-autor: Sätze prüfen mit der Frage „Lebt diese Person in unserer Welt oder in der erzählten?“; Fehler: Autor = Erzähler.
+- fiktionalitaetssignale: Signale in Textanfängen finden und Bericht mit Erzählung vergleichen; Fehler: „Könnte passieren, also nicht erfunden“.
+- erzaehlform: Kamera verstellen und sehen, was sich ändert; Fehler: „ich“ in wörtlicher Rede macht einen Ich-Erzähler.
+- kurzgeschichte: Merkmale an Stellen zeigen, Kurve mit fehlenden Teilen; Fehler: „kurz“ genügt.
+- motiv-erkennen: Figuren und Ort wegdenken; Fehler: Thema oder Gegenstand für Motiv halten.
+- ballade: Stellen den drei Feldern zuordnen; Fehler: jedes lange Gedicht ist eine Ballade.
+- lyrisches-ich: Frage „Steht das im Gedicht?“; Fehler: das Ich ist der Dichter.
+
+Umfang: alles aus dem Auftrag, nur Deutsch. Nicht hier: Erzählverhalten, Erzählzeit, Novelle, Metrum, Gedichtvergleich, Filmkamera (E25, E30, E31).
+
+Geöffnete Quellen: lernapps/apps#1497 und #488 (Spiegel in app-templates, konzepte/deutsch), K-05 bis K-08 und K-16 dort, Lernlandkarte deutsch.json; „Das Brot“: teachsam.de und studyflix (Vergleich zweier Fassungen; teachsam nennt Borchert, Das Gesamtwerk, Rowohlt 1949/2009, S. 320-322).
 
 ## Explore
 
@@ -44,48 +59,52 @@ Kinder fragen bei jedem Text: Wer erzählt oder spricht, und von wo aus? Sie unt
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
       and that you do the technical part (GitHub) at the end.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
+- [x] (skipped: Die Antworten stehen im Auftrag lernapps/apps#1497, siehe Answers) Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
       assignment. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-<!-- archetype: explore -->
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+      archetype" under the topic "Look and feel" of "Answers".
+- [x] (skipped: Alle Themen aus dem Auftrag, unter Answers) Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-<!-- archetype: explore-structure -->
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+      skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Antwort der Orchestrator-Session zum Checkpoint Recherche: Borchert ist gemeinfrei, such den Wortlaut und gleiche zwei Fassungen ab; K-08 baust du zuerst; Balladen von Goethe und Fontane sind gut. Weiter mit dem Plan.
 
 ### Answers
 
 <!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+Aus dem Auftrag lernapps/apps#1497 (kein Interview; der Auftrag ist fertig entworfen, fachliche Fragen beantwortet der Orchestrator):
+
+- Goal: „Ich frage bei jedem Text: Wer erzählt oder spricht hier, und von wo aus?“
+- Learners: Deutsch als Muttersprache, Richtstufe 7-8.
+- Model and focus: die Deutsch-Explainer aus Welle 1; Erzähler-Kamera als tragendes Modell.
+- Hurdles: Autor mit Erzähler oder lyrischem Ich verwechseln; „ich“ in wörtlicher Rede für einen Ich-Erzähler halten.
+- Content: aus dem Auftrag; gemeinfreie oder selbst geschriebene Texte.
+- Amount: sechs Kapitel mit sieben Bausteinen.
+- Languages: nur Deutsch.
+- Look and feel: das der Laufzeit.
+- Terms: Fachausdrücke wie in den KMK-Bildungsstandards.
+- Finding the app: (guess) „Erzähler, Kurzgeschichte, Ballade, lyrisches Ich“.
 
 ## Plan
 
@@ -96,10 +115,11 @@ Kinder fragen bei jedem Text: Wer erzählt oder spricht, und von wo aus? Sie unt
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-<archetype>-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-<!-- archetype: plan -->
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+      opening task, the change of activity, the reward, the story.
 - [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
@@ -112,9 +132,24 @@ Kinder fragen bei jedem Text: Wer erzählt oder spricht, und von wo aus? Sie unt
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- archetype: content-method -->
+Seiten (Kapitel/Seite: Baustein):
+
+- wer-erzaehlt/das-brauchst-du (recap fiktion-und-wirklichkeit) · autor-und-erzaehler (erzaehler-und-autor) · signale (fiktionalitaetssignale)
+- erzaehlform/ich-oder-er (erzaehlform, Musterseite) · kamera (erzaehlform: Sicht, Abstand, Wirkung)
+- kurzgeschichte/das-brauchst-du (recap handlung-erschliessen, epik-lyrik-dramatik) · merkmale · aufbau · das-brot (alle kurzgeschichte)
+- motive/motive-erkennen · motive-vergleichen (motiv-erkennen)
+- ballade/das-brauchst-du (recap vers-strophe-reim) · merkmale · erlkoenig (ballade)
+- lyrisches-ich/wer-spricht · sprechsituation (lyrisches-ich)
+
+Muster je Seite, von leicht zu schwer: Einstiegsfrage, Erklärung mit Beispiel, Gegenbeispiel und typischem Fehler, erkennen, anwenden an neuem Text; am Ende jedes Kapitels eine offene Aufgabe mit Prüfpunkten und Musterlösung.
+
+Komponenten:
+- ErzaehlerKamera: neu nach K-08 (bestimmen, waehlen, verschieben); Daten src/data/szenen.yaml. Kein Block zeigt Fassungen.
+- Sortieren (Kopie E14): Autor/Erzählstimme/lyrisches Ich, Fiktionssignale. Steckbrief (Kopie E15): Kurzgeschichte/Märchen, Motive, Ballade. Erzaehlkurve (Kopie E11, Zusatz „fehlt“ und Wendepunkt). Handlungstreppe, Figurenkarte (Kopie E14). TextReader, MarkingExercise (Plattform).
+
+Texte: eigene (CC BY 4.0); „Das Brot“ (Borchert); Balladen „Erlkönig“ (Goethe) und „John Maynard“ (Fontane), Wortlaut an Wikisource geprüft; Gedichte gemeinfrei. Die App prüft keine freien Texte.
+
+Weiteres Kapitel: neuer Ordner in src/, in app.yaml und chapter.yaml eintragen, Texte in src/texts/, Karten in src/data/.
 
 ## Code
 
@@ -126,17 +161,27 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 ### Tasks
 
 - [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
-      `npx --no -- lernapps create --archetype <archetype>`.
+      `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-<archetype>`.
-<!-- archetype: code-start -->
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Load skill `lernapps-explainer`.
+- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+      skill `lernapps-explainer` names for this app's content.
+- [ ] Decide whether the app needs `scope`, as "`scope`" in
+      `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
+- [ ] Musterseite erzaehlform/ich-oder-er mit ErzaehlerKamera (bestimmen, waehlen, verschieben), Sortieren der Fälle mit ich in wörtlicher Rede, Wirkung wählen, offene Aufgabe
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 1 Wer erzählt hier: Wiederholung, Autor und Erzähler, Signale (Sortieren, Textpaar)
+- [ ] Kapitel 2 zweite Seite: Sicht, Abstand und Wirkung mit der Kamera
+- [ ] Kapitel 3 Kurzgeschichte: Steckbrief, Kurve, Treppe, Das Brot mit Markierübung und offener Aufgabe
+- [ ] Kapitel 4 Motive: Steckbrief Motive, zwei Geschichten vergleichen
+- [ ] Kapitel 5 Ballade: Steckbrief, Erlkönig (Figurenkarte, Treppe), John Maynard
+- [ ] Kapitel 6 Lyrisches Ich: Sortieren, Sprechsituation, offene Aufgabe
+<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
@@ -154,7 +199,8 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Tasks
 
-<!-- archetype: commit-start -->
+- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+      decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
