@@ -35,6 +35,35 @@
       "competencies": [
         "erzaehlform"
       ]
+    },
+    {
+      "path": "kurzgeschichte/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/epik-lyrik-dramatik",
+        "deutsch/handlung-erschliessen"
+      ]
+    },
+    {
+      "path": "kurzgeschichte/merkmale/",
+      "title": "Was eine Kurzgeschichte ausmacht",
+      "competencies": [
+        "kurzgeschichte"
+      ]
+    },
+    {
+      "path": "kurzgeschichte/aufbau/",
+      "title": "Ohne Einleitung, mit Wendepunkt",
+      "competencies": [
+        "kurzgeschichte"
+      ]
+    },
+    {
+      "path": "kurzgeschichte/das-brot/",
+      "title": "Eine Kurzgeschichte: Das Brot",
+      "competencies": [
+        "kurzgeschichte"
+      ]
     }
   ]
 }

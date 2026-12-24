@@ -22,11 +22,9 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=erfunden`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/wer-erzaehlt/das-brauchst-du/?via=tutor#erfunden`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -51,17 +49,3 @@ Kannst du das schon? Ich kann unterscheiden, ob ein Text von Fiktion und Wirklic
 - **Nicht fiktional** ist ein Text, der über unsere Welt Auskunft geben will, zum Beispiel ein Bericht.
 
 Auch eine erfundene Geschichte kann ganz alltäglich sein. Und sie kann echte Orte nennen.
-
-- Aufgabe `erfunden` (unten)
-
-### Aufgabe erfunden
-
-- Aufgabe: „Am Kölner Hauptbahnhof verpasste Mila den Zug, den es nur in ihrem Buch gab.“ Aus welchem Text könnte der Satz stammen?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Aus einem Roman – Richtig: Den Bahnhof gibt es, Mila und ihr Zug sind erfunden.
-  - ✗ Aus einem Fahrplan – Ein Fahrplan nennt Züge, die fahren. Er erzählt nichts über eine Mila.
-  - ✗ Aus einem Unfallbericht der Polizei – Ein Bericht schreibt nur auf, was geschehen ist, und erfindet keinen Zug.
-- Lösung: Aus einem Roman
-- Erklärung: Ein echter Ort macht eine Geschichte noch nicht wahr.
-- Link: [../?via=tutor#erfunden](../?via=tutor#erfunden)
