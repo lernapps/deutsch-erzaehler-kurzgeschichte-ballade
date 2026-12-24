@@ -205,8 +205,9 @@ Weiteres Kapitel: neuer Ordner in src/, in app.yaml und chapter.yaml eintragen, 
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+      Creator: Alles darf nach den letzten Überarbeitungen nach Fable Review Live gehen
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
 - [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
@@ -247,12 +248,17 @@ Weiteres Kapitel: neuer Ordner in src/, in app.yaml und chapter.yaml eintragen, 
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit. Checkpoints Recherche, Plan, Musterseite und Veröffentlichen bestätigt; PR #1 gemergt. Stand 2026-12-24: Der
+Lauf „Pages“ auf `main` wartet noch, die App ist unter ihrer Adresse noch nicht erreichbar (404). Katalogeintrag offen.
+Zwei Aufgaben aus früheren Phasen sind nicht abgehakt (Skill `lernapps-explainer-design` laden, Seiten zuordnen); die
+Zuordnung steht unter „Content method“.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Zwei, beide über die Orchestrator-Session: Musterseite (Ja, mit einer Änderung am Einstieg) und Veröffentlichen (Ja).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Name zum Finden der App („Finding the app“).
+- „Das Brot“: Wortlaut nur an zwei Online-Kopien verglichen, nicht an der Druckausgabe.
+- Die Erzählkurve hat nur eine Geschichte.
