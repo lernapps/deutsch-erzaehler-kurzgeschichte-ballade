@@ -60,6 +60,10 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 
 - Aufgabe `lage` (unten)
 
+- Aufgabe `kippt` (unten)
+
+- Aufgabe `form-sicht` (unten)
+
 - Aufgabe `wende` (unten)
 
 - Aufgabe `marking-exercise` (unten)
@@ -79,6 +83,30 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 - Lösung: Sie weiß, dass ihr Mann heimlich Brot gegessen hat, und deckt seine Ausrede.
 - Erklärung: Was die Figuren sagen, ist nicht immer, was sie meinen.
 - Link: [../?via=tutor#lage](../?via=tutor#lage)
+
+### Aufgabe kippt
+
+- Aufgabe: An welcher Stelle kippt für die Frau alles?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Als sie den Brotteller, das Messer und die Krümel sieht. – Richtig: Ab jetzt weiß sie, dass er heimlich gegessen hat, und muss entscheiden, was sie sagt.
+  - ✗ Als sie aufwacht und auf die Uhr achtet. – Da weiß sie noch nichts. Etwas stört sie, aber nichts hat sich geändert.
+  - ✗ Als beide wieder im Bett liegen und vom Wind reden. – Da hat sie sich längst entschieden mitzuspielen.
+- Lösung: Als sie den Brotteller, das Messer und die Krümel sieht.
+- Erklärung: Am Wendepunkt ändert sich, was eine Figur weiß oder tut.
+- Link: [../?via=tutor#kippt](../?via=tutor#kippt)
+
+### Aufgabe form-sicht
+
+- Aufgabe: „Sie sieht doch schon alt aus, dachte er“ (Zeile 34). Und in Zeile 30 steht, was sie über ihn findet. Wie wird erzählt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Er-/Sie-Form, und die Stimme sieht in beide hinein. – Richtig: Du erfährst die Gedanken von ihm und von ihr.
+  - ✗ Er-/Sie-Form, und die Stimme sieht alles nur von außen. – Gedanken kann man von außen nicht sehen.
+  - ✗ Ich-Form, denn im Text kommt „ich“ vor. – „Ich“ steht in wörtlicher Rede und in Gedanken der Figuren. Die Stimme sagt „sie“ und „er“.
+- Lösung: Er-/Sie-Form, und die Stimme sieht in beide hinein.
+- Erklärung: Die Kamera aus Kapitel 2 hilft auch hier.
+- Link: [../?via=tutor#form-sicht](../?via=tutor#form-sicht)
 
 ### Aufgabe wende
 
@@ -102,7 +130,7 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
   - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
 - Link zu Nummer n: `../?marking-exercise=n&via=tutor#marking-exercise`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Markiere, woran die Frau merkt, dass ihr Mann nicht neben ihr liegt. Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum sie aufgewacht war. Ach so! In der Küche hatte jemand gegen einen Stuhl gestoßen. Sie horchte nach der Küche. Es war still. Es war zu still und als sie mit der Hand über das Bett neben sich fuhr, fand sie es leer. Das war es, was es so besonders still gemacht hatte: sein Atem fehlte. Sie stand auf und tappte durch die dunkle Wohnung zur Küche. In der Küche trafen sie sich. Die Uhr war halb drei. Sie sah etwas Weißes am Küchenschrank stehen. Sie machte Licht. Sie standen sich im Hemd gegenüber. Nachts. Um halb drei. In der Küche. Auf dem Küchentisch stand der Brotteller. Sie sah, dass er sich Brot abgeschnitten hatte. Das Messer lag noch neben dem Teller. Und auf der Decke lagen Brotkrümel. Wenn sie abends zu Bett gingen, machte sie immer das Tischtuch sauber. Jeden Abend. Aber nun lagen Krümel auf dem Tuch. Und das Messer lag da. Sie fühlte, wie die Kälte der Fliesen langsam an ihr hochkroch. Und sie sah von dem Teller weg. „Ich dachte, hier wäre was“, sagte er und sah in der Küche umher. „Ich habe auch was gehört“, antwortete sie, und dabei fand sie, dass er nachts im Hemd doch schon recht alt aussah. So alt wie er war. Dreiundsechzig. Tagsüber sah er manchmal jünger aus. Sie sieht doch schon alt aus, dachte er, im Hemd sieht sie doch ziemlich alt aus. Aber das liegt vielleicht an den Haaren. Bei den Frauen liegt das nachts immer an den Haaren. Die machen dann auf einmal so alt. „Du hättest Schuhe anziehen sollen. So barfuß auf den kalten Fliesen. Du erkältest dich noch.“ Sie sah ihn nicht an, weil sie nicht ertragen konnte, dass er log. Dass er log, nachdem sie neununddreißig Jahre verheiratet waren. → Lösung: - Z. 8: „als sie mit der Hand über das Bett neben sich fuhr, fand sie es leer.“
+  - Nr. 1: Die Geschichte beginnt mittenrein. Markiere den Satz, mit dem sie das tut. Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum sie aufgewacht war. Ach so! In der Küche hatte jemand gegen einen Stuhl gestoßen. Sie horchte nach der Küche. Es war still. Es war zu still und als sie mit der Hand über das Bett neben sich fuhr, fand sie es leer. Das war es, was es so besonders still gemacht hatte: sein Atem fehlte. Sie stand auf und tappte durch die dunkle Wohnung zur Küche. In der Küche trafen sie sich. Die Uhr war halb drei. Sie sah etwas Weißes am Küchenschrank stehen. Sie machte Licht. Sie standen sich im Hemd gegenüber. Nachts. Um halb drei. In der Küche. Auf dem Küchentisch stand der Brotteller. Sie sah, dass er sich Brot abgeschnitten hatte. Das Messer lag noch neben dem Teller. Und auf der Decke lagen Brotkrümel. Wenn sie abends zu Bett gingen, machte sie immer das Tischtuch sauber. Jeden Abend. Aber nun lagen Krümel auf dem Tuch. Und das Messer lag da. Sie fühlte, wie die Kälte der Fliesen langsam an ihr hochkroch. Und sie sah von dem Teller weg. „Ich dachte, hier wäre was“, sagte er und sah in der Küche umher. „Ich habe auch was gehört“, antwortete sie, und dabei fand sie, dass er nachts im Hemd doch schon recht alt aussah. So alt wie er war. Dreiundsechzig. Tagsüber sah er manchmal jünger aus. Sie sieht doch schon alt aus, dachte er, im Hemd sieht sie doch ziemlich alt aus. Aber das liegt vielleicht an den Haaren. Bei den Frauen liegt das nachts immer an den Haaren. Die machen dann auf einmal so alt. „Du hättest Schuhe anziehen sollen. So barfuß auf den kalten Fliesen. Du erkältest dich noch.“ Sie sah ihn nicht an, weil sie nicht ertragen konnte, dass er log. Dass er log, nachdem sie neununddreißig Jahre verheiratet waren. → Lösung: - Z. 1: „Plötzlich wachte sie auf.“
   - Nr. 2: Markiere den Satz, in dem die Stimme zum ersten Mal verrät, was der Mann über das Aussehen seiner Frau denkt. Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum sie aufgewacht war. Ach so! In der Küche hatte jemand gegen einen Stuhl gestoßen. Sie horchte nach der Küche. Es war still. Es war zu still und als sie mit der Hand über das Bett neben sich fuhr, fand sie es leer. Das war es, was es so besonders still gemacht hatte: sein Atem fehlte. Sie stand auf und tappte durch die dunkle Wohnung zur Küche. In der Küche trafen sie sich. Die Uhr war halb drei. Sie sah etwas Weißes am Küchenschrank stehen. Sie machte Licht. Sie standen sich im Hemd gegenüber. Nachts. Um halb drei. In der Küche. Auf dem Küchentisch stand der Brotteller. Sie sah, dass er sich Brot abgeschnitten hatte. Das Messer lag noch neben dem Teller. Und auf der Decke lagen Brotkrümel. Wenn sie abends zu Bett gingen, machte sie immer das Tischtuch sauber. Jeden Abend. Aber nun lagen Krümel auf dem Tuch. Und das Messer lag da. Sie fühlte, wie die Kälte der Fliesen langsam an ihr hochkroch. Und sie sah von dem Teller weg. „Ich dachte, hier wäre was“, sagte er und sah in der Küche umher. „Ich habe auch was gehört“, antwortete sie, und dabei fand sie, dass er nachts im Hemd doch schon recht alt aussah. So alt wie er war. Dreiundsechzig. Tagsüber sah er manchmal jünger aus. Sie sieht doch schon alt aus, dachte er, im Hemd sieht sie doch ziemlich alt aus. Aber das liegt vielleicht an den Haaren. Bei den Frauen liegt das nachts immer an den Haaren. Die machen dann auf einmal so alt. „Du hättest Schuhe anziehen sollen. So barfuß auf den kalten Fliesen. Du erkältest dich noch.“ Sie sah ihn nicht an, weil sie nicht ertragen konnte, dass er log. Dass er log, nachdem sie neununddreißig Jahre verheiratet waren. → Lösung: - Z. 34: „Sie sieht doch schon alt aus, dachte er, im Hemd sieht sie doch ziemlich alt aus.“
   - Nr. 3: Markiere, was die Frau nicht ertragen kann. Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum sie aufgewacht war. Ach so! In der Küche hatte jemand gegen einen Stuhl gestoßen. Sie horchte nach der Küche. Es war still. Es war zu still und als sie mit der Hand über das Bett neben sich fuhr, fand sie es leer. Das war es, was es so besonders still gemacht hatte: sein Atem fehlte. Sie stand auf und tappte durch die dunkle Wohnung zur Küche. In der Küche trafen sie sich. Die Uhr war halb drei. Sie sah etwas Weißes am Küchenschrank stehen. Sie machte Licht. Sie standen sich im Hemd gegenüber. Nachts. Um halb drei. In der Küche. Auf dem Küchentisch stand der Brotteller. Sie sah, dass er sich Brot abgeschnitten hatte. Das Messer lag noch neben dem Teller. Und auf der Decke lagen Brotkrümel. Wenn sie abends zu Bett gingen, machte sie immer das Tischtuch sauber. Jeden Abend. Aber nun lagen Krümel auf dem Tuch. Und das Messer lag da. Sie fühlte, wie die Kälte der Fliesen langsam an ihr hochkroch. Und sie sah von dem Teller weg. „Ich dachte, hier wäre was“, sagte er und sah in der Küche umher. „Ich habe auch was gehört“, antwortete sie, und dabei fand sie, dass er nachts im Hemd doch schon recht alt aussah. So alt wie er war. Dreiundsechzig. Tagsüber sah er manchmal jünger aus. Sie sieht doch schon alt aus, dachte er, im Hemd sieht sie doch ziemlich alt aus. Aber das liegt vielleicht an den Haaren. Bei den Frauen liegt das nachts immer an den Haaren. Die machen dann auf einmal so alt. „Du hättest Schuhe anziehen sollen. So barfuß auf den kalten Fliesen. Du erkältest dich noch.“ Sie sah ihn nicht an, weil sie nicht ertragen konnte, dass er log. Dass er log, nachdem sie neununddreißig Jahre verheiratet waren. → Lösung: - Z. 41: „Sie sah ihn nicht an, weil sie nicht ertragen konnte, dass er log.“
 
@@ -114,7 +142,7 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
   - P1 (Inhalt) Drei Merkmale sind genannt. Quelle: [/kurzgeschichte/merkmale/#regel](../../../kurzgeschichte/merkmale/#regel)
   - P2 (Inhalt) Jedes Merkmal hat eine Textstelle mit Zeile. Quelle: [/kurzgeschichte/das-brot/#text](../../../kurzgeschichte/das-brot/#text)
   - P3 (Inhalt) Jede Stelle ist erklärt, nicht nur abgeschrieben. Quelle: [/kurzgeschichte/merkmale/#regel](../../../kurzgeschichte/merkmale/#regel)
-- Musterantwort: Zum Beispiel: - Unvermittelter Anfang: „Plötzlich wachte sie auf.“ (Zeile 1). Niemand wird vorgestellt. - Alltägliche Situation: Es geht um Brot und Krümel auf dem Tisch. Das ist Alltag, aber für die beiden ernst. - Offenes Ende: „Erst nach einer Weile setzte sie sich unter die Lampe an den Tisch.“ Was sie dabei denken, bleibt offen.
+- Musterantwort: Zum Beispiel: - Unvermittelter Anfang: „Plötzlich wachte sie auf.“ (Zeile 1). Niemand wird vorgestellt. - Alltägliche Situation (Zeile 19–22): „Auf dem Küchentisch stand der Brotteller.“ Es geht um Brot und Krümel. - Offenes Ende: „Erst nach einer Weile setzte sie sich unter die Lampe an den Tisch.“ (Zeile 95) Was sie dabei denken, bleibt offen.
 - Tipp der App: Nimm den Anfang, die Figuren oder das Ende. Dazu findest du leicht Belege.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)

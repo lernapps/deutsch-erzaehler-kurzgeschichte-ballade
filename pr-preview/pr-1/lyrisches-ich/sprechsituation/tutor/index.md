@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=zu-wem`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=brunnen-fragen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/lyrisches-ich/sprechsituation/?via=tutor#zu-wem`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/lyrisches-ich/sprechsituation/?via=tutor#brunnen-fragen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -65,7 +65,11 @@ Manchmal verrät ein Gedicht nicht, wo oder wann. Schreib dann „bleibt offen�
 
 Interaktiv: Der du von dem Himmel bist, Alles Leid und Schmerzen stillest, Den, der doppelt elend ist, Doppelt mit Erquickung füllest, Ach ich bin des Treibens müde! Was soll all der Schmerz und Lust? Süßer Friede, Komm, ach komm in meine Brust!
 
+**Erquickung** bedeutet Erfrischung, Stärkung. **Des Treibens müde** heißt: vom Umherziehen und Getriebe erschöpft.
+
 ### Übung
+
+- Aufgabe `brunnen-fragen` (unten)
 
 - Aufgabe `zu-wem` (unten)
 
@@ -74,6 +78,18 @@ Interaktiv: Der du von dem Himmel bist, Alles Leid und Schmerzen stillest, Den, 
 - Aufgabe `sprechsituation-beschreiben` (unten)
 
 - Aufgabe `neues-gedicht` (unten)
+
+### Aufgabe brunnen-fragen
+
+- Aufgabe: Denk an „Der römische Brunnen“. Zu wem spricht die Stimme dort, und wann?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Zu niemandem Bestimmten, und wann, bleibt offen. – Richtig: Es gibt kein „du“ und keine Zeitangabe. Auch das ist eine Antwort.
+  - ✗ Zum Wasser, denn es kommt am häufigsten vor. – Das Wasser wird beschrieben, nicht angeredet.
+  - ✗ Zum Dichter, am Mittag in Rom. – Weder ein Mittag noch eine Anrede stehen im Gedicht.
+- Lösung: Zu niemandem Bestimmten, und wann, bleibt offen.
+- Erklärung: Erfinde nichts dazu, was nicht im Gedicht steht.
+- Link: [../?via=tutor#brunnen-fragen](../?via=tutor#brunnen-fragen)
 
 ### Aufgabe zu-wem
 
@@ -107,20 +123,20 @@ Interaktiv: Der du von dem Himmel bist, Alles Leid und Schmerzen stillest, Den, 
   - P1 (Inhalt) Du sprichst vom lyrischen Ich, nicht vom Dichter. Quelle: [/lyrisches-ich/wer-spricht/#regel](../../../lyrisches-ich/wer-spricht/#regel)
   - P2 (Inhalt) Anrede, Lage und Stimmung sind genannt. Quelle: [/lyrisches-ich/sprechsituation/#regel](../../../lyrisches-ich/sprechsituation/#regel)
   - P3 (Inhalt) Ein Vers belegt deine Aussage. Quelle: [/lyrisches-ich/sprechsituation/#gedicht](../../../lyrisches-ich/sprechsituation/#gedicht)
-- Musterantwort: Das lyrische Ich wendet sich an den Frieden („Süßer Friede, / Komm, ach komm in meine Brust!“). Es fühlt sich unruhig und müde („Ach ich bin des Treibens müde!“) und sehnt sich nach Ruhe. Wann und wo es spricht, bleibt offen.
+- Musterantwort: Das lyrische Ich wendet sich an den Frieden („Süßer Friede, / Komm, ach komm in meine Brust!“). Es fühlt sich unruhig und müde („Ach ich bin des Treibens müde!“) und sehnt sich nach Ruhe. Wo genau es spricht, steht nicht da; der Titel deutet an: ein Wanderer in der Nacht.
 - Tipp der App: Beginne mit „Das lyrische Ich …“ und suche zuerst den Vers, der sagt, wie es sich fühlt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sprechsituation-beschreiben](../?via=tutor#sprechsituation-beschreiben)
 
 ### Aufgabe neues-gedicht
 
-- Aufgabe: Ein Gedicht, das du noch nicht kennst: „Der Stuhl am Fenster steht noch da, die Tasse ist schon lange kalt. Ich zähle jeden Schritt im Flur, und keiner macht vor meiner Halt.“ Schreib zwei Dinge auf, die im Gedicht **stehen**, und zwei, die du nur **vermutest**. Begründe eine Vermutung mit einem Vers.
+- Aufgabe: Ein Gedicht, das du noch nicht kennst: „Der Stuhl am Fenster steht noch da, die Tasse ist schon lange kalt. Ich zähle jeden Schritt im Flur, doch vor der Tür macht keiner Halt.“ Schreib zwei Dinge auf, die im Gedicht **stehen**, und zwei, die du nur **vermutest**. Begründe eine Vermutung mit einem Vers.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Zwei Aussagen stehen wörtlich im Gedicht. Quelle: [/lyrisches-ich/wer-spricht/#regel](../../../lyrisches-ich/wer-spricht/#regel)
   - P2 (Inhalt) Zwei sind als Vermutung gekennzeichnet. Quelle: [/lyrisches-ich/wer-spricht/#regel](../../../lyrisches-ich/wer-spricht/#regel)
   - P3 (Inhalt) Eine Vermutung stützt sich auf einen Vers. Quelle: [/lyrisches-ich/sprechsituation/#regel](../../../lyrisches-ich/sprechsituation/#regel)
-- Musterantwort: Im Gedicht steht: Die Tasse ist kalt. Die Stimme zählt Schritte im Flur. Vermutet: Die Stimme wartet auf jemanden („keiner macht vor meiner Halt“). Sie ist einsam. Wer fehlt und warum, steht nirgends, und ob es um die Dichterin selbst geht, auch nicht.
-- Tipp der App: „Vor meiner“ heißt hier „vor meiner Tür“. Frag bei jeder Aussage, ob du mit dem Finger darauf zeigen kannst.
+- Musterantwort: Im Gedicht steht: Die Tasse ist kalt. Die Stimme zählt Schritte im Flur. Vermutet: Die Stimme wartet auf jemanden („vor der Tür macht keiner Halt“). Sie ist einsam. Wer fehlt und warum, steht nirgends, und ob es um die Dichterin selbst geht, auch nicht.
+- Tipp der App: Frag bei jeder Aussage, ob du mit dem Finger darauf zeigen kannst.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#neues-gedicht](../?via=tutor#neues-gedicht)

@@ -75,7 +75,7 @@ in der ein zehnjähriger Junge „ich“ sagt. Sie baut die Kamera. Der Junge is
 
 Interaktiv: Die Szene „Der letzte Bus“ in zwei Fassungen: „Ich sah die Rücklichter des Busses um die Ecke biegen.“ (Ich-Form) und „Mia sah die Rücklichter des Busses um die Ecke biegen.“ (Er-/Sie-Form).
 
-Stell die Form um. Die geänderten Wörter sind unterstrichen. Welche Wörter sind es, und was bleibt gleich?
+Stell die Form um. Die geänderten Wörter sind unterstrichen: Namen und Fürwörter. Gedanken und Gefühle bleiben gleich, die Form ändert also nicht, was du über die Figur erfährst.
 
 ### Was die Form bewirkt
 
@@ -201,10 +201,10 @@ So erzählt meist ein Er-/Sie-Erzähler. Mia als Ich-Erzählerin könnte nicht s
   - Nr. 10: Lies die Szene. Stell die Kamera auf die richtige Form. **Das Referat** 1. Ich stand vor der Klasse und hielt meine Zettel vor das Gesicht. 2. Die Zettel zitterten. 3. Lukas grinste in der ersten Reihe. 4. „Ich fange jetzt an“, sagte ich, und meine Stimme kiekste. → Lösung: Form: Ich
   - Nr. 11: Lies die Szene. Stell die Kamera auf die richtige Form. **Das Referat** 1. Jonas stand vor der Klasse und starrte auf seine Zettel. 2. Die Buchstaben tanzten, und er hatte Angst, kein Wort herauszubringen. 3. Lukas grinste in der ersten Reihe. 4. „Ich fange jetzt an“, sagte Jonas, und seine Stimme kiekste. → Lösung: Form: Er/Sie
   - Nr. 12: Lies die Szene. Stell die Kamera auf die richtige Form. **Das Referat** 1. Jonas stand vor der Klasse und hielt seine Zettel vor das Gesicht. 2. Die Zettel zitterten. 3. Lukas grinste in der ersten Reihe. 4. „Ich fange jetzt an“, sagte Jonas, und seine Stimme kiekste. → Lösung: Form: Er/Sie
-  - Nr. 13: Lies die Szene. Stell die Kamera auf die richtige Form. **Der Kürbis** 1. Ich hielt den Kürbis mit beiden Händen fest. 2. Hoffentlich merkte niemand, dass er summte. 3. Frau Özdemir kam langsam an meinem Tisch vorbei. 4. „Ich höre etwas“, sagte sie, und mein Herz klopfte bis zum Hals. → Lösung: Form: Ich
+  - Nr. 13: Lies die Szene. Stell die Kamera auf die richtige Form. **Der Kürbis** 1. Ich hielt den Kürbis mit beiden Händen fest. 2. Hoffentlich merkte niemand, dass der Kürbis summte. 3. Frau Özdemir kam langsam an meinem Tisch vorbei. 4. „Ich höre etwas“, sagte sie, und mein Herz klopfte bis zum Hals. → Lösung: Form: Ich
   - Nr. 14: Lies die Szene. Stell die Kamera auf die richtige Form. **Das Referat** 1. In diesem Schuljahr hielt ich fünf Referate, und vor jedem hatte ich Angst. 2. Ich übte zu Hause vor dem Spiegel und vor dem Wellensittich. 3. Die Klasse lachte nie über mich. 4. Beim fünften Mal merkte ich, dass ich gar nicht mehr zitterte. → Lösung: Form: Ich
   - Nr. 15: Lies die Szene. Stell die Kamera auf die richtige Form. **Vom Dreimeterbrett** 1. Oben auf dem Brett stand Kaan und rührte sich nicht. 2. „Ich an deiner Stelle würde springen!“, schrie jemand vom Beckenrand. 3. Er sah zu Elif herunter, als könnte sie ihm helfen. 4. Elif tat so, als müsste sie ihre Brille putzen. → Lösung: Form: Er/Sie
-  - Nr. 16: Lies die Szene. Stell die Kamera auf die richtige Form. **Der Kürbis** 1. Paul hielt den Kürbis mit beiden Händen fest. 2. Hoffentlich merkte niemand, dass er summte. 3. Frau Özdemir kam langsam an seinem Tisch vorbei. 4. „Ich höre etwas“, sagte sie, und Pauls Herz klopfte bis zum Hals. → Lösung: Form: Er/Sie
+  - Nr. 16: Lies die Szene. Stell die Kamera auf die richtige Form. **Der Kürbis** 1. Paul hielt den Kürbis mit beiden Händen fest. 2. Hoffentlich merkte niemand, dass der Kürbis summte. 3. Frau Özdemir kam langsam an seinem Tisch vorbei. 4. „Ich höre etwas“, sagte sie, und Pauls Herz klopfte bis zum Hals. → Lösung: Form: Er/Sie
   - Nr. 17: Lies die Szene. Stell die Kamera auf die richtige Form. **Das Referat** 1. Ich stand vor der Klasse und starrte auf meine Zettel. 2. Die Buchstaben tanzten, und ich hatte Angst, kein Wort herauszubringen. 3. Lukas grinste in der ersten Reihe. 4. „Ich fange jetzt an“, sagte ich, und meine Stimme kiekste. → Lösung: Form: Ich
 
 ### Aufgabe wirkung-begruenden

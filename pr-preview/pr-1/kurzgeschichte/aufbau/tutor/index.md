@@ -60,6 +60,8 @@ Eine Erzählung hat oft Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Die
 
 - Aufgabe `handlungstreppe` (unten)
 
+- Aufgabe `einleitung` (unten)
+
 - Aufgabe `warum-offen` (unten)
 
 ### Aufgabe fehlt-was
@@ -69,7 +71,7 @@ Eine Erzählung hat oft Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Die
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Schluss wurde vergessen. – Ein Autor kann ein Ende bewusst offenlassen. Vergessen ist das nicht.
   - ✓ Das Ende ist offen, du sollst selbst weiterdenken. – Richtig: Du erfährst nicht, ob er klingelt.
-  - ✗ Die Geschichte kann nur ein Gedicht sein. – Offene Enden gibt es in vielen Textsorten, vor allem in Kurzgeschichten.
+  - ✗ Die Geschichte bricht ab, weil nichts mehr geschehen kann. – Es kann durchaus weitergehen: Er kann klingeln oder umkehren. Gerade das bleibt offen.
 - Lösung: Das Ende ist offen, du sollst selbst weiterdenken.
 - Erklärung: Ein offenes Ende ist ein Stilmittel.
 - Link: [../?via=tutor#fehlt-was](../?via=tutor#fehlt-was)
@@ -156,8 +158,19 @@ Eine Erzählung hat oft Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Die
   - Nr. 36: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Sie geht hinüber und klopft. - Die Gartenbank ihres Nachbarn bleibt leer. - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
   - Nr. 37: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ - Sie geht hinüber und klopft. - Die Gartenbank ihres Nachbarn bleibt leer. - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
   - Nr. 38: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Sie geht hinüber und klopft. - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Die Gartenbank ihres Nachbarn bleibt leer. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
-  - Nr. 39: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Die Gartenbank ihres Nachbarn bleibt leer. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Sie geht hinüber und klopft. → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
-- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe einleitung
+
+- Aufgabe: Welcher Anfang wäre eine Einleitung, wie sie „Der Anruf“ gerade nicht hat?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Und dann klingelte es schon wieder.“ – Das setzt mitten im Geschehen ein.
+  - ✓ „Finn und Noah spielten seit drei Jahren in derselben Mannschaft und gingen in dieselbe Klasse.“ – Richtig: Figuren und Lage werden vorgestellt, bevor etwas passiert.
+  - ✗ „Warum antwortete er nicht?“ – Eine Frage ohne Vorstellung wirft dich ins Geschehen.
+- Lösung: „Finn und Noah spielten seit drei Jahren in derselben Mannschaft und gingen in dieselbe Klasse.“
+- Erklärung: Eine Einleitung stellt Figuren, Ort oder Zeit vor.
+- Link: [../?via=tutor#einleitung](../?via=tutor#einleitung)
 
 ### Aufgabe warum-offen
 

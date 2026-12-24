@@ -62,6 +62,8 @@ Eine **Figurenkarte** sammelt, was der Text über eine Figur sagt: **Aussehen** 
 
 - Aufgabe `wie-theater` (unten)
 
+- Aufgabe `kamera-vater` (unten)
+
 - Aufgabe `ende` (unten)
 
 ### Aufgabe sortieren
@@ -152,8 +154,7 @@ Eine **Figurenkarte** sammelt, was der Text über eine Figur sagt: **Aussehen** 
   - Nr. 31: Lege die Textstellen auf die Felder der Figurenkarte von Erlkönig. - „mit Kron’ und Schweif“ - „Du liebes Kind, komm, geh mit mir!“ - „Meine Töchter führen den nächtlichen Reihn“ - „Willst, feiner Knabe, du mit mir gehn?“ - „Und bist du nicht willig, so brauch’ ich Gewalt.“ → Lösung: - „mit Kron’ und Schweif“ → Aussehen - „Du liebes Kind, komm, geh mit mir!“ → Wünsche - „Meine Töchter führen den nächtlichen Reihn“ → Beziehungen - „Willst, feiner Knabe, du mit mir gehn?“ → Wünsche - „Und bist du nicht willig, so brauch’ ich Gewalt.“ → Eigenschaften
   - Nr. 32: Lege die Textstellen auf die Felder der Figurenkarte von Erlkönig. - „Und bist du nicht willig, so brauch’ ich Gewalt.“ - „Willst, feiner Knabe, du mit mir gehn?“ - „mit Kron’ und Schweif“ - „Meine Töchter führen den nächtlichen Reihn“ - „Du liebes Kind, komm, geh mit mir!“ → Lösung: - „Und bist du nicht willig, so brauch’ ich Gewalt.“ → Eigenschaften - „Willst, feiner Knabe, du mit mir gehn?“ → Wünsche - „mit Kron’ und Schweif“ → Aussehen - „Meine Töchter führen den nächtlichen Reihn“ → Beziehungen - „Du liebes Kind, komm, geh mit mir!“ → Wünsche
   - Nr. 33: Lege die Textstellen auf die Felder der Figurenkarte von Erlkönig. - „Willst, feiner Knabe, du mit mir gehn?“ - „mit Kron’ und Schweif“ - „Meine Mutter hat manch gülden Gewand.“ - „Du liebes Kind, komm, geh mit mir!“ - „Und bist du nicht willig, so brauch’ ich Gewalt.“ → Lösung: - „Willst, feiner Knabe, du mit mir gehn?“ → Wünsche - „mit Kron’ und Schweif“ → Aussehen - „Meine Mutter hat manch gülden Gewand.“ → Beziehungen - „Du liebes Kind, komm, geh mit mir!“ → Wünsche - „Und bist du nicht willig, so brauch’ ich Gewalt.“ → Eigenschaften
-  - Nr. 34: Lege die Textstellen auf die Felder der Figurenkarte von Erlkönig. - „Und bist du nicht willig, so brauch’ ich Gewalt.“ - „mit Kron’ und Schweif“ - „Meine Mutter hat manch gülden Gewand.“ - „Meine Töchter führen den nächtlichen Reihn“ - „Du liebes Kind, komm, geh mit mir!“ → Lösung: - „Und bist du nicht willig, so brauch’ ich Gewalt.“ → Eigenschaften - „mit Kron’ und Schweif“ → Aussehen - „Meine Mutter hat manch gülden Gewand.“ → Beziehungen - „Meine Töchter führen den nächtlichen Reihn“ → Beziehungen - „Du liebes Kind, komm, geh mit mir!“ → Wünsche
-- Hier stehen die Nummern 1 bis 34 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 33 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe wie-theater
 
@@ -167,6 +168,18 @@ Eine **Figurenkarte** sammelt, was der Text über eine Figur sagt: **Aussehen** 
 - Erklärung: Rede wirkt wie Theater, der Bericht wie eine Erzählung.
 - Link: [../?via=tutor#wie-theater](../?via=tutor#wie-theater)
 
+### Aufgabe kamera-vater
+
+- Aufgabe: „Dem Vater grauset’s; er reitet geschwind“: Wie sieht die Kamera hier auf den Vater?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Von innen: Du erfährst, dass ihm graut. – Richtig: Die Erzählstimme sagt, was er fühlt, und im selben Vers, was man sieht.
+  - ✗ Nur von außen: Man sieht bloß das Pferd. – „Grauset’s“ nennt ein Gefühl.
+  - ✗ Gar nicht, denn in einem Gedicht gibt es keine Erzählstimme. – Auch eine Ballade erzählt, und jemand berichtet.
+- Lösung: Von innen: Du erfährst, dass ihm graut.
+- Erklärung: Die Probe aus Kapitel 2 gilt auch für Balladen.
+- Link: [../?via=tutor#kamera-vater](../?via=tutor#kamera-vater)
+
 ### Aufgabe ende
 
 - Aufgabe: Der Vater sagt mehrmals, es sei nur Nebel oder Wind. Was zeigt das Ende darüber?
@@ -174,7 +187,7 @@ Eine **Figurenkarte** sammelt, was der Text über eine Figur sagt: **Aussehen** 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Vater hat recht, das Kind ist gesund am Hof. – Lies den letzten Vers. Er sagt etwas anderes.
   - ✓ Die Ballade lässt offen, ob das Kind den Erlkönig wirklich sah, aber das Kind stirbt. – Richtig: Der Vater erklärt alles natürlich, trotzdem endet es mit dem Tod. Ob es den Erlkönig gibt, bleibt offen.
-  - ✗ Der Erlkönig erklärt am Schluss, dass alles ein Traum war. – Der Erlkönig sagt am Ende nichts davon. Die letzten Verse gehören der Erzählstimme.
+  - ✗ Das Kind hat nur im Fieber geträumt, das sagt der Text am Schluss. – Von Fieber oder Traum steht nichts da. Die letzten Verse berichten nur vom Tod.
 - Lösung: Die Ballade lässt offen, ob das Kind den Erlkönig wirklich sah, aber das Kind stirbt.
 - Erklärung: Die Spannung entsteht, weil Vater und Sohn verschiedene Dinge wahrnehmen.
 - Link: [../?via=tutor#ende](../?via=tutor#ende)

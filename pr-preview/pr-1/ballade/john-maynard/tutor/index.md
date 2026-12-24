@@ -60,12 +60,14 @@ Interaktiv: John Maynard! „Wer ist John Maynard?“ „John Maynard war unser 
 
 - Aufgabe `countdown` (unten)
 
+- Aufgabe `ende-zuerst` (unten)
+
 ### Ballade und Erzählung
 
 Derselbe Augenblick:
 - Fassung | Wortlaut
 - Erzählung | Der Steuermann hielt das Steuer fest, obwohl der Rauch ihn kaum atmen ließ. Er wusste, dass der Strand die einzige Hoffnung war.
-- Ballade | „„Noch da, John Maynard?““ Und Antwort schallt’s / Mit ersterbender Stimme: „Ja, Herr, ich halt’s“
+- Ballade | „Noch da, John Maynard?“ Und Antwort schallt’s / Mit ersterbender Stimme: „Ja, Herr, ich halt’s“
 
 - Aufgabe `ballade-vergleichen` (unten)
 
@@ -130,8 +132,7 @@ Derselbe Augenblick:
   - Nr. 49: Ordne die Schritte aus „John Maynard“ von unten nach oben. Markiere dann den Höhepunkt. - Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. - Alle sind gerettet, nur einer fehlt. - Maynard jagt das Schiff in die Brandung bis an den Strand. - Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. - Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. - Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. → Lösung: 1. Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. 2. Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. 3. Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. 4. Maynard jagt das Schiff in die Brandung bis an den Strand. 5. Alle sind gerettet, nur einer fehlt. 6. Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. Höhepunkt: Maynard jagt das Schiff in die Brandung bis an den Strand.
   - Nr. 50: Ordne die Schritte aus „John Maynard“ von unten nach oben. Markiere dann den Höhepunkt. - Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. - Alle sind gerettet, nur einer fehlt. - Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. - Maynard jagt das Schiff in die Brandung bis an den Strand. - Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. - Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. → Lösung: 1. Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. 2. Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. 3. Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. 4. Maynard jagt das Schiff in die Brandung bis an den Strand. 5. Alle sind gerettet, nur einer fehlt. 6. Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. Höhepunkt: Maynard jagt das Schiff in die Brandung bis an den Strand.
   - Nr. 51: Ordne die Schritte aus „John Maynard“ von unten nach oben. Markiere dann den Höhepunkt. - Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. - Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. - Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. - Maynard jagt das Schiff in die Brandung bis an den Strand. - Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. - Alle sind gerettet, nur einer fehlt. → Lösung: 1. Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. 2. Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. 3. Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. 4. Maynard jagt das Schiff in die Brandung bis an den Strand. 5. Alle sind gerettet, nur einer fehlt. 6. Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. Höhepunkt: Maynard jagt das Schiff in die Brandung bis an den Strand.
-  - Nr. 52: Ordne die Schritte aus „John Maynard“ von unten nach oben. Markiere dann den Höhepunkt. - Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. - Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. - Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. - Alle sind gerettet, nur einer fehlt. - Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. - Maynard jagt das Schiff in die Brandung bis an den Strand. → Lösung: 1. Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. 2. Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. 3. Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. 4. Maynard jagt das Schiff in die Brandung bis an den Strand. 5. Alle sind gerettet, nur einer fehlt. 6. Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. Höhepunkt: Maynard jagt das Schiff in die Brandung bis an den Strand.
-- Hier stehen die Nummern 1 bis 52 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe countdown
 
@@ -145,15 +146,27 @@ Derselbe Augenblick:
 - Erklärung: Wiederholungen mit kleinen Änderungen bauen Spannung auf.
 - Link: [../?via=tutor#countdown](../?via=tutor#countdown)
 
+### Aufgabe ende-zuerst
+
+- Aufgabe: Schon die erste Strophe verrät, dass John Maynard das Schiff gerettet hat und gestorben ist. Was bewirkt das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Spannung ist weg, deshalb ist die Strophe ein Fehler. – Die Spannung verschiebt sich: Du fragst nicht ob, sondern wie.
+  - ✓ Du liest mit der Frage, wie er das geschafft hat, und ahnst bei jeder Minute, was es kostet. – Richtig: Wissen macht die Minuten noch schwerer.
+  - ✗ Du erfährst dadurch, was er beim Steuern denkt. – Gedanken nennt die erste Strophe nicht.
+- Lösung: Du liest mit der Frage, wie er das geschafft hat, und ahnst bei jeder Minute, was es kostet.
+- Erklärung: Ein vorweggenommenes Ende lenkt den Blick auf das Wie.
+- Link: [../?via=tutor#ende-zuerst](../?via=tutor#ende-zuerst)
+
 ### Aufgabe ballade-vergleichen
 
-- Aufgabe: Was kann die Ballade an dieser Stelle, was die Erzählung nicht so kann? Nenne zwei Dinge und belege sie mit Versen aus „John Maynard“.
+- Aufgabe: Was macht die Ballade hier anders als diese Erzählfassung? Nenne zwei Dinge und belege sie mit Versen aus „John Maynard“.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Du nennst zwei Unterschiede. Quelle: [/ballade/merkmale/#regel](../../../ballade/merkmale/#regel)
   - P2 (Inhalt) Zu beiden gibt es einen Vers als Beleg. Quelle: [/ballade/john-maynard/#text](../../../ballade/john-maynard/#text)
   - P3 (Inhalt) Du erklärst, was der Unterschied beim Lesen bewirkt. Quelle: [/ballade/john-maynard/#vergleich](../../../ballade/john-maynard/#vergleich)
-- Musterantwort: Zum Beispiel: 1. Die Ballade lässt die Figuren direkt sprechen: „„Noch da, John Maynard?““ So hörst du die Angst und den Mut. 2. Sie reimt und zählt die Minuten: „Und noch zehn Minuten bis Buffalo.“ Der Rhythmus treibt voran wie ein Takt. Die Erzählung erklärt dagegen ruhig, was der Steuermann weiß.
-- Tipp der App: Achte auf die wörtliche Rede und auf die wiederkehrende Zeile.
+- Musterantwort: Zum Beispiel: 1. Die Ballade zeigt nur Frage und Antwort: „Noch da, John Maynard?“ Was er weiß und fühlt, erklärt sie nicht, du musst es dir denken. 2. Sie reimt und zählt die Minuten: „Und noch zehn Minuten bis Buffalo.“ Der Rhythmus treibt voran wie ein Takt. Die Erzählung erklärt dagegen ruhig, was der Steuermann weiß.
+- Tipp der App: Achte darauf, was erklärt wird und was nicht, und auf die wiederkehrende Zeile.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ballade-vergleichen](../?via=tutor#ballade-vergleichen)
