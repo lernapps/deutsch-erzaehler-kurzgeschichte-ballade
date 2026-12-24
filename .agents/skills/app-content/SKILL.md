@@ -5,59 +5,73 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Deutsch als Muttersprache, Richtstufe 7-8 (nur intern; die App nennt keine Stufe). Orientierung: Lernlandkarte
+https://lernapps.net/apps/map/deutsch/ (KMK-Bildungsstandards). Bauauftrag: lernapps/apps#1497, gespiegelt in
+`lernapps/app-templates`, Branch `konzepte/deutsch`, `docs/konzepte/epic/`. Strang `deutsch/texte-medien`.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+| Kapitel/Seite | Baustein | Ich kann … |
+|---|---|---|
+| wer-erzaehlt/autor-und-erzaehler | erzaehler-und-autor | zwischen Autorin oder Autor und Erzählstimme unterscheiden |
+| wer-erzaehlt/signale | fiktionalitaetssignale | Signale erkennen, dass erzählt und erfunden wird |
+| erzaehlform/ich-oder-er, kamera | erzaehlform | Ich- oder Er-/Sie-Erzähler bestimmen und die Wirkung beschreiben |
+| kurzgeschichte/merkmale, aufbau, das-brot | kurzgeschichte | Merkmale einer Kurzgeschichte nennen |
+| motive/motive-erkennen, motive-vergleichen | motiv-erkennen | ein Motiv erkennen |
+| ballade/merkmale, erlkoenig, john-maynard | ballade | Merkmale nennen und Erzählung, Gedicht, Drama verbinden |
+| lyrisches-ich/wer-spricht, sprechsituation | lyrisches-ich | lyrisches Ich vom Autor unterscheiden, Sprechsituation beschreiben |
+
+Wiederholungsseiten (`recap`): fiktion-und-wirklichkeit, handlung-erschliessen mit epik-lyrik-dramatik,
+vers-strophe-reim.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Kein Rahmen mit Figuren; jede Seite trägt sich über ihre Aufgaben. Seite: Einstiegsaufgabe oder Leitfrage, Erklärung
+(Prinzip, Beispiel, Gegenbeispiel, typischer Fehler, Probe), Üben von leicht zu schwer; am Kapitelende eine offene
+Aufgabe mit Prüfpunkten und Musterlösung. Modell: Die Kamera. Die Autorin oder der Autor baut sie und steht draußen.
+Regler: Form (Ich | Er/Sie), Sicht (innen | außen), Abstand (nah | fern). Reihenfolge im Lernen: erst Form, dann Sicht,
+zuletzt Wirkung mit Begründung.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Erzählstimme / Erzählerin oder Erzähler; Autorin oder Autor; Ich-Erzähler; Er-/Sie-Erzähler; Erzählform; Sicht (innen,
+außen); Abstand (nah, fern); lyrisches Ich (auch lyrischer Sprecher); Sprechsituation; Wendepunkt; unvermittelter
+Anfang; offenes Ende; Motiv; Ballade. Kinder werden mit „du“ angeredet. Nicht hier: Erzählverhalten (auktorial,
+personal, neutral), Erzählzeit, Novelle, Metrum (spätere Explainer).
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Kamera (`ErzaehlerKamera`, Daten `src/data/szenen.yaml`): bestimmen, waehlen, verschieben. Fassungen sind
+  handgeschrieben; „waehlen“-Fassungen unterscheiden sich in genau einem Regler.
+- Sortieren (`Sortieren`, `src/data/sortieren.yaml`): Karten in Fächer, jede Karte mit Leitfrage.
+- Steckbrief (`Steckbrief`, `src/data/steckbriefe.yaml`): Textstellen auf Merkmale.
+- Erzählkurve, Handlungstreppe, Figurenkarte: Kopien, Daten in `src/data/`.
+- Markieren (`MarkingExercise`, Plattform) an Texten in `src/texts/`.
+- Runtime-Fragen: die richtige Option steht nicht immer an derselben Stelle; jede Frage gleich viele Optionen.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Die Kamera-Zeichnung in der Komponente schmückt nur. Sonst Tabellen; keine fremden Bilder.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- Eigene Texte: CC BY 4.0, für diese App geschrieben.
+- „Das Brot“, Wolfgang Borchert (1921-1947, seit 2018 gemeinfrei): Wortlaut aus
+  http://teachsam.de/deutsch/d_literatur/d_aut/bor/bor_das_brot_txt.htm (Borchert, Das Gesamtwerk, Rowohlt
+  1949/2009, S. 320-322), verglichen mit
+  https://blog.assets.studyflix.de/wp-content/uploads/2025/01/Das-Brot_Kurzgeschichte-Text.pdf.
+- „Erlkönig“ (Goethe, 1782) und „John Maynard“ (Fontane, 1886): Wortlaut an de.wikisource.org geprüft, behutsam in
+  heutiger Schreibung.
+- Lernlandkarte: https://lernapps.net/apps/map/deutsch.json.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Ordner in `src/` mit `chapter.yaml` und Seiten, Kapitel in `src/app.yaml` eintragen.
+2. Texte nach `src/texts/` (Quelle, Lizenz), Karten und Szenen nach `src/data/`.
+3. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`, committen.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Keine Klassenstufe in Texten der App (Regel des Epics).
