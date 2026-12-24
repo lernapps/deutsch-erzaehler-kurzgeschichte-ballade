@@ -96,3 +96,123 @@
     - { gattung: maerchen, merkmal: wunderbares, grund: "Im Märchen ändert oft ein Wunder die Lage." }
     - { gattung: kurzgeschichte, merkmal: wendepunkt, grund: "In der Kurzgeschichte ist es der Wendepunkt." }
   unterschied: "Eine Veränderung der Lage gibt es in beiden."
+- {
+    "id": "f1",
+    "text": "Als alle anderen lachten, setzte sich Kim neben ihn auf die Bank und teilte sein Brot.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "freundschaft",
+          "grund": "„neben ihn“ und „teilte“: Einer lässt den anderen nicht allein.",
+        },
+      ],
+  }
+- {
+    "id": "f2",
+    "text": "Die alte Gans wartete jeden Morgen am Zaun auf den Hund, obwohl beide nicht mehr laufen konnten.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "freundschaft",
+          "grund": "„wartete jeden Morgen“: Zwei halten aneinander fest.",
+        },
+      ],
+  }
+- {
+    "id": "r1",
+    "text": "Mit einem Rucksack und drei Äpfeln stieg sie in den Nachtzug, und der Zug fuhr über die Grenze.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "reise",
+          "grund": "„Nachtzug“ und „Grenze“: Sie ist unterwegs, weg vom Bekannten.",
+        },
+      ],
+  }
+- {
+    "id": "r2",
+    "text": "Sieben Tage ging der Junge am Fluss entlang, bis die Dörfer andere Namen hatten.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "reise",
+          "grund": "„Sieben Tage ging“: Der Weg selbst steht im Mittelpunkt.",
+        },
+      ],
+  }
+- {
+    "id": "v1",
+    "text": "Am Morgen hatte er Federn, wo gestern Arme gewesen waren.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "verwandlung",
+          "grund": "„Federn, wo gestern Arme“: Aus einem Menschen wird etwas anderes.",
+        },
+      ],
+  }
+- {
+    "id": "v2",
+    "text": "Seit dem Umzug war aus dem stillen Mädchen eine geworden, die alle zum Lachen brachte.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "verwandlung",
+          "grund": "„war … geworden“: Sie ist jetzt jemand anderes als vorher.",
+        },
+      ],
+  }
+- {
+    "id": "h1",
+    "text": "Seit zwanzig Jahren hatte die Schildkröte ihr Dorf nicht gesehen, und nun stand sie wieder vor dem Gartentor.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "heimkehr",
+          "grund": "„wieder vor dem Gartentor“ nach langer Zeit: Sie kommt zurück.",
+        },
+      ],
+  }
+- {
+    "id": "h2",
+    "text": "Er erkannte die knarrende Treppe seiner Kindheit, und oben rief jemand seinen alten Spitznamen.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "heimkehr",
+          "grund": "„Treppe seiner Kindheit“: Er ist dorthin zurückgekehrt, wo er herkam.",
+        },
+      ],
+  }
+- {
+    "id": "b1",
+    "text": "„Den Keller öffnest du nie“, sagte die Tante, und genau davor stand Ole um Mitternacht.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "verbot",
+          "grund": "„öffnest du nie“ ist eine Grenze, die er zu brechen droht.",
+        },
+      ],
+  }
+- {
+    "id": "b2",
+    "text": "Auf dem Schild stand: Betreten verboten. Mira kletterte trotzdem über den Zaun.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "verbot",
+          "grund": "„verboten“ und „trotzdem“: Ein Verbot treibt die Handlung an.",
+        },
+      ],
+  }

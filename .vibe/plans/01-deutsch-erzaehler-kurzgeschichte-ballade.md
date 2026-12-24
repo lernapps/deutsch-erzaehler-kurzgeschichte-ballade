@@ -180,7 +180,7 @@ Weiteres Kapitel: neuer Ordner in src/, in app.yaml und chapter.yaml eintragen, 
 - [x] Kapitel 1 Wer erzählt hier: Wiederholung, Autor und Erzähler, Signale (Sortieren, Textpaar)
 - [x] Kapitel 2 zweite Seite: Sicht, Abstand und Wirkung mit der Kamera
 - [x] Kapitel 3 Kurzgeschichte: Steckbrief, Kurve, Treppe, Das Brot mit Markierübung und offener Aufgabe
-- [ ] Kapitel 4 Motive: Steckbrief Motive, zwei Geschichten vergleichen
+- [x] Kapitel 4 Motive: Steckbrief Motive, zwei Geschichten vergleichen
 - [ ] Kapitel 5 Ballade: Steckbrief, Erlkönig (Figurenkarte, Treppe), John Maynard
 - [ ] Kapitel 6 Lyrisches Ich: Sortieren, Sprechsituation, offene Aufgabe
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->

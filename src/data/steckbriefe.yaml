@@ -34,3 +34,12 @@
       }
     - { id: sprache, frage: "Wie wird geredet?", merksatz: "In Alltagssprache, knapp, mit kurzen Sätzen." }
     - { id: wendepunkt, frage: "Wo kippt die Lage?", merksatz: "Ein Wendepunkt, an dem sich etwas ändert." }
+- id: motive
+  name: Motive
+  zeichen: "★"
+  merkmale:
+    - { id: freundschaft, frage: Freundschaft, merksatz: "Zwei halten zueinander oder finden zueinander." }
+    - { id: reise, frage: Reise, merksatz: "Jemand ist unterwegs und erlebt auf dem Weg etwas." }
+    - { id: verwandlung, frage: Verwandlung, merksatz: "Jemand oder etwas wird ein anderes." }
+    - { id: heimkehr, frage: Heimkehr, merksatz: "Jemand kommt nach langer Zeit zurück." }
+    - { id: verbot, frage: Verbot, merksatz: "Etwas ist untersagt, und das treibt die Handlung an." }
