@@ -64,6 +64,20 @@
       "competencies": [
         "kurzgeschichte"
       ]
+    },
+    {
+      "path": "motive/motive-erkennen/",
+      "title": "Motive erkennen",
+      "competencies": [
+        "motiv-erkennen"
+      ]
+    },
+    {
+      "path": "motive/motive-vergleichen/",
+      "title": "Ein Motiv, zwei Geschichten",
+      "competencies": [
+        "motiv-erkennen"
+      ]
     }
   ]
 }
