@@ -13,9 +13,9 @@ blocks:
         id: kaktus
         text: "Ein Gedicht beginnt: „Ich bin ein Kaktus und sammle Regen.“ Wer ist „ich“?"
         options:
-          - text: Die Dichterin, die in einem Bild von sich selbst erzählt
+          - text: Die Dichterin selbst, so wie sie im Alltag ist
             correct: false
-            info: "Vielleicht meint sie auch etwas Eigenes, aber das steht nicht da. Sprechen tut die Stimme im Gedicht."
+            info: "Im Alltag ist sie kein Kaktus. Sprechen tut die Stimme, die sie erfunden hat."
           - text: Eine Sprechstimme, die die Dichterin erfunden hat
             correct: true
             info: "Richtig: Das Ich im Gedicht darf alles sein."

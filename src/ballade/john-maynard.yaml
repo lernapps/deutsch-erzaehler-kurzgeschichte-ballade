@@ -42,7 +42,7 @@ blocks:
           hoehepunktMarkieren: true
           texte:
             aufgabe: "Ordne die Schritte aus „{titel}“ von unten nach oben. Markiere dann den Höhepunkt."
-            stufe: "Stufe {n} von {von}: {name}"
+            stufe: "Stufe {n} von {von} {name}"
             ablegen: hier ablegen
             vorrat: Schritte
             hoch: hoch
@@ -75,13 +75,13 @@ blocks:
           - text: Ohne sie fehlte der Takt der ablaufenden Zeit, der die Spannung steigert.
             correct: true
             info: "Richtig: Die kleiner werdende Zahl drängt zum Höhepunkt."
-          - text: Die Ballade wird dadurch zu einem Bericht.
+          - text: Ohne sie wäre die Ballade keine Ballade mehr, sondern ein Gespräch.
             correct: false
-            info: Ein Bericht zählt nicht so feierlich mit. Die Wiederholung ist ein Mittel der Ballade.
+            info: "Erzählung und Verse blieben. Es fehlte aber die Wirkung der wiederkehrenden Zeile."
         explanation: Wiederholungen mit kleinen Änderungen bauen Spannung auf.
       - type: single-choice
         id: ende-zuerst
-        text: "Schon die erste Strophe verrät, dass John Maynard das Schiff gerettet hat und gestorben ist. Was bewirkt das?"
+        text: "Schon der Anfang verrät, dass John Maynard das Schiff gerettet hat und gestorben ist. Was bewirkt das?"
         options:
           - text: "Die Spannung ist weg, deshalb ist die Strophe ein Fehler."
             correct: false
@@ -91,7 +91,7 @@ blocks:
             info: "Richtig: Wissen macht die Minuten noch schwerer."
           - text: "Du erfährst dadurch, was er beim Steuern denkt."
             correct: false
-            info: "Gedanken nennt die erste Strophe nicht."
+            info: "Gedanken nennt der Anfang nicht."
         explanation: "Ein vorweggenommenes Ende lenkt den Blick auf das Wie."
   - type: section
     id: vergleich
@@ -107,7 +107,7 @@ blocks:
             ]
           - [
               "Ballade",
-              "„Noch da, John Maynard?“ Und Antwort schallt’s / Mit ersterbender Stimme: „Ja, Herr, ich halt’s“",
+              "„„Noch da, John Maynard?““ Und Antwort schallt’s / Mit ersterbender Stimme: „Ja, Herr, ich halt’s“",
             ]
       - type: open-task
         id: ballade-vergleichen

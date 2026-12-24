@@ -237,6 +237,9 @@ Weiteres Kapitel: neuer Ordner in src/, in app.yaml und chapter.yaml eintragen, 
   Balladen und am Brot; Wendepunkt am Brot gefragt; Scherz-Antworten ersetzt; Reihenfolge leicht → schwer.
   Offen gelassen: keine zweite Geschichte für die Erzählkurve (stattdessen Frage zur Einleitung); nicht jede richtige
   Antwort ist kürzer als die Ablenker.
+- Nachprüfung (Lerner und Fach) der geänderten Seiten: Ablenker und Karten eindeutiger, Verse mit Umbrüchen,
+  Rückmeldung im Steckbrief nennt die Karte. Nicht geändert: Wortlaut „John Maynard“ samt doppelten Anführungszeichen
+  und Kommas bleibt wie in der Quelle; beim Motiv-Steckbrief hilft Ausschließen.
 
 ## Retrospective
 

@@ -11,7 +11,7 @@ blocks:
     blocks:
       - type: single-choice
         id: kuehlschrank
-        text: "Die Erzählung von Ute Sommer, geboren 1975, beginnt: „Ich bin Kalle, ich bin elf, und mein Kühlschrank redet nur dienstags.“ Was stimmt?"
+        text: "Die Erzählung von Ute Sommer, geboren 1975, beginnt: „Ich bin Kalle, ich bin elf, und mein Kühlschrank redet nur dienstags.“ Was steht sicher fest?"
         options:
           - text: Ute Sommer erzählt aus ihrer eigenen Kindheit.
             correct: false

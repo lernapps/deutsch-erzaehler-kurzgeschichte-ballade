@@ -38,15 +38,9 @@
     - { gattung: kurzgeschichte, merkmal: figuren, grund: "Zwei gewöhnliche Menschen, „nur“ sie: wenige Figuren." }
     - { gattung: kurzgeschichte, merkmal: ort-zeit, grund: "Die „Küche“ ist ein alltäglicher Ort." }
 - id: kg-situation
-  text: "Wieder einmal ging es um die Fünf in Mathe."
+  text: "Es gab Ärger wegen einer Fünf in Mathe."
   zeigt:
-    [
-      {
-        gattung: kurzgeschichte,
-        merkmal: situation,
-        grund: "Eine „Fünf“ in der Tasche ist alltäglich, kann aber viel aufbrechen.",
-      },
-    ]
+    [{ gattung: kurzgeschichte, merkmal: situation, grund: "Eine „Fünf“ ist alltäglich, kann aber viel aufbrechen." }]
   unterschied: "Eine Note ist Alltag. Das Märchen kennt eher Aufgaben, Prüfungen und Zauber."
 - id: kg-sprache
   text: "‚Lass mal. Ist egal. Echt.‘"
@@ -213,7 +207,7 @@
   }
 - {
     "id": "b2",
-    "text": "Mira hatte versprochen, nie allein zum Steg zu gehen. Am Abend stand sie doch dort.",
+    "text": "Mira durfte nie allein zum Steg. Am Abend stand sie doch dort.",
     "zeigt":
       [
         {
@@ -225,7 +219,7 @@
   }
 - {
     "id": "f3",
-    "text": "Am Bahnsteig winkte Ali nicht zum Abschied, er stieg mit ein, damit Jo nicht allein fahren musste.",
+    "text": "Jo hatte Angst vor der Zugfahrt. Da stieg Ali mit ein, damit Jo nicht allein fahren musste.",
     "zeigt":
       [
         {

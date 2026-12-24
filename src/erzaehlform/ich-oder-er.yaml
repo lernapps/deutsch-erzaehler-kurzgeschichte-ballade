@@ -8,14 +8,14 @@ scope: |
 blocks:
   - type: section
     id: einstieg
-    title: Zwei Sätze, eine Szene
+    title: Drei Sätze, eine Szene
     blocks:
       - type: single-choice
         id: wer-erzaehlt
         text: In welchem Text ist Lena selbst die Stimme, die erzählt?
         material:
           - type: table
-            caption: Zwei Texte über Lena und ihren Hund
+            caption: Drei Texte über Lena und ihren Hund
             header: ["Text", "Sätze"]
             rows:
               - ["1", "„Ich habe Waldi schon gefüttert!“, rief Lena und zog die Decke über den Kopf."]

@@ -44,7 +44,7 @@ blocks:
             text: |
               „Es reimt sich, also ist es eine Ballade.“
 
-              Falsch: Auch ein Liebesgedicht reimt sich. Erst zusammen mit Handlung und Rede wird daraus eine Ballade.
+              Falsch: Auch ein Liebesgedicht reimt sich. Erst wenn auch etwas geschieht, und meist auch jemand spricht, wird daraus eine Ballade.
   - type: section
     id: uebung
     title: Übung
@@ -101,7 +101,7 @@ blocks:
           - text: "Ganz sicher eine Ballade, denn es reimt sich."
             correct: false
             info: "Reime allein reichen nicht. Entscheidend ist auch die Handlung."
-          - text: "Sie erzählt und ist ein Gedicht, das Spiel mit Rede fehlt: Zwei von drei Seiten sind erfüllt."
+          - text: "Sie erzählt und ist ein Gedicht, nur die Rede fehlt: Sie hat zwei der drei Seiten einer Ballade."
             correct: true
             info: "Richtig: So kannst du genau begründen, was dafür und was dagegen spricht."
         explanation: "Prüfe jedes der drei Felder einzeln."
@@ -117,9 +117,9 @@ blocks:
         solution: |
           Zum Beispiel:
 
-          „Am Morgen fiel der erste Schnee,
-          da rief der Knecht: ‚Das Eis am See!‘
-          Er lief und zog den Jungen raus,
+          „Am Morgen fiel der erste Schnee,\
+          da rief der Knecht: ‚Das Eis am See!‘\
+          Er lief und zog den Jungen raus\
           und trug ihn nass nach Haus.“
 
           Erzählend: Der Knecht rettet. Dramatisch: Er ruft. Lyrisch: Schnee/See, raus/Haus.

@@ -52,7 +52,7 @@ blocks:
     blocks:
       - type: single-choice
         id: brunnen-fragen
-        text: "Denk an „Der römische Brunnen“. Zu wem spricht die Stimme dort, und wann?"
+        text: "In Meyers „Der römische Brunnen“ beschreibt eine Stimme, wie das Wasser von Schale zu Schale fließt. Ein „du“ und eine Uhrzeit kommen nicht vor. Zu wem spricht die Stimme dort, und wann?"
         options:
           - text: "Zu niemandem Bestimmten, und wann, bleibt offen."
             correct: true
@@ -111,9 +111,9 @@ blocks:
         task: |
           Ein Gedicht, das du noch nicht kennst:
 
-          „Der Stuhl am Fenster steht noch da,
-          die Tasse ist schon lange kalt.
-          Ich zähle jeden Schritt im Flur,
+          „Der Stuhl am Fenster steht noch da,\
+          die Tasse ist schon lange kalt.\
+          Ich zähle jeden Schritt im Flur,\
           doch vor der Tür macht keiner Halt.“
 
           Schreib zwei Dinge auf, die im Gedicht **stehen**, und zwei, die du nur **vermutest**. Begründe eine Vermutung mit

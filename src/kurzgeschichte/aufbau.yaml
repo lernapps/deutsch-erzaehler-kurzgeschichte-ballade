@@ -103,7 +103,7 @@ blocks:
           hoehepunktMarkieren: true
           texte:
             aufgabe: "Ordne die Schritte aus „{titel}“ von unten nach oben. Markiere dann den Wendepunkt."
-            stufe: "Stufe {n} von {von}: {name}"
+            stufe: "Stufe {n} von {von} {name}"
             ablegen: hier ablegen
             vorrat: Schritte
             hoch: hoch

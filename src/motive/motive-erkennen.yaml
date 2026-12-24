@@ -70,7 +70,7 @@ blocks:
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
             falschMerkmal: "Was geschieht hier im Kern? Schau auf {signal}: {grund}"
-            falschGattung: "{karte} liegt nicht richtig: {unterschied}"
+            falschGattung: "„{karte}“ liegt nicht richtig: {unterschied}"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:

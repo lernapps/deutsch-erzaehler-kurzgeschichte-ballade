@@ -79,8 +79,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Schau noch einmal auf {signal}: {grund}"
-            falschGattung: "{karte} liegt nicht richtig: {unterschied}"
+            falschMerkmal: "Sieh dir „{karte}“ noch einmal an. Achte auf {signal}: {grund}"
+            falschGattung: "„{karte}“ liegt nicht richtig: {unterschied}"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
@@ -130,8 +130,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Schau noch einmal auf {signal}: {grund}"
-            falschGattung: "{karte} liegt nicht richtig: {unterschied}"
+            falschMerkmal: "Sieh dir „{karte}“ noch einmal an. Achte auf {signal}: {grund}"
+            falschGattung: "„{karte}“ liegt nicht richtig: {unterschied}"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:

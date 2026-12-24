@@ -88,7 +88,7 @@
   auftrag: Lebt die Person in unserer Welt oder in der erzählten Welt?
   faecher:
     - { id: autor, name: Autorin oder Autor }
-    - { id: stimme, name: Erzählstimme }
+    - { id: stimme, name: Erzählstimme oder Figur }
   karten:
     - {
         id: a1,
@@ -131,7 +131,7 @@
     - {
         id: a7,
         fach: stimme,
-        text: "Sie ist zehn und sucht seit gestern den linken Turnschuh.",
+        text: "Sie ist zehn und sucht im zweiten Kapitel den linken Turnschuh.",
         hinweis: "Wo wird gesucht: in unserer Welt oder in der Geschichte?",
       }
     - {
@@ -143,7 +143,7 @@
     - {
         id: a9,
         fach: stimme,
-        text: "Sie weiß noch nicht, wie die Geschichte ausgeht.",
+        text: "Sie steckt mitten in der Geschichte und kennt das Ende noch nicht.",
         hinweis: "Wer steckt mitten in der Geschichte?",
         grenzfall: "gehört zur Erzählstimme: Wer die Geschichte erfindet, kennt oder wählt das Ende, die Stimme darin nicht.",
       }
@@ -412,7 +412,7 @@
     - {
         "id": "b6",
         "fach": "spielt",
-        "text": "„Willst, feiner Knabe, du mit mir gehn? / Meine Töchter sollen dich warten schön;",
+        "text": "„Willst, feiner Knabe, du mit mir gehn? / Meine Töchter sollen dich warten schön;“",
         "hinweis": "Steht hier etwas, das keine Figur sagt?",
       }
     - {

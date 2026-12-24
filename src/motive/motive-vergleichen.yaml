@@ -56,7 +56,7 @@ blocks:
         id: unterschied
         text: Worin unterscheidet sich die Stimmung der Ankunft am stärksten?
         options:
-          - text: Im „Koffer“ ist alles gedämpft, beim Kater wird laut gefreut und geschimpft.
+          - text: Im „Koffer“ ist alles gedämpft, beim Kater wird laut gerufen, gelacht und geweint und geschimpft.
             correct: true
             info: "Richtig: Schweigen und Zucker dort, Ruf, Lachen und Weinen hier."
           - text: Im „Koffer“ wird gestritten, beim Kater bleibt alles stumm.
