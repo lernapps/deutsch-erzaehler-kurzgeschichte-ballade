@@ -66,6 +66,8 @@ Eine **Figurenkarte** sammelt, was der Text über eine Figur sagt: **Aussehen** 
 
 - Aufgabe `ende` (unten)
 
+- Aufgabe `wer-hat-recht` (unten)
+
 ### Aufgabe sortieren
 
 - Was zu tun ist: Unter einem Auftrag stehen Karten. Zu jeder Karte wählt das Kind ein Fach (zum Beispiel das Ziel eines Satzes). Dann drückt es „Prüfen“.
@@ -107,9 +109,7 @@ Eine **Figurenkarte** sammelt, was der Text über eine Figur sagt: **Aussehen** 
   - Nr. 30: Wer spricht diese Zeile im „Erlkönig“? Der Vater · Der Sohn · Der Erlkönig · Die Erzählstimme - Siehst, Vater, du den Erlkönig nicht? - Dem Vater grauset’s; er reitet geschwind. - Mein Vater, mein Vater, jetzt fasst er mich an! - Es scheinen die alten Weiden so grau. - Willst, feiner Knabe, du mit mir gehn? - Ich liebe dich, mich reizt deine schöne Gestalt. → Lösung: - Siehst, Vater, du den Erlkönig nicht? → Der Sohn - Dem Vater grauset’s; er reitet geschwind. → Die Erzählstimme - Mein Vater, mein Vater, jetzt fasst er mich an! → Der Sohn - Es scheinen die alten Weiden so grau. → Der Vater - Willst, feiner Knabe, du mit mir gehn? → Der Erlkönig - Ich liebe dich, mich reizt deine schöne Gestalt. → Der Erlkönig
   - Nr. 31: Wer spricht diese Zeile im „Erlkönig“? Der Vater · Der Sohn · Der Erlkönig · Die Erzählstimme - Sei ruhig, bleibe ruhig, mein Kind; in dürren Blättern säuselt der Wind. - Es scheinen die alten Weiden so grau. - Mein Vater, mein Vater, und hörest du nicht, was Erlenkönig mir leise verspricht? - Willst, feiner Knabe, du mit mir gehn? - Du liebes Kind, komm, geh mit mir! - Dem Vater grauset’s; er reitet geschwind. → Lösung: - Sei ruhig, bleibe ruhig, mein Kind; in dürren Blättern säuselt der Wind. → Der Vater - Es scheinen die alten Weiden so grau. → Der Vater - Mein Vater, mein Vater, und hörest du nicht, was Erlenkönig mir leise verspricht? → Der Sohn - Willst, feiner Knabe, du mit mir gehn? → Der Erlkönig - Du liebes Kind, komm, geh mit mir! → Der Erlkönig - Dem Vater grauset’s; er reitet geschwind. → Die Erzählstimme
   - Nr. 32: Wer spricht diese Zeile im „Erlkönig“? Der Vater · Der Sohn · Der Erlkönig · Die Erzählstimme - Dem Vater grauset’s; er reitet geschwind. - Du liebes Kind, komm, geh mit mir! - Sei ruhig, bleibe ruhig, mein Kind; in dürren Blättern säuselt der Wind. - In seinen Armen das Kind war tot. - Willst, feiner Knabe, du mit mir gehn? - Mein Vater, mein Vater, und hörest du nicht, was Erlenkönig mir leise verspricht? → Lösung: - Dem Vater grauset’s; er reitet geschwind. → Die Erzählstimme - Du liebes Kind, komm, geh mit mir! → Der Erlkönig - Sei ruhig, bleibe ruhig, mein Kind; in dürren Blättern säuselt der Wind. → Der Vater - In seinen Armen das Kind war tot. → Die Erzählstimme - Willst, feiner Knabe, du mit mir gehn? → Der Erlkönig - Mein Vater, mein Vater, und hörest du nicht, was Erlenkönig mir leise verspricht? → Der Sohn
-  - Nr. 33: Wer spricht diese Zeile im „Erlkönig“? Der Vater · Der Sohn · Der Erlkönig · Die Erzählstimme - Mein Vater, mein Vater, jetzt fasst er mich an! - Dem Vater grauset’s; er reitet geschwind. - Mein Sohn, es ist ein Nebelstreif. - Wer reitet so spät durch Nacht und Wind? - Willst, feiner Knabe, du mit mir gehn? - Es scheinen die alten Weiden so grau. → Lösung: - Mein Vater, mein Vater, jetzt fasst er mich an! → Der Sohn - Dem Vater grauset’s; er reitet geschwind. → Die Erzählstimme - Mein Sohn, es ist ein Nebelstreif. → Der Vater - Wer reitet so spät durch Nacht und Wind? → Die Erzählstimme - Willst, feiner Knabe, du mit mir gehn? → Der Erlkönig - Es scheinen die alten Weiden so grau. → Der Vater
-  - Nr. 34: Wer spricht diese Zeile im „Erlkönig“? Der Vater · Der Sohn · Der Erlkönig · Die Erzählstimme - Ich liebe dich, mich reizt deine schöne Gestalt. - Willst, feiner Knabe, du mit mir gehn? - Dem Vater grauset’s; er reitet geschwind. - Siehst, Vater, du den Erlkönig nicht? - Mein Vater, mein Vater, jetzt fasst er mich an! - Es scheinen die alten Weiden so grau. → Lösung: - Ich liebe dich, mich reizt deine schöne Gestalt. → Der Erlkönig - Willst, feiner Knabe, du mit mir gehn? → Der Erlkönig - Dem Vater grauset’s; er reitet geschwind. → Die Erzählstimme - Siehst, Vater, du den Erlkönig nicht? → Der Sohn - Mein Vater, mein Vater, jetzt fasst er mich an! → Der Sohn - Es scheinen die alten Weiden so grau. → Der Vater
-- Hier stehen die Nummern 1 bis 34 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 32 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe figurenkarte
 
@@ -153,8 +153,7 @@ Eine **Figurenkarte** sammelt, was der Text über eine Figur sagt: **Aussehen** 
   - Nr. 30: Lege die Textstellen auf die Felder der Figurenkarte von Erlkönig. - „Willst, feiner Knabe, du mit mir gehn?“ - „Und bist du nicht willig, so brauch’ ich Gewalt.“ - „Meine Töchter führen den nächtlichen Reihn“ - „Du liebes Kind, komm, geh mit mir!“ - „mit Kron’ und Schweif“ → Lösung: - „Willst, feiner Knabe, du mit mir gehn?“ → Wünsche - „Und bist du nicht willig, so brauch’ ich Gewalt.“ → Eigenschaften - „Meine Töchter führen den nächtlichen Reihn“ → Beziehungen - „Du liebes Kind, komm, geh mit mir!“ → Wünsche - „mit Kron’ und Schweif“ → Aussehen
   - Nr. 31: Lege die Textstellen auf die Felder der Figurenkarte von Erlkönig. - „mit Kron’ und Schweif“ - „Du liebes Kind, komm, geh mit mir!“ - „Meine Töchter führen den nächtlichen Reihn“ - „Willst, feiner Knabe, du mit mir gehn?“ - „Und bist du nicht willig, so brauch’ ich Gewalt.“ → Lösung: - „mit Kron’ und Schweif“ → Aussehen - „Du liebes Kind, komm, geh mit mir!“ → Wünsche - „Meine Töchter führen den nächtlichen Reihn“ → Beziehungen - „Willst, feiner Knabe, du mit mir gehn?“ → Wünsche - „Und bist du nicht willig, so brauch’ ich Gewalt.“ → Eigenschaften
   - Nr. 32: Lege die Textstellen auf die Felder der Figurenkarte von Erlkönig. - „Und bist du nicht willig, so brauch’ ich Gewalt.“ - „Willst, feiner Knabe, du mit mir gehn?“ - „mit Kron’ und Schweif“ - „Meine Töchter führen den nächtlichen Reihn“ - „Du liebes Kind, komm, geh mit mir!“ → Lösung: - „Und bist du nicht willig, so brauch’ ich Gewalt.“ → Eigenschaften - „Willst, feiner Knabe, du mit mir gehn?“ → Wünsche - „mit Kron’ und Schweif“ → Aussehen - „Meine Töchter führen den nächtlichen Reihn“ → Beziehungen - „Du liebes Kind, komm, geh mit mir!“ → Wünsche
-  - Nr. 33: Lege die Textstellen auf die Felder der Figurenkarte von Erlkönig. - „Willst, feiner Knabe, du mit mir gehn?“ - „mit Kron’ und Schweif“ - „Meine Mutter hat manch gülden Gewand.“ - „Du liebes Kind, komm, geh mit mir!“ - „Und bist du nicht willig, so brauch’ ich Gewalt.“ → Lösung: - „Willst, feiner Knabe, du mit mir gehn?“ → Wünsche - „mit Kron’ und Schweif“ → Aussehen - „Meine Mutter hat manch gülden Gewand.“ → Beziehungen - „Du liebes Kind, komm, geh mit mir!“ → Wünsche - „Und bist du nicht willig, so brauch’ ich Gewalt.“ → Eigenschaften
-- Hier stehen die Nummern 1 bis 33 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 32 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe wie-theater
 
@@ -191,3 +190,16 @@ Eine **Figurenkarte** sammelt, was der Text über eine Figur sagt: **Aussehen** 
 - Lösung: Die Ballade lässt offen, ob das Kind den Erlkönig wirklich sah, aber das Kind stirbt.
 - Erklärung: Die Spannung entsteht, weil Vater und Sohn verschiedene Dinge wahrnehmen.
 - Link: [../?via=tutor#ende](../?via=tutor#ende)
+
+### Aufgabe wer-hat-recht
+
+- Aufgabe: Vater oder Sohn: Wessen Wahrnehmung stützt der Text stärker? Schreib drei bis vier Sätze und belege sie mit zwei Versen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Du beziehst Stellung oder sagst, warum es offen bleibt. Quelle: [/ballade/erlkoenig/#uebung](../../../ballade/erlkoenig/#uebung)
+  - P2 (Inhalt) Zwei Verse belegen deine Sätze. Quelle: [/ballade/erlkoenig/#text](../../../ballade/erlkoenig/#text)
+  - P3 (Inhalt) Du sagst, wer spricht: eine Figur oder die Erzählstimme. Quelle: [/ballade/erlkoenig/#uebung](../../../ballade/erlkoenig/#uebung)
+- Musterantwort: Zum Beispiel: Der Text lässt es offen. Für den Vater spricht „In dürren Blättern säuselt der Wind“, denn so lässt sich das Gehörte natürlich erklären. Für den Sohn spricht „In seinen Armen das Kind war tot“, denn so berichtet die Erzählstimme, und seine Angst war nicht grundlos. Ob es den Erlkönig gibt, sagt sie nicht.
+- Tipp der App: Such zuerst, was die Erzählstimme selbst berichtet und was nur Figuren sagen.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#wer-hat-recht](../?via=tutor#wer-hat-recht)

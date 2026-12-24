@@ -64,6 +64,8 @@ Eine Erzählung hat oft Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Die
 
 - Aufgabe `warum-offen` (unten)
 
+- Aufgabe `eigener-anfang` (unten)
+
 ### Aufgabe fehlt-was
 
 - Aufgabe: Eine Geschichte hört damit auf: „Er stand lange vor der Tür und hob die Hand nicht.“ Was meinst du dazu?
@@ -156,9 +158,7 @@ Eine Erzählung hat oft Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Die
   - Nr. 34: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Sie geht hinüber und klopft. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ - Die Gartenbank ihres Nachbarn bleibt leer. - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
   - Nr. 35: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. - Die Gartenbank ihres Nachbarn bleibt leer. - Sie geht hinüber und klopft. → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
   - Nr. 36: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Sie geht hinüber und klopft. - Die Gartenbank ihres Nachbarn bleibt leer. - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
-  - Nr. 37: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ - Sie geht hinüber und klopft. - Die Gartenbank ihres Nachbarn bleibt leer. - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
-  - Nr. 38: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Sie geht hinüber und klopft. - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Die Gartenbank ihres Nachbarn bleibt leer. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
-- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe einleitung
 
@@ -183,3 +183,16 @@ Eine Erzählung hat oft Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Die
 - Lösung: Die offene Frage, was Finn jetzt tut: Du musst nicht mehr selbst darüber nachdenken.
 - Erklärung: Ein offenes Ende überlässt dir die Deutung.
 - Link: [../?via=tutor#warum-offen](../?via=tutor#warum-offen)
+
+### Aufgabe eigener-anfang
+
+- Aufgabe: Schreib vier bis sechs Sätze wie den Kern einer Kurzgeschichte: mittenrein, mit einem Wendepunkt und offenem Ende. Nenne danach den Satz, der dein Wendepunkt ist.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Der erste Satz setzt ohne Einführung ein. Quelle: [/kurzgeschichte/aufbau/#regel](../../../kurzgeschichte/aufbau/#regel)
+  - P2 (Inhalt) Ein Satz ändert, was die Figur weiß oder tut. Quelle: [/kurzgeschichte/aufbau/#regel](../../../kurzgeschichte/aufbau/#regel)
+  - P3 (Inhalt) Der Schluss lässt eine Frage offen. Quelle: [/kurzgeschichte/aufbau/#regel](../../../kurzgeschichte/aufbau/#regel)
+- Musterantwort: Zum Beispiel: „Der Zettel lag immer noch auf dem Tisch. Mama hatte ihn also nicht gelesen. Oder doch? Neben dem Zettel stand jetzt ihre Lieblingstasse, noch warm. Aus dem Flur kamen Schritte.“ Wendepunkt ist der Satz mit der Tasse.
+- Tipp der App: Beginne mit einem Gegenstand, der schon da liegt, und lass am Ende jemanden kommen.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigener-anfang](../?via=tutor#eigener-anfang)
