@@ -52,11 +52,16 @@ Erkennen, dass ein Text erzählt und erfindet.
 Nach dieser Seite kannst du **Signale nennen**, die zeigen, dass ein Text erzählt und erfindet.
 
 Woran du es merken kannst:
-- Signal | Beispiel | Probe
-- Unmögliches geschieht | Ein Stuhl läuft davon. | Kann das in unserer Welt sein?
-- Gedanken von anderen | „Er fürchtete sich“, sagt die Erzählstimme. | Wer kann das wissen?
-- typischer Anfang | „Es war einmal …“ | Fängt so ein Bericht an?
-- Gattungsangabe | „Roman“ unter dem Titel | Nennt das Wort eine erzählende Textsorte?
+- Signal | Beispiel
+- Unmögliches | Ein Stuhl läuft davon.
+- Gedanken | „Er fürchtete sich.“
+- Anfang | „Es war einmal …“
+- Gattung | „Roman“ unter dem Titel
+
+**Merke: Die Proben**
+
+Kann das in unserer Welt sein? Wer kann wissen, was jemand denkt? Fängt so ein Bericht an? Nennt das Wort
+eine erzählende Textsorte?
 
 **Beispiel: Der typische Fehler**
 
