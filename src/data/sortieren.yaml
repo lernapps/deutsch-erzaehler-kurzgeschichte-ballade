@@ -313,7 +313,12 @@
         hinweis: "Wer entscheidet über die Form?",
         grenzfall: "gehört zum Dichter: Die Form wählt, wer schreibt, auch wenn die Stimme im Gedicht spricht.",
       }
-    - { id: ly3, fach: dichter, text: "Lebte von 1749 bis 1832.", hinweis: "Wer hat ein Leben in unserer Welt?" }
+    - {
+        id: ly3,
+        fach: dichter,
+        text: "Hat wirklich gelebt und einen Geburtstag.",
+        hinweis: "Wer hat ein Leben in unserer Welt?",
+      }
     - {
         id: ly4,
         fach: dichter,
@@ -330,15 +335,15 @@
     - {
         id: ly6,
         fach: ich,
-        text: "Bittet in Vers 5 bis 8 um Ruhe für die eigene Brust.",
+        text: "Wartet in der letzten Strophe auf eine Antwort, die nicht kommt.",
         hinweis: "Wer spricht in den Versen „ich“?",
       }
     - {
         id: ly7,
         fach: ich,
-        text: "Sagt: „Ich bin des Treibens müde.“",
+        text: "Sagt: „Ich habe die Fenster offen gelassen, damit jemand kommt.“",
         hinweis: "Wer spricht innerhalb des Gedichts?",
-        grenzfall: "gehört zum lyrischen Ich: Die Stimme im Gedicht sagt es, ob der Dichter selbst müde war, steht da nicht.",
+        grenzfall: "gehört zum lyrischen Ich: Die Stimme im Gedicht sagt es. Ob der Dichter je ein Fenster offen ließ, steht nicht da.",
       }
     - {
         id: ly8,

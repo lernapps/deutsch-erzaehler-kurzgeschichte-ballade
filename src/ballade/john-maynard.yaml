@@ -13,6 +13,10 @@ blocks:
         text: |
           Nach dieser Seite kannst du **die Handlung einer Ballade ordnen** und erklären, was die Ballade anders kann als
           eine Erzählung.
+
+          Der **Höhepunkt** ist die Stelle höchster Spannung. Er ist verwandt mit dem Wendepunkt, an dem die Lage kippt.
+      - type: text
+        text: "**John Maynard** von Theodor Fontane"
       - type: vue-component
         component: TextReader
         props:

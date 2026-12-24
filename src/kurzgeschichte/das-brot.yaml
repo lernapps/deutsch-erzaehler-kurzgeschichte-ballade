@@ -19,6 +19,8 @@ blocks:
     id: text
     title: Der Text
     blocks:
+      - type: text
+        text: "**Das Brot** von Wolfgang Borchert"
       - type: vue-component
         component: TextReader
         props:
@@ -69,9 +71,9 @@ blocks:
           text: { file: das-brot-anfang }
           credit: { file: das-brot-anfang, as: credit }
           tasks:
-            - task: Markiere den Satz, in dem die Frau erkennt, was der Mann getan hat.
-              category: Erkennen
-              passages: ["Sie sah, dass er sich Brot abgeschnitten hatte."]
+            - task: "Markiere, woran die Frau merkt, dass ihr Mann nicht neben ihr liegt."
+              category: Zeichen
+              passages: ["als sie mit der Hand über das Bett neben sich fuhr, fand sie es leer."]
             - task: "Markiere, wo die Stimme verrät, was der Mann über das Aussehen seiner Frau denkt."
               category: Innensicht
               passages:
@@ -81,7 +83,7 @@ blocks:
               passages: ["Sie sah ihn nicht an, weil sie nicht ertragen konnte, dass er log."]
         nojs: { file: das-brot-anfang }
         examples:
-          accepted: [{ answer: [{ "from": 117, "to": 124 }], seed: 1 }]
+          accepted: [{ answer: [{ "from": 38, "to": 52 }], seed: 1 }]
           rejected: [{ answer: [{ "from": 0, "to": 0 }], seed: 1 }]
   - type: section
     id: selbst-schreiben

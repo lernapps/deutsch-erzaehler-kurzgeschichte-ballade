@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Drinnen oder draußen, nah oder fern?
+title: Innensicht oder Außensicht, nah oder fern?
 description: Sicht und Abstand der Erzählstimme bestimmen und ihre Wirkung beschreiben.
 competencies: [erzaehlform]
 scope: |
@@ -30,14 +30,14 @@ blocks:
           - text: In beiden Sätzen gleich deutlich
             correct: false
             info: Nur ein Satz nennt ein Gefühl und einen Gedanken. Der andere beschreibt eine Bewegung.
-        explanation: Steht ein Gedanke oder Gefühl im Text, ist die Kamera drinnen.
+        explanation: Steht ein Gedanke oder Gefühl im Text, ist die Sicht innen.
   - type: section
     id: regel
     title: Zwei neue Regler
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du sagen, **ob die Kamera drinnen oder draußen steht** und **ob sie nah oder fern ist**.
+          Nach dieser Seite kannst du sagen, **ob die Kamera in eine Figur hineinschaut oder sie nur von außen sieht** und **ob sie nah oder fern ist**.
       - type: table
         caption: Die Regler
         header: ["Regler", "Stufe", "Woran du es merkst"]
@@ -77,7 +77,7 @@ blocks:
           Die Szene „Der letzte Bus“ in mehreren Fassungen, zum Beispiel von innen: „Ich schämte mich.“ Von außen steht nur
           da, was man sieht: das Mädchen zieht das Handy aus der Tasche.
       - type: text
-        text: Stell die Sicht auf außen. Welcher Satz verschwindet, und was weißt du jetzt nicht mehr?
+        text: "Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann den Abstand auf fern: Jetzt erzählt die Stimme einen ganzen Winter auf einmal."
   - type: section
     id: wirkung
     title: Was die Regler bewirken
@@ -110,8 +110,8 @@ blocks:
             weitere: "Insgesamt passen {n} Regler noch nicht."
             unbeantwortet: Stell die Sicht ein.
         examples:
-          accepted: [{ answer: { "sicht": "innen" }, seed: 1 }]
-          rejected: [{ answer: { "sicht": "nicht-innen" }, seed: 1 }]
+          accepted: [{ answer: { "sicht": "aussen" }, seed: 1 }]
+          rejected: [{ answer: { "sicht": "nicht-aussen" }, seed: 1 }]
       - type: vue-component
         component: ErzaehlerKamera
         props:
@@ -129,8 +129,8 @@ blocks:
             weitere: "Insgesamt passen {n} Regler noch nicht."
             unbeantwortet: Stell beide Regler ein.
         examples:
-          accepted: [{ answer: { "sicht": "innen", "abstand": "nah" }, seed: 1 }]
-          rejected: [{ answer: { "sicht": "nicht-innen", "abstand": "nah" }, seed: 1 }]
+          accepted: [{ answer: { "sicht": "aussen", "abstand": "nah" }, seed: 1 }]
+          rejected: [{ answer: { "sicht": "nicht-aussen", "abstand": "nah" }, seed: 1 }]
       - type: vue-component
         component: ErzaehlerKamera
         props:
@@ -148,8 +148,8 @@ blocks:
             weitere: "Insgesamt passen {n} Regler noch nicht."
             unbeantwortet: Wähle eine Fassung.
         examples:
-          accepted: [{ answer: { "fassung": "ich-innen" }, seed: 1 }]
-          rejected: [{ answer: { "fassung": "er-innen" }, seed: 1 }]
+          accepted: [{ answer: { "fassung": "ich-aussen" }, seed: 1 }]
+          rejected: [{ answer: { "fassung": "ich-innen" }, seed: 1 }]
       - type: single-choice
         id: welche-kamera
         text: "Ein Autor will, dass du selbst rätselst, warum ein Mann nachts im Garten gräbt. Welche Einstellung und Begründung passt?"

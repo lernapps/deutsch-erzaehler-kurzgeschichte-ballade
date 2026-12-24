@@ -1,5 +1,5 @@
 ---
-title: Die Katze
+title: Der Kater
 author: Für diese App geschrieben
 year: 2026
 source: Für diese App geschrieben

@@ -12,6 +12,8 @@ blocks:
       - type: text
         text: |
           Nach dieser Seite kannst du **dasselbe Motiv in zwei Texten erkennen und vergleichen**.
+      - type: text
+        text: "**Der Koffer**"
       - type: vue-component
         component: TextReader
         props:
@@ -21,11 +23,13 @@ blocks:
           text: { file: der-koffer }
           credit: { file: der-koffer, as: credit }
         nojs: { file: der-koffer }
+      - type: text
+        text: "**Der Kater**"
       - type: vue-component
         component: TextReader
         props:
           id: die-katze
-          name: Die Katze
+          name: Der Kater
           categories: [{ id: zeichen, name: Zeichen für das Motiv }]
           text: { file: die-katze }
           credit: { file: die-katze, as: credit }
@@ -52,10 +56,10 @@ blocks:
         id: unterschied
         text: Worin unterscheidet sich die Stimmung der Ankunft am stärksten?
         options:
-          - text: Im „Koffer“ ist alles gedämpft, bei der Katze wird laut gefreut und geschimpft.
+          - text: Im „Koffer“ ist alles gedämpft, beim Kater wird laut gefreut und geschimpft.
             correct: true
             info: "Richtig: Schweigen und Zucker dort, Ruf, Lachen und Weinen hier."
-          - text: Im „Koffer“ wird gestritten, bei der Katze bleibt alles stumm.
+          - text: Im „Koffer“ wird gestritten, beim Kater bleibt alles stumm.
             correct: false
             info: Umgekehrt. Die Schwester schreit nicht, Frau Berg ruft sehr wohl.
           - text: Beide Ankünfte sind genau gleich erzählt.
@@ -72,7 +76,7 @@ blocks:
           - { text: "Zu jeder Geschichte steht eine Textstelle.", source: /motive/motive-vergleichen/#lesen }
           - { text: "Ein Unterschied in der Gestaltung ist beschrieben.", source: /motive/motive-vergleichen/#uebung }
         solution: |
-          Beide Geschichten haben das Motiv Heimkehr. Im „Koffer“ kommt Herr Weiß nach elf Jahren zurück („Der Stuhl am
-          Fenster war noch da“), bei der „Katze“ kommt Mimo durch den Regen heim („roch er die Fischsuppe“). Die erste
+          Beide Geschichten haben das Motiv Heimkehr. Im „Koffer“ kommt Herr Baum nach elf Jahren zurück („Der Stuhl am
+          Fenster war noch da“), beim „Kater“ kommt Mimo durch den Regen heim („roch er die Fischsuppe“). Die erste
           Ankunft ist leise und zögernd, die zweite laut und herzlich.
         hint: Suche zuerst je einen Satz, an dem man merkt, dass jemand wieder da ist.

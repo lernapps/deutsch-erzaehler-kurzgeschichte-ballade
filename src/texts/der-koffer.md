@@ -6,7 +6,7 @@ source: Für diese App geschrieben
 licence: CC-BY-4.0
 ---
 
-Herr Weiß stellte den Koffer auf den Küchentisch.
+Herr Baum stellte den Koffer auf den Küchentisch.
 Der Stuhl am Fenster war noch da, nur das Kissen war neu.
 Seine Schwester goss Tee ein und sah ihn nicht an.
 „Elf Jahre“, sagte sie.

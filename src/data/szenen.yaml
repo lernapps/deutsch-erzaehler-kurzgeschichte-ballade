@@ -5,6 +5,34 @@
     "fassungen":
       [
         {
+          "id": "ich-aussen",
+          "saetze":
+            [
+              "Ich hielt den Kürbis mit beiden Händen fest.",
+              "Der Kürbis summte leise.",
+              "Frau Özdemir kam langsam an meinem Tisch vorbei und blieb stehen.",
+              "„Ich höre etwas“, sagte sie, und ich schob den Kürbis unter die Jacke.",
+            ],
+          "stellungen":
+            [
+              {
+                "regler": "form",
+                "stufe": "ich",
+                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+              },
+              {
+                "regler": "sicht",
+                "stufe": "aussen",
+                "hinweis": "Such einen Satz, in dem steht, was jemand denkt oder fühlt. Oder steht hier, wie in Zeile 2, nur, was man sehen und hören kann?",
+              },
+              {
+                "regler": "abstand",
+                "stufe": "nah",
+                "hinweis": "Lies Zeile 1: Siehst du einen einzelnen Augenblick mit Kleinigkeiten oder eine lange Zeit oder viele Leute auf einmal?",
+              },
+            ],
+        },
+        {
           "id": "ich-innen",
           "saetze":
             [
@@ -124,6 +152,62 @@
     "fassungen":
       [
         {
+          "id": "ich-aussen",
+          "saetze":
+            [
+              "Ich sah den Rücklichtern des Busses nach, bis sie um die Ecke verschwanden.",
+              "Ich blieb einen Moment stehen und trat gegen den Bordstein.",
+              "Ich zog mein Handy aus der Tasche, der Bildschirm blieb schwarz.",
+              "„Na toll“, murmelte ich und setzte mich auf die Bank.",
+            ],
+          "stellungen":
+            [
+              {
+                "regler": "form",
+                "stufe": "ich",
+                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+              },
+              {
+                "regler": "sicht",
+                "stufe": "aussen",
+                "hinweis": "Such einen Satz, in dem steht, was jemand denkt oder fühlt. Oder steht hier, wie in Zeile 2, nur, was man sehen und hören kann?",
+              },
+              {
+                "regler": "abstand",
+                "stufe": "nah",
+                "hinweis": "Lies Zeile 1: Siehst du einen einzelnen Augenblick mit Kleinigkeiten oder eine lange Zeit oder viele Leute auf einmal?",
+              },
+            ],
+        },
+        {
+          "id": "ich-innen-fern",
+          "saetze":
+            [
+              "Den ganzen Winter über ärgerte ich mich, weil der Bus im Dorf oft zu früh abfuhr.",
+              "Jeden Abend rannte ich los und hoffte, dass der Fahrer diesmal wartete.",
+              "Manchmal schaffte ich es, meistens nicht.",
+              "Erst im März wurde der Fahrplan geändert, und ich atmete auf.",
+            ],
+          "stellungen":
+            [
+              {
+                "regler": "form",
+                "stufe": "ich",
+                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+              },
+              {
+                "regler": "sicht",
+                "stufe": "innen",
+                "hinweis": "Lies Zeile 2: Könnte eine Kamera, die nur von außen filmt, das aufnehmen?",
+              },
+              {
+                "regler": "abstand",
+                "stufe": "fern",
+                "hinweis": "Lies Zeile 1: Siehst du einen einzelnen Augenblick mit Kleinigkeiten oder eine lange Zeit oder viele Leute auf einmal?",
+              },
+            ],
+        },
+        {
           "id": "ich-innen",
           "saetze":
             [
@@ -242,6 +326,34 @@
     "titel": "Das Referat",
     "fassungen":
       [
+        {
+          "id": "ich-aussen",
+          "saetze":
+            [
+              "Ich stand vor der Klasse und hielt meine Zettel vor das Gesicht.",
+              "Die Zettel zitterten.",
+              "Lukas grinste in der ersten Reihe.",
+              "„Ich fange jetzt an“, sagte ich, und meine Stimme kiekste.",
+            ],
+          "stellungen":
+            [
+              {
+                "regler": "form",
+                "stufe": "ich",
+                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+              },
+              {
+                "regler": "sicht",
+                "stufe": "aussen",
+                "hinweis": "Such einen Satz, in dem steht, was jemand denkt oder fühlt. Oder steht hier, wie in Zeile 2, nur, was man sehen und hören kann?",
+              },
+              {
+                "regler": "abstand",
+                "stufe": "nah",
+                "hinweis": "Lies Zeile 1: Siehst du einen einzelnen Augenblick mit Kleinigkeiten oder eine lange Zeit oder viele Leute auf einmal?",
+              },
+            ],
+        },
         {
           "id": "ich-innen",
           "saetze":

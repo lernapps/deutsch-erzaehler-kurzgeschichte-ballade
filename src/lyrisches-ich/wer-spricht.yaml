@@ -44,6 +44,8 @@ blocks:
     id: ohne-ich
     title: Ein Gedicht ohne „ich“
     blocks:
+      - type: text
+        text: "**Der römische Brunnen** von Conrad Ferdinand Meyer"
       - type: vue-component
         component: TextReader
         props:
@@ -62,7 +64,7 @@ blocks:
             info: Jemand beschreibt den Brunnen genau und wählt die Worte. Diese Stimme spricht.
           - text: Ja, eine Stimme beschreibt, wie das Wasser fließt und ruht, ohne sich zu nennen.
             correct: true
-            info: "Richtig: Auch so steht im Gedicht eine Kamera."
+            info: "Richtig: Auch so spricht im Gedicht eine Stimme."
           - text: Der Brunnen selbst sagt jede Zeile.
             correct: false
             info: Der Brunnen wird beschrieben, er redet nicht. Er steht in der dritten Person da.

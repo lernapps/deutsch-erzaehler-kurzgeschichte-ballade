@@ -22,15 +22,3 @@
         text: "Meine Töchter sollen dich warten schön",
         grund: "Er hat Töchter, die zu ihm gehören.",
       }
-    - {
-        id: k5,
-        feld: wuensche,
-        text: "Ich liebe dich, mich reizt deine schöne Gestalt",
-        grund: "Er begehrt das Kind: Er will es haben.",
-      }
-    - {
-        id: k6,
-        feld: beziehungen,
-        text: "Meine Mutter hat manch gülden Gewand.",
-        grund: "Er spricht von seiner Mutter, also von seiner Familie.",
-      }

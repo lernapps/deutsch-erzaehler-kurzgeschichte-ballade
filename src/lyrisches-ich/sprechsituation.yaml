@@ -17,7 +17,7 @@ blocks:
         header: ["Frage", "Du suchst"]
         rows:
           - ["Wer?", "die Sprechstimme"]
-          - ["Zu wem?", "ein „du“, ein Name, eine Anrede"]
+          - ["Zu wem?", "ein „du“ oder eine Anrede, also wie jemand angesprochen wird"]
           - ["Wo und wann?", "Ort und Zeit"]
           - ["Was?", "die Lage der Stimme"]
           - ["Wie?", "die Stimmung"]
@@ -31,6 +31,8 @@ blocks:
     id: gedicht
     title: Ein Gedicht
     blocks:
+      - type: text
+        text: "**Wandrers Nachtlied** von Johann Wolfgang von Goethe"
       - type: vue-component
         component: TextReader
         props:

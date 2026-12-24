@@ -30,6 +30,7 @@
         text: "Da vibrierte das Handy: ein Foto von Noahs Gipsbein und darunter: „Wollte dich nicht nerven.“",
         grund: "Mit dem Foto sieht Finn alles anders. Hier kippt die Lage.",
       }
+  folgen: [[s1, s3, s2], [s2, s1, s3], [s2, s3, s1], [s3, s1, s2], [s3, s2, s1]]
   fehltGrund:
     - {
         zone: einleitung,

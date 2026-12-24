@@ -127,8 +127,10 @@ blocks:
             unbeantwortet: Wähle zu jedem Satz eine Erzählform.
             grenzfall: Gut gelöst. Diese Sätze waren knifflig
         examples:
-          accepted: [{ answer: { f7: er, f4: ich, f8: ich, f11: er, f12: ich, f2: er }, seed: 1 }]
-          rejected: [{ answer: { f7: ich, f4: ich, f8: ich, f11: er, f12: ich, f2: er }, seed: 1 }]
+          accepted:
+            [{ answer: { "f7": "er", "f4": "ich", "f8": "ich", "f11": "er", "f12": "ich", "f2": "er" }, seed: 1 }]
+          rejected:
+            [{ answer: { "f7": "ich", "f4": "ich", "f8": "ich", "f11": "er", "f12": "ich", "f2": "er" }, seed: 1 }]
       - type: vue-component
         component: ErzaehlerKamera
         props:
@@ -146,8 +148,8 @@ blocks:
             weitere: "Insgesamt passen {n} Regler noch nicht."
             unbeantwortet: Stell zuerst die Kamera ein.
         examples:
-          accepted: [{ answer: { form: ich }, seed: 1 }]
-          rejected: [{ answer: { form: er }, seed: 1 }]
+          accepted: [{ answer: { "form": "ich" }, seed: 1 }]
+          rejected: [{ answer: { "form": "nicht-ich" }, seed: 1 }]
       - type: single-choice
         id: wirkung-begruenden
         text: "Ein Junge sucht seinen Hund. Die Geschichte soll klingen, als vertraue er dir alles an, und du sollst genauso wenig wissen wie er. Welche Wahl und Begründung passt?"
@@ -167,7 +169,7 @@ blocks:
         explanation: Die Form wählt man nach der Wirkung. Nähe und begrenztes Wissen sprechen für die Ich-Form.
       - type: single-choice
         id: wer-beobachtet
-        text: "„Ich sah, wie Paul den Kürbis unter die Jacke schob. Was er dabei dachte, weiß ich nicht.“ Wer erzählt hier?"
+        text: "„Ich sah, wie mein Nachbar Paul einen Kürbis unter die Jacke schob. Was er dabei dachte, weiß ich nicht.“ Wer erzählt hier?"
         options:
           - text: Paul in der Ich-Form
             correct: false

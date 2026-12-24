@@ -12,6 +12,8 @@ blocks:
       - type: text
         text: |
           Nach dieser Seite kannst du **sagen, wer in einer Ballade spricht**, und zeigen, was daran erzählt und was gespielt wirkt.
+      - type: text
+        text: "**Erlkönig** von Johann Wolfgang von Goethe"
       - type: vue-component
         component: TextReader
         props:
@@ -70,6 +72,10 @@ blocks:
                 seed: 1,
               },
             ]
+      - type: text
+        text: |
+          Eine **Figurenkarte** sammelt, was der Text über eine Figur sagt: **Aussehen** (was man sieht), **Eigenschaften**
+          (wie sie sich verhält), **Wünsche** (was sie will) und **Beziehungen** (wer zu ihr gehört).
       - type: vue-component
         component: Figurenkarte
         props:
@@ -95,8 +101,23 @@ blocks:
             unbeantwortet: Lege zuerst alle Stellen.
         examples:
           accepted:
-            [{ answer: { "k2": "eigenschaften", "k1": "aussehen", "k6": "beziehungen", "k5": "wuensche" }, seed: 1 }]
-          rejected: [{ answer: { "k2": "aussehen", "k1": "aussehen", "k6": "beziehungen", "k5": "wuensche" }, seed: 1 }]
+            [{ answer: { "k3": "wuensche", "k2": "eigenschaften", "k1": "aussehen", "k4": "beziehungen" }, seed: 1 }]
+          rejected:
+            [{ answer: { "k3": "aussehen", "k2": "eigenschaften", "k1": "aussehen", "k4": "beziehungen" }, seed: 1 }]
+      - type: single-choice
+        id: wie-theater
+        text: Welche Stelle wirkt am stärksten wie eine Szene auf der Bühne?
+        options:
+          - text: "„Dem Vater grauset’s; er reitet geschwind“"
+            correct: false
+            info: Hier berichtet die Erzählstimme von außen. Niemand spricht.
+          - text: "„Mein Vater, mein Vater, jetzt fasst er mich an!“"
+            correct: true
+            info: "Richtig: Eine Figur ruft mitten im Geschehen, wie auf der Bühne."
+          - text: "„In seinen Armen das Kind war tot.“"
+            correct: false
+            info: Das ist ein Bericht über den Ausgang, kein Ausruf einer Figur.
+        explanation: Rede wirkt wie Theater, der Bericht wie eine Erzählung.
       - type: single-choice
         id: ende
         text: Der Vater sagt mehrmals, es sei nur Nebel oder Wind. Was zeigt das Ende darüber?

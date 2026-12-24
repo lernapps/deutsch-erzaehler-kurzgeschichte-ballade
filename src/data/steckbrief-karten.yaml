@@ -16,22 +16,23 @@
     [{ gattung: kurzgeschichte, merkmal: anfang-schluss, grund: "„ohne zu wählen“ lässt offen, wie es weitergeht." }]
   unterschied: "Das Märchen erzählt sein Ende aus, die Kurzgeschichte lässt es oft offen."
 - id: kg-ort
-  text: "Es war kurz nach sieben, als er an der Kasse im Supermarkt stand."
+  text: "Ihm blieben zehn Minuten, dann schloss der Supermarkt an der Ecke."
   zeigt:
     [
       {
         gattung: kurzgeschichte,
         merkmal: ort-zeit,
-        grund: "„Supermarkt“ und „kurz nach sieben“: ein alltäglicher Ort zu einer genauen Zeit.",
+        grund: "„Supermarkt“ und „zehn Minuten“: ein alltäglicher Ort und eine kurze Zeit.",
       },
     ]
-  unterschied: "Ein Märchen spielt irgendwo und irgendwann, nicht kurz nach sieben an der Kasse."
+  unterschied: "Ein Märchen spielt irgendwo und irgendwann, nicht im Supermarkt an der Ecke."
 - id: kg-figuren
   text: "In der Küche saßen nur Vater und Sohn und schwiegen."
   zeigt:
     - { gattung: kurzgeschichte, merkmal: figuren, grund: "Zwei gewöhnliche Menschen, „nur“ sie: wenige Figuren." }
+    - { gattung: kurzgeschichte, merkmal: ort-zeit, grund: "Die „Küche“ ist ein alltäglicher Ort." }
 - id: kg-situation
-  text: "Die Mutter fand die Fünf in der Schultasche, gerade als der Sohn nach Hause kam."
+  text: "Beim Abendbrot ging es wieder einmal um die Fünf in Mathe."
   zeigt:
     [
       {
@@ -278,7 +279,7 @@
   }
 - {
     "id": "ba-d1",
-    "text": "‚Halt an!‘, rief der Wächter. ‚Ich halte nicht!‘",
+    "text": "‚Halt an!‘ – ‚Ich halte nicht!‘",
     "zeigt":
       [
         {
