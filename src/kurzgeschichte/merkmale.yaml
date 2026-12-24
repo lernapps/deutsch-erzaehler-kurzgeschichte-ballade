@@ -1,0 +1,176 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was eine Kurzgeschichte ausmacht
+description: Merkmale der Kurzgeschichte nennen und sie vom Märchen unterscheiden.
+competencies: [kurzgeschichte]
+scope: |
+  Merkmale der Kurzgeschichte (unvermittelter Anfang, kurze erzählte Zeit, alltägliche Situation, wenige Figuren,
+  Alltagssprache, Wendepunkt, oft offenes Ende) im Vergleich mit dem Märchen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Anfänge
+    blocks:
+      - type: single-choice
+        id: zwei-anfaenge
+        text: Welcher Anfang setzt mitten im Geschehen ein?
+        material:
+          - type: table
+            caption: Zwei erste Sätze
+            header: ["Satz", "Wortlaut"]
+            rows:
+              - ["1", "Vor langer Zeit lebte in einem Dorf eine Bäckerin, die niemand kannte."]
+              - ["2", "„Du hättest wenigstens anrufen können“, sagte sie, noch bevor er die Jacke auszog."]
+        options:
+          - text: Satz 1
+            correct: false
+            info: Satz 1 stellt erst Zeit, Ort und Figur vor. Du bekommst alles von Anfang an erklärt.
+          - text: Satz 2
+            correct: true
+            info: "Richtig: Wir platzen in ein Gespräch, ohne zu wissen, wer spricht und warum."
+          - text: Beide Sätze
+            correct: false
+            info: Satz 1 führt wie ein Märchen ein und setzt nicht mittendrin ein.
+        explanation: Ein Anfang ohne Einführung heißt unvermittelt.
+  - type: section
+    id: regel
+    title: Die Merkmale
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du **typische Merkmale einer Kurzgeschichte nennen**.
+
+          - **unvermittelter Anfang:** mittenrein, ohne Einführung
+          - **kurze erzählte Zeit:** oft nur Minuten oder Stunden
+          - **alltägliche Situation** und gewöhnliche Menschen
+          - **wenige Figuren**
+          - **Alltagssprache**, knapp
+          - **Wendepunkt:** ein Moment, in dem etwas kippt
+          - oft ein **offenes Ende:** Man erfährt nicht, wie es weitergeht.
+
+          Ein Merkmal allein macht noch keine Kurzgeschichte. Erst mehrere zusammen passen.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Die Geschichte ist kurz, also ist sie eine Kurzgeschichte.“
+
+              Falsch: Auch eine Fabel ist kurz. Es kommt darauf an, **wie** erzählt wird.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: kurzgeschichte
+          anzahl: 5
+          texte:
+            aufgabe: "Welches Merkmal der {gattung} zeigt jede Textstelle? Tippe eine Karte und dann ein Feld an."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "Schau noch einmal auf {signal}: {grund}"
+            falschGattung: "{karte} liegt nicht richtig: {unterschied}"
+            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
+            weitere: "Insgesamt liegen {n} Karten noch falsch."
+        examples:
+          accepted:
+            [
+              {
+                answer:
+                  {
+                    "kg-wende": "wendepunkt",
+                    "kg-ort": "ort-zeit",
+                    "kg-ende": "anfang-schluss",
+                    "kg-sprache": "sprache",
+                    "kg-figuren": "figuren",
+                  },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer:
+                  {
+                    "kg-wende": "anfang-schluss",
+                    "kg-ort": "ort-zeit",
+                    "kg-ende": "anfang-schluss",
+                    "kg-sprache": "sprache",
+                    "kg-figuren": "figuren",
+                  },
+                seed: 1,
+              },
+            ]
+      - type: vue-component
+        component: Steckbrief
+        props:
+          modus: merkmal-gattung
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: "maerchen,kurzgeschichte"
+          anzahl: 6
+          texte:
+            aufgabe: "{a}, {b} oder beide? Tippe eine Karte und dann ein Feld an."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "Schau noch einmal auf {signal}: {grund}"
+            falschGattung: "{karte} liegt nicht richtig: {unterschied}"
+            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
+            weitere: "Insgesamt liegen {n} Karten noch falsch."
+        examples:
+          accepted:
+            [
+              {
+                answer:
+                  {
+                    "kg-ort": "kurzgeschichte",
+                    "kg-ende": "kurzgeschichte",
+                    "m-wunder": "maerchen",
+                    "b-wenige": "beide",
+                    "kg-situation": "kurzgeschichte",
+                    "m-anfang": "maerchen",
+                  },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer:
+                  {
+                    "kg-ort": "maerchen",
+                    "kg-ende": "kurzgeschichte",
+                    "m-wunder": "maerchen",
+                    "b-wenige": "beide",
+                    "kg-situation": "kurzgeschichte",
+                    "m-anfang": "maerchen",
+                  },
+                seed: 1,
+              },
+            ]
+      - type: single-choice
+        id: kurz-allein
+        text: "Jana sagt: „Mein Text hat nur vier Sätze, also ist er eine Kurzgeschichte.“ Was fehlt in ihrer Begründung?"
+        options:
+          - text: Nichts, die Länge ist das wichtigste Merkmal.
+            correct: false
+            info: Auch ein Witz oder eine Fabel ist kurz. Die Länge allein sagt wenig.
+          - text: Sie muss prüfen, ob weitere Merkmale passen, zum Beispiel Anfang, Wendepunkt und Alltag.
+            correct: true
+            info: "Richtig: Erst mehrere Merkmale zusammen machen es aus."
+          - text: Sie muss nur nachsehen, ob ein Tier vorkommt.
+            correct: false
+            info: Tiere sind weder Voraussetzung noch Ausschluss.
+        explanation: Kurz sein ist ein Merkmal von vielen.

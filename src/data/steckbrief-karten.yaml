@@ -1,0 +1,98 @@
+# Textstellen für den Steckbrief (K-06). Für diese App geschrieben (CC BY 4.0).
+- id: kg-anfang
+  text: "„Schon wieder kalt“, sagte er und stellte die Tasse ab."
+  zeigt:
+    [
+      {
+        gattung: kurzgeschichte,
+        merkmal: anfang-schluss,
+        grund: "„Schon wieder“ setzt voraus, was vorher war: Die Erzählung beginnt mittendrin.",
+      },
+    ]
+  unterschied: "Ein Märchen führt erst Zeit und Figur ein, die Kurzgeschichte beginnt mittendrin."
+- id: kg-ende
+  text: "Sie sah auf das Telefon und legte es, ohne zu wählen, wieder weg."
+  zeigt:
+    [{ gattung: kurzgeschichte, merkmal: anfang-schluss, grund: "„ohne zu wählen“ lässt offen, wie es weitergeht." }]
+  unterschied: "Das Märchen erzählt sein Ende aus, die Kurzgeschichte lässt es oft offen."
+- id: kg-ort
+  text: "Es war kurz nach sieben, als er an der Kasse im Supermarkt stand."
+  zeigt:
+    [
+      {
+        gattung: kurzgeschichte,
+        merkmal: ort-zeit,
+        grund: "„Supermarkt“ und „kurz nach sieben“: ein alltäglicher Ort zu einer genauen Zeit.",
+      },
+    ]
+  unterschied: "Ein Märchen spielt irgendwo und irgendwann, nicht kurz nach sieben an der Kasse."
+- id: kg-figuren
+  text: "In der Küche saßen nur Vater und Sohn und schwiegen."
+  zeigt:
+    - { gattung: kurzgeschichte, merkmal: figuren, grund: "Zwei gewöhnliche Menschen, „nur“ sie: wenige Figuren." }
+- id: kg-situation
+  text: "Die Mutter fand die Fünf in der Schultasche, gerade als der Sohn nach Hause kam."
+  zeigt:
+    [
+      {
+        gattung: kurzgeschichte,
+        merkmal: situation,
+        grund: "Eine „Fünf“ in der Tasche ist alltäglich, kann aber viel aufbrechen.",
+      },
+    ]
+  unterschied: "Eine Note ist Alltag. Das Märchen kennt eher Aufgaben, Prüfungen und Zauber."
+- id: kg-sprache
+  text: "„Lass mal. Ist egal. Echt.“"
+  zeigt:
+    [
+      {
+        gattung: kurzgeschichte,
+        merkmal: sprache,
+        grund: "„Lass mal“ und „Echt“ sind Wörter, wie man sie im Alltag sagt.",
+      },
+    ]
+  unterschied: "Im Märchen reden Figuren feierlicher, hier spricht man wie am Küchentisch."
+- id: kg-wende
+  text: "Dann sah sie die Fahrkarte in seiner Jacke, und alles war anders."
+  zeigt:
+    [
+      {
+        gattung: kurzgeschichte,
+        merkmal: wendepunkt,
+        grund: "Die „Fahrkarte“ ändert, was sie über ihn denkt: Die Lage kippt.",
+      },
+    ]
+- id: m-anfang
+  text: "Es war einmal ein armer Müller, der hatte drei Söhne."
+  zeigt: [{ gattung: maerchen, merkmal: anfang-schluss, grund: "„Es war einmal“ ist eine typische Anfangsformel." }]
+  unterschied: "Die Anfangsformel gehört zum Märchen; die Kurzgeschichte beginnt ohne Formel."
+- id: m-ende
+  text: "Und wenn sie nicht gestorben sind, so leben sie noch heute."
+  zeigt:
+    [
+      {
+        gattung: maerchen,
+        merkmal: anfang-schluss,
+        grund: "Die Schlussformel „leben sie noch heute“ kennzeichnet ein Märchen.",
+      },
+    ]
+  unterschied: "Die Schlussformel schließt ein Märchen ab, die Kurzgeschichte endet oft offen."
+- id: m-wunder
+  text: "Der Frosch öffnete das Maul und bat höflich um einen Platz am Tisch."
+  zeigt:
+    [{ gattung: maerchen, merkmal: wunderbares, grund: "Ein „Frosch“, der spricht und bittet, ist hier ganz normal." }]
+  unterschied: "Sprechende Tiere sind im Märchen normal, in der Kurzgeschichte nicht."
+- id: b-wenige
+  text: "Die Geschichte braucht nur ein paar Figuren."
+  art: merkmal
+  zeigt:
+    - { gattung: maerchen, merkmal: figuren, grund: "Ein Märchen kommt mit wenigen Figuren aus." }
+    - { gattung: kurzgeschichte, merkmal: figuren, grund: "Eine Kurzgeschichte kommt mit wenigen Figuren aus." }
+  unterschied: "Wenige Figuren haben beide Gattungen."
+- id: b-wende
+  text: "Etwas geschieht, das die Lage der Figuren ändert."
+  art: merkmal
+  zeigt:
+    - { gattung: maerchen, merkmal: wunderbares, grund: "Im Märchen ändert oft ein Wunder die Lage." }
+    - { gattung: kurzgeschichte, merkmal: wendepunkt, grund: "In der Kurzgeschichte ist es der Wendepunkt." }
+  unterschied: "Eine Veränderung der Lage gibt es in beiden."

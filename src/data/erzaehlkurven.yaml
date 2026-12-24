@@ -1,0 +1,41 @@
+# Geschichten für die Erzählkurve (K-07). Für diese App geschrieben (CC BY 4.0).
+- id: anruf
+  titel: Der Anruf
+  abschnitte:
+    - {
+        id: s1,
+        zone: spannungsaufbau,
+        rang: 1,
+        text: "„Jetzt nimm schon ab“, murmelte Finn und starrte auf das Handy.",
+        grund: "Hier beginnt die Lage, ohne dass jemand vorgestellt wird: Es steigt schon.",
+      }
+    - {
+        id: s2,
+        zone: spannungsaufbau,
+        rang: 2,
+        text: "Seit gestern hatte Noah nicht geantwortet, obwohl sie sonst jeden Abend schrieben.",
+        grund: "Der Satz erklärt, warum die Sorge wächst. Es steigt weiter.",
+      }
+    - {
+        id: s3,
+        zone: spannungsaufbau,
+        rang: 3,
+        text: "Finn las seine letzte Nachricht noch einmal: „Beim Spiel warst du ja wohl keine Hilfe.“",
+        grund: "Jetzt ahnt man den Streit: Der Druck ist am größten, aber noch nicht gekippt.",
+      }
+    - {
+        id: h,
+        zone: hoehepunkt,
+        rang: 1,
+        text: "Da vibrierte das Handy: ein Foto von Noahs Gipsbein und darunter: „Wollte dich nicht nerven.“",
+        grund: "Mit dem Foto sieht Finn alles anders. Hier kippt die Lage.",
+      }
+  fehltGrund:
+    - {
+        zone: einleitung,
+        grund: "Niemand wird vorgestellt, der erste Satz steht mitten im Geschehen. Das ist ein Merkmal der Kurzgeschichte und kein Fehler.",
+      }
+    - {
+        zone: schluss,
+        grund: "Wir erfahren nicht, was Finn antwortet. Dieses offene Ende lässt dich weiterdenken. Es ist gewollt.",
+      }

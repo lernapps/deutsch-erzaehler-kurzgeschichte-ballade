@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Epik, Lyrik, Dramatik und wie man eine Handlung erschließt."
+recap: [deutsch/epik-lyrik-dramatik, deutsch/handlung-erschliessen]
+recapTitles:
+  { deutsch/epik-lyrik-dramatik: "Epik, Lyrik, Dramatik", deutsch/handlung-erschliessen: Handlung erschließen }
+scope: |
+  Wiederholung: Die drei Gattungen Epik, Lyrik, Dramatik; Handlung als Ort, Zeit, Figuren und Schritte.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon?
+
+      **Epik, Lyrik, Dramatik:** Ich kann sagen, zu welcher Gattung ein Text gehört.
+      - Epik erzählt, zum Beispiel ein Roman oder eine Kurzgeschichte.
+      - Lyrik sind Gedichte in Versen.
+      - Dramatik sind Stücke, in denen Figuren sprechen und auf der Bühne handeln.
+
+      **Handlung erschließen:** Ich kann sagen, wer wann wo handelt und was der Reihe nach geschieht.
+      Frage dazu: Wer? Wo? Wann? Was geschieht zuerst, was danach, was ändert sich?
+
+      Eine Kurzgeschichte gehört zur Epik.

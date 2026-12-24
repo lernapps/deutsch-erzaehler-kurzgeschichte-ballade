@@ -1,0 +1,36 @@
+# Die Steckbriefe der Gattungen (K-06, Komponente aus E15). Merkmal-ids sind über Apps hinweg gleich. Für diese App
+# geschrieben (CC BY 4.0).
+- id: maerchen
+  name: Märchen
+  zeichen: "◆"
+  merkmale:
+    - {
+        id: anfang-schluss,
+        frage: "Wie fängt es an, wie hört es auf?",
+        merksatz: "Oft „Es war einmal …“ und ein glückliches Ende.",
+      }
+    - { id: ort-zeit, frage: "Wann und wo spielt es?", merksatz: "Irgendwann und irgendwo." }
+    - { id: figuren, frage: "Wer handelt?", merksatz: "Gute und böse Figuren, oft ohne eigene Namen." }
+    - { id: wunderbares, frage: "Was ist wunderbar?", merksatz: "Zauber und sprechende Tiere sind hier ganz normal." }
+- id: kurzgeschichte
+  name: Kurzgeschichte
+  zeichen: "■"
+  merkmale:
+    - {
+        id: anfang-schluss,
+        frage: "Wie fängt es an, wie hört es auf?",
+        merksatz: "Mitten im Geschehen, ohne Einführung. Das Ende bleibt oft offen.",
+      }
+    - {
+        id: ort-zeit,
+        frage: "Wann und wo spielt es, wie lange?",
+        merksatz: "An einem alltäglichen Ort, in kurzer erzählter Zeit.",
+      }
+    - { id: figuren, frage: "Wer handelt?", merksatz: "Wenige Figuren, ganz gewöhnliche Menschen." }
+    - {
+        id: situation,
+        frage: "Worum geht es?",
+        merksatz: "Eine alltägliche Situation, in der etwas Wichtiges aufbricht.",
+      }
+    - { id: sprache, frage: "Wie wird geredet?", merksatz: "In Alltagssprache, knapp, mit kurzen Sätzen." }
+    - { id: wendepunkt, frage: "Wo kippt die Lage?", merksatz: "Ein Wendepunkt, an dem sich etwas ändert." }

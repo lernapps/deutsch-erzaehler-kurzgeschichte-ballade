@@ -1,0 +1,141 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ohne Einleitung, mit Wendepunkt
+description: Den Aufbau einer Kurzgeschichte erkennen.
+competencies: [kurzgeschichte]
+scope: |
+  Aufbau der Kurzgeschichte: oft ohne Einleitung, Wendepunkt, offenes Ende. Fehlende Teile sind gewollt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wo ist der Anfang?
+    blocks:
+      - type: single-choice
+        id: fehlt-was
+        text: "Eine Geschichte hört damit auf: „Er stand lange vor der Tür und hob die Hand nicht.“ Was meinst du dazu?"
+        options:
+          - text: Der Schluss wurde vergessen.
+            correct: false
+            info: Ein Autor kann ein Ende bewusst offenlassen. Vergessen ist das nicht.
+          - text: Das Ende ist offen, du sollst selbst weiterdenken.
+            correct: true
+            info: "Richtig: Du erfährst nicht, ob er klingelt."
+          - text: Die Geschichte kann nur ein Gedicht sein.
+            correct: false
+            info: Offene Enden gibt es in vielen Textsorten, vor allem in Kurzgeschichten.
+        explanation: Ein offenes Ende ist ein Stilmittel.
+  - type: section
+    id: regel
+    title: Der Aufbau
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du sagen, **welche Teile in einer Kurzgeschichte fehlen** und **wo der Wendepunkt liegt**.
+
+          Eine Erzählung hat oft Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Die Kurzgeschichte lässt häufig die
+          **Einleitung** weg und endet **offen**. In der Mitte steht der **Wendepunkt**: Ab dort sieht alles anders aus.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: Erzaehlkurve
+        props:
+          modus: legen
+          zonenFehlen: true
+          geschichten: { data: erzaehlkurven }
+          texte:
+            aufgabe: "Lege die Sätze aus „{titel}“ auf die Kurve. Fehlt ein Teil, tippe ihn als fehlend an."
+            zonen:
+              - { id: einleitung, name: Einleitung, frage: "Wer, wo und wann wird vorgestellt?" }
+              - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Wo wird es enger und spannender?" }
+              - { id: hoehepunkt, name: Wendepunkt, frage: "Wo kippt die Lage?" }
+              - { id: schluss, name: Schluss, frage: "Wie geht es aus?" }
+            vorrat: Sätze
+            zone: "Teil {n}, {zone}, {anzahl} Sätze"
+            platz: "Platz {platz} von {von}"
+            hoch: hoch
+            runter: runter
+            leer: noch leer
+            gelegt: Satz gelegt.
+            zurueck: Satz zurückgelegt.
+            falschZone: "„{abschnitt}“ passt nicht zu „{gewaehlt}“. {grund}"
+            falschFolge: "Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Schau auf „{abschnitt}“. {grund}"
+            leereZone: "Bei {zone} fehlt noch ein Satz. {frage}"
+            einHoehepunkt: Genau ein Satz gehört zum Wendepunkt.
+            unbeantwortet: Lege zuerst alle Sätze.
+            leerKnopf: "{zone} fehlt"
+            leerFalsch: "Der Teil {zone} fehlt hier nicht. {frage}"
+            leerOffen: Ein Teil der Kurve bleibt leer. Markiere ihn als fehlend.
+            leerGrund: Warum fehlt das?
+        examples:
+          accepted:
+            [
+              {
+                answer:
+                  {
+                    "zonen":
+                      { "s1": "spannungsaufbau", "s2": "spannungsaufbau", "s3": "spannungsaufbau", "h": "hoehepunkt" },
+                    "folge": ["s1", "s2", "s3"],
+                    "fehlt": ["einleitung", "schluss"],
+                  },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer:
+                  {
+                    "zonen":
+                      { "s1": "spannungsaufbau", "s2": "spannungsaufbau", "s3": "spannungsaufbau", "h": "schluss" },
+                    "folge": ["s1", "s2", "s3"],
+                    "fehlt": ["einleitung", "schluss"],
+                  },
+                seed: 1,
+              },
+            ]
+      - type: vue-component
+        component: Handlungstreppe
+        props:
+          modus: ordnen
+          geschichten: { data: handlungen }
+          hoehepunktMarkieren: true
+          texte:
+            aufgabe: "Ordne die Schritte aus „{titel}“ von unten nach oben. Markiere dann den Wendepunkt."
+            stufe: "Stufe {n} von {von}: {name}"
+            ablegen: hier ablegen
+            vorrat: Schritte
+            hoch: hoch
+            runter: runter
+            hoehepunkt: Wendepunkt
+            fuss: Angaben
+            ort: Ort
+            zeit: Zeit
+            bitteWaehlen: bitte wählen
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            lehre: Lehre
+            gelegt: Schritt gelegt.
+            zurueck: Schritt zurückgelegt.
+            falschFolge: "„{schritt}“ liegt noch falsch. {grund}"
+            falschHoehepunkt: "„{schritt}“ ist nicht der Wendepunkt. {grund}"
+            falschFuss: "{was} stimmt noch nicht."
+            falschLehre: "{lehre}: {grund}"
+            unbeantwortet: Lege alle Schritte und markiere den Wendepunkt.
+        examples:
+          accepted: [{ answer: { "folge": ["a", "b", "c", "d", "e"], "hoehepunkt": "d" }, seed: 1 }]
+          rejected: [{ answer: { "folge": ["b", "a", "c", "d", "e"], "hoehepunkt": "d" }, seed: 1 }]
+      - type: single-choice
+        id: warum-offen
+        text: "Warum lassen viele Kurzgeschichten das Ende offen?"
+        options:
+          - text: Weil die Autorin oder der Autor nicht mehr weiterwusste.
+            correct: false
+            info: Das Offene ist gewollt und gehört zur Form.
+          - text: Weil Kurzgeschichten immer genau eine Seite lang sein müssen.
+            correct: false
+            info: Eine feste Länge gibt es nicht.
+          - text: Weil du selbst über die Figuren nachdenken und deuten sollst.
+            correct: true
+            info: "Richtig: Die Frage bleibt bei dir."
+        explanation: Ein offenes Ende gibt dir Raum zum Deuten.
