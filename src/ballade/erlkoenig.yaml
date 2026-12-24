@@ -1,0 +1,186 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Erlkönig: Stimmen in der Nacht"
+description: Goethes „Erlkönig“ lesen und die Stimmen der Ballade unterscheiden.
+competencies: [ballade]
+scope: |
+  „Erlkönig“: Rede und Gegenrede von Vater, Sohn und Erlkönig, die Erzählstimme, die Figur Erlkönig.
+blocks:
+  - type: section
+    id: text
+    title: Der Text
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du **sagen, wer in einer Ballade spricht**, und zeigen, was daran erzählt und was gespielt wirkt.
+      - type: text
+        text: "**Erlkönig** von Johann Wolfgang von Goethe"
+      - type: vue-component
+        component: TextReader
+        props:
+          id: erlkoenig
+          name: Erlkönig
+          categories:
+            - { id: vater, name: Vater }
+            - { id: sohn, name: Sohn }
+            - { id: koenig, name: Erlkönig }
+          text: { file: erlkoenig }
+          credit: { file: erlkoenig, as: credit }
+        nojs: { file: erlkoenig }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: sprecher
+          anzahl: 6
+          texte:
+            karte: Wer spricht diese Zeile?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Karte an: „{karte}“. „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: Ordne jede Zeile zu.
+            grenzfall: Gut gelöst. Diese Zeilen waren knifflig
+        examples:
+          accepted:
+            [
+              {
+                answer:
+                  {
+                    "va1": "vater",
+                    "er2": "erzaehler",
+                    "ko2": "koenig",
+                    "ko1": "koenig",
+                    "so2": "sohn",
+                    "er3": "erzaehler",
+                  },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer:
+                  {
+                    "va1": "erzaehler",
+                    "er2": "erzaehler",
+                    "ko2": "koenig",
+                    "ko1": "koenig",
+                    "so2": "sohn",
+                    "er3": "erzaehler",
+                  },
+                seed: 1,
+              },
+            ]
+      - type: text
+        text: |
+          Eine **Figurenkarte** sammelt, was der Text über eine Figur sagt: **Aussehen** (was man sieht), **Eigenschaften**
+          (wie sie sich verhält), **Wünsche** (was sie will) und **Beziehungen** (wer zu ihr gehört).
+      - type: vue-component
+        component: Figurenkarte
+        props:
+          modus: felder
+          figuren: { data: figuren }
+          anzahl: 5
+          texte:
+            aufgabe: "Lege die Textstellen auf die Felder der Figurenkarte von {name}."
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Was kann man sehen?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Wie steht sie zu anderen?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "{feld}, {n} Stellen"
+            gelegt: Stelle gelegt.
+            zurueck: Stelle zurückgelegt.
+            falschFeld: "„{stelle}“ passt dort nicht. {grund}"
+            falschEigenschaft: "{handlung}: „{wort}“ passt nicht. {grund}"
+            unbeantwortet: Lege zuerst alle Stellen.
+        examples:
+          accepted:
+            [
+              {
+                answer:
+                  {
+                    "k1": "aussehen",
+                    "k4": "beziehungen",
+                    "k2": "eigenschaften",
+                    "k6": "wuensche",
+                    "k5": "beziehungen",
+                  },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer:
+                  {
+                    "k1": "eigenschaften",
+                    "k4": "beziehungen",
+                    "k2": "eigenschaften",
+                    "k6": "wuensche",
+                    "k5": "beziehungen",
+                  },
+                seed: 1,
+              },
+            ]
+      - type: single-choice
+        id: wie-theater
+        text: Welche Stelle wirkt am stärksten wie eine Szene auf der Bühne?
+        options:
+          - text: "„Dem Vater grauset’s; er reitet geschwind“"
+            correct: false
+            info: Hier berichtet die Erzählstimme von außen. Niemand spricht.
+          - text: "„Mein Vater, mein Vater, jetzt fasst er mich an!“"
+            correct: true
+            info: "Richtig: Eine Figur ruft mitten im Geschehen, wie auf der Bühne."
+          - text: "„In seinen Armen das Kind war tot.“"
+            correct: false
+            info: Das ist ein Bericht über den Ausgang, kein Ausruf einer Figur.
+        explanation: Rede wirkt wie Theater, der Bericht wie eine Erzählung.
+      - type: single-choice
+        id: kamera-vater
+        text: "„Dem Vater grauset’s; er reitet geschwind“: Wie sieht die Kamera hier auf den Vater?"
+        options:
+          - text: "Von innen: Du erfährst, dass ihm graut."
+            correct: true
+            info: "Richtig: Die Erzählstimme sagt, was er fühlt, und im selben Vers, was man sieht."
+          - text: "Nur von außen: Man sieht bloß das Pferd."
+            correct: false
+            info: "„Grauset’s“ nennt ein Gefühl."
+          - text: "Gar nicht, denn in einem Gedicht gibt es keine Erzählstimme."
+            correct: false
+            info: "Auch eine Ballade erzählt, und jemand berichtet."
+        explanation: "Die Probe aus Kapitel 2 gilt auch für Balladen."
+      - type: single-choice
+        id: ende
+        text: Der Vater sagt mehrmals, es sei nur Nebel oder Wind. Was zeigt das Ende darüber?
+        options:
+          - text: Der Vater hat recht, das Kind ist gesund am Hof.
+            correct: false
+            info: Lies den letzten Vers. Er sagt etwas anderes.
+          - text: Die Ballade lässt offen, ob das Kind den Erlkönig wirklich sah, aber das Kind stirbt.
+            correct: true
+            info: "Richtig: Der Vater erklärt alles natürlich, trotzdem endet es mit dem Tod. Ob es den Erlkönig gibt, bleibt offen."
+          - text: Das Kind hat nur im Fieber geträumt, das sagt der Text am Schluss.
+            correct: false
+            info: "Von Fieber oder Traum steht nichts da. Die letzten Verse berichten nur vom Tod."
+        explanation: Die Spannung entsteht, weil Vater und Sohn verschiedene Dinge wahrnehmen.
+      - type: open-task
+        id: wer-hat-recht
+        task: |
+          Vater oder Sohn: Wessen Wahrnehmung stützt der Text stärker? Schreib drei bis vier Sätze und belege sie mit zwei
+          Versen.
+        points:
+          - { text: "Du beziehst Stellung oder sagst, warum es offen bleibt.", source: /ballade/erlkoenig/#uebung }
+          - { text: "Zwei Verse belegen deine Sätze.", source: /ballade/erlkoenig/#text }
+          - { text: "Du sagst, wer spricht: eine Figur oder die Erzählstimme.", source: /ballade/erlkoenig/#uebung }
+        solution: |
+          Zum Beispiel: Der Text lässt es offen. Für den Vater spricht „In dürren Blättern säuselt der Wind“, denn so lässt
+          sich das Gehörte natürlich erklären. Für den Sohn spricht „In seinen Armen das Kind war tot“, denn so berichtet die
+          Erzählstimme, und seine Angst war nicht grundlos. Ob es den Erlkönig gibt, sagt sie nicht.
+        hint: Such zuerst, was die Erzählstimme selbst berichtet und was nur Figuren sagen.

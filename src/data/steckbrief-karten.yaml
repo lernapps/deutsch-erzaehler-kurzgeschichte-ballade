@@ -1,0 +1,231 @@
+# Textstellen für den Steckbrief (K-06). Für diese App geschrieben (CC BY 4.0).
+- id: kg-anfang
+  text: "‚Schon wieder kalt‘, sagte er und stellte die Tasse ab."
+  zeigt:
+    [
+      {
+        gattung: kurzgeschichte,
+        merkmal: anfang-schluss,
+        grund: "„Schon wieder“ setzt voraus, was vorher war: Die Erzählung beginnt mittendrin.",
+      },
+    ]
+  unterschied: "Ein Märchen führt erst Zeit und Figur ein, die Kurzgeschichte beginnt mittendrin."
+- id: kg-ende
+  text: "So endet der Text: Sie sah lange auf das Telefon."
+  zeigt:
+    [
+      {
+        gattung: kurzgeschichte,
+        merkmal: anfang-schluss,
+        grund: "„So endet der Text“, und wie es weitergeht, bleibt offen.",
+      },
+    ]
+  unterschied: "Das Märchen erzählt sein Ende aus, die Kurzgeschichte lässt es oft offen."
+- id: kg-ort
+  text: "Ihm blieben zehn Minuten, dann schloss der Supermarkt an der Ecke."
+  zeigt:
+    [
+      {
+        gattung: kurzgeschichte,
+        merkmal: ort-zeit,
+        grund: "„Supermarkt“ und „zehn Minuten“: ein alltäglicher Ort und eine kurze Zeit.",
+      },
+    ]
+  unterschied: "Ein Märchen spielt irgendwo und irgendwann, nicht im Supermarkt an der Ecke."
+- id: kg-figuren
+  text: "In der Küche saßen nur Vater und Sohn und schwiegen."
+  zeigt:
+    - { gattung: kurzgeschichte, merkmal: figuren, grund: "Zwei gewöhnliche Menschen, „nur“ sie: wenige Figuren." }
+    - { gattung: kurzgeschichte, merkmal: ort-zeit, grund: "Die „Küche“ ist ein alltäglicher Ort." }
+- id: kg-situation
+  text: "Es gab Ärger wegen einer Fünf in Mathe."
+  zeigt:
+    [{ gattung: kurzgeschichte, merkmal: situation, grund: "Eine „Fünf“ ist alltäglich, kann aber viel aufbrechen." }]
+  unterschied: "Eine Note ist Alltag. Das Märchen kennt eher Aufgaben, Prüfungen und Zauber."
+- id: kg-sprache
+  text: "‚Lass mal. Ist egal. Echt.‘"
+  zeigt:
+    [
+      {
+        gattung: kurzgeschichte,
+        merkmal: sprache,
+        grund: "„Lass mal“ und „Echt“ sind Wörter, wie man sie im Alltag sagt.",
+      },
+    ]
+  unterschied: "Im Märchen reden Figuren feierlicher, hier spricht man wie am Küchentisch."
+- id: kg-wende
+  text: "Dann sah sie die Fahrkarte in seiner Jacke, und alles war anders."
+  zeigt:
+    [
+      {
+        gattung: kurzgeschichte,
+        merkmal: wendepunkt,
+        grund: "Die „Fahrkarte“ ändert, was sie über ihn denkt: Die Lage kippt.",
+      },
+    ]
+- id: m-anfang
+  text: "Es war einmal ein armer Müller, der hatte drei Söhne."
+  zeigt: [{ gattung: maerchen, merkmal: anfang-schluss, grund: "„Es war einmal“ ist eine typische Anfangsformel." }]
+  unterschied: "Die Anfangsformel gehört zum Märchen; die Kurzgeschichte beginnt ohne Formel."
+- id: m-ende
+  text: "Und wenn sie nicht gestorben sind, so leben sie noch heute."
+  zeigt:
+    [
+      {
+        gattung: maerchen,
+        merkmal: anfang-schluss,
+        grund: "Die Schlussformel „leben sie noch heute“ kennzeichnet ein Märchen.",
+      },
+    ]
+  unterschied: "Die Schlussformel schließt ein Märchen ab, die Kurzgeschichte endet oft offen."
+- id: m-wunder
+  text: "Der Frosch öffnete das Maul und bat höflich um einen Platz am Tisch."
+  zeigt:
+    [{ gattung: maerchen, merkmal: wunderbares, grund: "Ein „Frosch“, der spricht und bittet, ist hier ganz normal." }]
+  unterschied: "Sprechende Tiere sind im Märchen normal, in der Kurzgeschichte nicht."
+- id: b-wenige
+  text: "Die Geschichte braucht nur ein paar Figuren."
+  art: merkmal
+  zeigt:
+    - { gattung: maerchen, merkmal: figuren, grund: "Ein Märchen kommt mit wenigen Figuren aus." }
+    - { gattung: kurzgeschichte, merkmal: figuren, grund: "Eine Kurzgeschichte kommt mit wenigen Figuren aus." }
+  unterschied: "Wenige Figuren haben beide Gattungen."
+- id: b-wende
+  text: "Etwas geschieht, das die Lage der Figuren ändert."
+  art: merkmal
+  zeigt:
+    - { gattung: maerchen, merkmal: wunderbares, grund: "Im Märchen ändert oft ein Wunder die Lage." }
+    - { gattung: kurzgeschichte, merkmal: wendepunkt, grund: "In der Kurzgeschichte ist es der Wendepunkt." }
+  unterschied: "Eine Veränderung der Lage gibt es in beiden."
+- {
+    "id": "f1",
+    "text": "Als alle anderen lachten, setzte sich Kim neben ihn auf die Bank und teilte sein Brot.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "freundschaft",
+          "grund": "„neben ihn“ und „teilte“: Einer lässt den anderen nicht allein.",
+        },
+      ],
+  }
+- {
+    "id": "f2",
+    "text": "Die alte Gans wartete jeden Morgen am Zaun auf den Hund, obwohl beide nicht mehr laufen konnten.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "freundschaft",
+          "grund": "„wartete jeden Morgen“: Zwei halten aneinander fest.",
+        },
+      ],
+  }
+- {
+    "id": "r1",
+    "text": "Mit einem Rucksack und drei Äpfeln stieg sie in den Nachtzug, und der Zug fuhr über die Grenze.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "reise",
+          "grund": "„Nachtzug“ und „Grenze“: Sie ist unterwegs, weg vom Bekannten.",
+        },
+      ],
+  }
+- {
+    "id": "r2",
+    "text": "Sieben Tage ging der Junge am Fluss entlang, bis die Dörfer andere Namen hatten.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "reise",
+          "grund": "„Sieben Tage ging“: Der Weg selbst steht im Mittelpunkt.",
+        },
+      ],
+  }
+- {
+    "id": "v1",
+    "text": "Am Morgen hatte er Federn, wo gestern Arme gewesen waren.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "verwandlung",
+          "grund": "„Federn, wo gestern Arme“: Aus einem Menschen wird etwas anderes.",
+        },
+      ],
+  }
+- {
+    "id": "v2",
+    "text": "Seit dem Umzug war aus dem stillen Mädchen eine geworden, die alle zum Lachen brachte.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "verwandlung",
+          "grund": "„war … geworden“: Sie ist jetzt jemand anderes als vorher.",
+        },
+      ],
+  }
+- {
+    "id": "h1",
+    "text": "Seit zwanzig Jahren hatte die Schildkröte ihr Dorf nicht gesehen, und nun stand sie wieder vor dem Gartentor.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "heimkehr",
+          "grund": "„wieder vor dem Gartentor“ nach langer Zeit: Sie kommt zurück.",
+        },
+      ],
+  }
+- {
+    "id": "h2",
+    "text": "Er erkannte die knarrende Treppe seiner Kindheit, und oben rief jemand seinen alten Spitznamen.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "heimkehr",
+          "grund": "„Treppe seiner Kindheit“: Er ist dorthin zurückgekehrt, wo er herkam.",
+        },
+      ],
+  }
+- {
+    "id": "b1",
+    "text": "‚Den Keller öffnest du nie‘, sagte die Tante, und genau davor stand Ole um Mitternacht.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "verbot",
+          "grund": "„öffnest du nie“ ist eine Grenze, die er zu brechen droht.",
+        },
+      ],
+  }
+- {
+    "id": "b2",
+    "text": "Mira durfte nie allein zum Steg. Am Abend stand sie doch dort.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "verbot",
+          "grund": "„nie“ und „doch“: Mira bricht eine Grenze, das treibt die Handlung an.",
+        },
+      ],
+  }
+- {
+    "id": "f3",
+    "text": "Jo hatte Angst vor der Zugfahrt. Da stieg Ali mit ein, damit Jo nicht allein fahren musste.",
+    "zeigt":
+      [
+        {
+          "gattung": "motive",
+          "merkmal": "freundschaft",
+          "grund": "Ein Zug kommt vor, aber erzählt wird, dass Ali Jo nicht allein lässt.",
+        },
+      ],
+  }

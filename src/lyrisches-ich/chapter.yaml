@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das lyrische Ich
+summary: Auch im Gedicht steht jemand, der spricht.
+pages: [wer-spricht, sprechsituation]
+selfAssessment:
+  pages:
+    - exercises:
+        - /lyrisches-ich/wer-spricht/#sortieren
+        - /lyrisches-ich/wer-spricht/#kaktus

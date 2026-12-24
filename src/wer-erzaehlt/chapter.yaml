@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wer erzählt hier?
+summary: Die Kamera steht in der Geschichte, die Autorin oder der Autor davor.
+pages: [das-brauchst-du, autor-und-erzaehler, signale]
+selfAssessment:
+  pages:
+    - exercises:
+        - /wer-erzaehlt/autor-und-erzaehler/#sortieren
+        - /wer-erzaehlt/autor-und-erzaehler/#kuehlschrank
+    - exercises:
+        - /wer-erzaehlt/signale/#sortieren
+        - /wer-erzaehlt/signale/#sortieren

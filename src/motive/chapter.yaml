@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Motive
+summary: Bausteine, die in vielen Geschichten wiederkehren.
+pages: [motive-erkennen, motive-vergleichen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /motive/motive-erkennen/#steckbrief
+        - /motive/motive-erkennen/#nur-ein-wort

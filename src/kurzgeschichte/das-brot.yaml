@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Eine Kurzgeschichte: Das Brot"
+description: Wolfgang Borcherts „Das Brot“ lesen und die Merkmale belegen.
+competencies: [kurzgeschichte]
+scope: |
+  „Das Brot“ (Borchert) lesen; Merkmale der Kurzgeschichte an Textstellen belegen.
+blocks:
+  - type: section
+    id: vorher
+    title: Bevor du liest
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du **Merkmale der Kurzgeschichte an einem Text belegen**.
+
+          Wolfgang Borchert schrieb die Geschichte kurz nach dem Zweiten Weltkrieg. Damals war Essen sehr knapp, und
+          Brot wurde abgezählt.
+  - type: section
+    id: text
+    title: Der Text
+    blocks:
+      - type: text
+        text: "**Das Brot** von Wolfgang Borchert"
+      - type: vue-component
+        component: TextReader
+        props:
+          id: das-brot
+          name: Das Brot
+          categories:
+            - { id: wende, name: Wendepunkt }
+            - { id: beleg, name: Merkmal-Beleg }
+            - { id: frage, name: Frage }
+          text: { file: das-brot }
+          credit: { file: das-brot, as: credit }
+        nojs: { file: das-brot }
+  - type: section
+    id: uebung
+    title: Fragen zum Text
+    blocks:
+      - type: single-choice
+        id: lage
+        text: "Die Frau sieht Krümel und Messer. Was weiß sie jetzt, und wie verhält sie sich?"
+        options:
+          - text: Sie weiß, dass ihr Mann heimlich Brot gegessen hat, und deckt seine Ausrede.
+            correct: true
+            info: "Richtig: Sie spricht vom Wind und von der Dachrinne, statt ihn bloßzustellen."
+          - text: Sie glaubt, ein Fremder war im Haus, und will ihn mit ihrem Gerede vom Wind vertreiben.
+            correct: false
+            info: Von einem Fremden ist keine Rede. Die Spuren zeigen, dass ihr Mann sich Brot geschnitten hat.
+          - text: Sie glaubt ihm und geht beruhigt schlafen.
+            correct: false
+            info: Sie merkt ausdrücklich, dass er lügt. Lies, was sie über seine Stimme denkt.
+        explanation: Was die Figuren sagen, ist nicht immer, was sie meinen.
+      - type: single-choice
+        id: kippt
+        text: "An welcher Stelle kippt für die Frau alles?"
+        options:
+          - text: "Als sie den Brotteller, das Messer und die Krümel sieht."
+            correct: true
+            info: "Richtig: Ab jetzt weiß sie, dass er heimlich gegessen hat, und muss entscheiden, was sie sagt."
+          - text: "Als sie aufwacht und auf die Uhr achtet."
+            correct: false
+            info: "Da weiß sie noch nichts. Etwas stört sie, aber nichts hat sich geändert."
+          - text: "Als beide wieder im Bett liegen und vom Wind reden."
+            correct: false
+            info: "Da hat sie sich längst entschieden mitzuspielen."
+        explanation: "Am Wendepunkt ändert sich, was eine Figur weiß oder tut."
+      - type: single-choice
+        id: form-sicht
+        text: "„Sie sieht doch schon alt aus, dachte er“ (Zeile 34). Und in Zeile 30 steht, was sie über ihn findet. Wie wird erzählt?"
+        options:
+          - text: "Er-/Sie-Form, und die Stimme sieht in beide hinein."
+            correct: true
+            info: "Richtig: Du erfährst die Gedanken von ihm und von ihr."
+          - text: "Er-/Sie-Form, und die Stimme sieht alles nur von außen."
+            correct: false
+            info: "Gedanken kann man von außen nicht sehen."
+          - text: "Ich-Form, denn im Text kommt „ich“ vor."
+            correct: false
+            info: "„Ich“ steht in wörtlicher Rede und in Gedanken der Figuren. Die Stimme sagt „sie“ und „er“."
+        explanation: "Die Kamera aus Kapitel 2 hilft auch hier."
+      - type: single-choice
+        id: wende
+        text: Was tut die Frau am nächsten Abend, und warum?
+        options:
+          - text: Sie stellt ihn wegen der Lüge zur Rede.
+            correct: false
+            info: Kein Vorwurf steht da. Sie spricht vom Abendbrot.
+          - text: Sie gibt ihm eine Scheibe mehr und behauptet, sie vertrage das Brot nicht.
+            correct: true
+            info: "Richtig: Sie verzichtet, damit er satt wird, und verschont sein Gesicht."
+          - text: Sie isst selbst vier Scheiben, um ihm zu zeigen, dass es reicht.
+            correct: false
+            info: Sie schiebt ihm das Brot hin und isst selbst weniger.
+        explanation: An dieser Stelle zeigt sich Liebe durch eine Tat.
+      - type: vue-component
+        component: MarkingExercise
+        props:
+          text: { file: das-brot-anfang }
+          credit: { file: das-brot-anfang, as: credit }
+          tasks:
+            - task: "Die Geschichte beginnt mittenrein. Markiere den Satz, mit dem sie das tut."
+              category: Anfang
+              passages: ["Plötzlich wachte sie auf."]
+            - task: "Markiere den Satz, in dem die Stimme zum ersten Mal verrät, was der Mann über das Aussehen seiner Frau denkt."
+              category: Innensicht
+              passages:
+                - "Sie sieht doch schon alt aus, dachte er, im Hemd sieht sie doch ziemlich alt aus."
+            - task: Markiere, was die Frau nicht ertragen kann.
+              category: Gefühl
+              passages: ["Sie sah ihn nicht an, weil sie nicht ertragen konnte, dass er log."]
+        nojs: { file: das-brot-anfang }
+        examples:
+          accepted: [{ answer: [{ "from": 0, "to": 3 }], seed: 1 }]
+          rejected: [{ answer: [{ "from": 4, "to": 4 }], seed: 1 }]
+  - type: section
+    id: selbst-schreiben
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: belege
+        task: |
+          Zeige, dass „Das Brot“ eine Kurzgeschichte ist. Such dir **drei Merkmale** aus. Nenne zu jedem eine Textstelle mit
+          Zeile und erkläre in einem Satz, warum sie passt.
+        points:
+          - { text: "Drei Merkmale sind genannt.", source: /kurzgeschichte/merkmale/#regel }
+          - { text: "Jedes Merkmal hat eine Textstelle mit Zeile.", source: /kurzgeschichte/das-brot/#text }
+          - { text: "Jede Stelle ist erklärt, nicht nur abgeschrieben.", source: /kurzgeschichte/merkmale/#regel }
+        solution: |
+          Zum Beispiel:
+
+          - Unvermittelter Anfang: „Plötzlich wachte sie auf.“ (Zeile 1). Niemand wird vorgestellt.
+          - Alltägliche Situation (Zeile 19–22): „Auf dem Küchentisch stand der Brotteller.“ Es geht um Brot und Krümel.
+          - Offenes Ende: „Erst nach einer Weile setzte sie sich unter die Lampe an den Tisch.“ (Zeile 95). Was sie dabei denken, bleibt offen.
+        hint: Nimm den Anfang, die Figuren oder das Ende. Dazu findest du leicht Belege.

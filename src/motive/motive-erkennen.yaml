@@ -1,0 +1,120 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Motive erkennen
+description: Ein Motiv wie Freundschaft, Reise oder Heimkehr in einer Textstelle erkennen.
+competencies: [motiv-erkennen]
+scope: |
+  Ein Motiv ist ein wiederkehrender Baustein von Geschichten: Freundschaft, Reise, Verwandlung, Heimkehr, Verbot.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was bleibt, wenn man die Namen weglässt?
+    blocks:
+      - type: single-choice
+        id: gleicher-kern
+        text: "Text 1: Ein Junge sucht den Weg zurück zum Hof seiner Oma. Text 2: Eine Astronautin fliegt nach Jahren wieder zur Erde. Was haben beide gemeinsam?"
+        options:
+          - text: Beide kommen nach langer Zeit oder großer Mühe zurück.
+            correct: true
+            info: "Richtig: Figuren und Ort sind verschieden, der Kern ist gleich."
+          - text: Beide spielen am selben Ort.
+            correct: false
+            info: Ein Hof und die Erde sind nicht derselbe Ort.
+          - text: Beide Texte handeln von einer weiten Reise durch fremde Länder.
+            correct: false
+            info: "Nur die Astronautin war weit fort, und erzählt wird nicht die Reise, sondern die Rückkehr."
+        explanation: Lass Figuren und Ort weg und frag, was im Kern geschieht.
+  - type: section
+    id: regel
+    title: Was ist ein Motiv?
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du **ein Motiv in einer Textstelle erkennen**.
+
+          Ein **Motiv** ist ein Baustein, der in vielen Geschichten wiederkehrt: eine Lage oder ein Ereignis, das man kennt.
+      - type: table
+        caption: Fünf Motive
+        header: ["Motiv", "Kern"]
+        rows:
+          - ["Freundschaft", "Zwei halten zueinander."]
+          - ["Reise", "Jemand ist unterwegs."]
+          - ["Verwandlung", "Jemand wird ein anderer."]
+          - ["Heimkehr", "Jemand kommt zurück."]
+          - ["Verbot", "Etwas ist untersagt."]
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Im Text kommt ein Zug vor, also ist das Motiv Reise.“
+
+              Falsch: Wenn jemand den Zug nur beobachtet, reist niemand. Frag nach dem, was geschieht, nicht nach einem Wort.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: motive
+          anzahl: 5
+          texte:
+            aufgabe: "Welches Motiv zeigt jede Textstelle? Tippe eine Karte und dann ein Feld an."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "„{karte}“: Was geschieht hier im Kern? Schau auf {signal}: {grund}"
+            falschGattung: "„{karte}“ liegt nicht richtig: {unterschied}"
+            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
+            weitere: "Insgesamt liegen {n} Karten noch falsch."
+        examples:
+          accepted:
+            [
+              {
+                answer: { "f2": "freundschaft", "r1": "reise", "v2": "verwandlung", "h2": "heimkehr", "b2": "verbot" },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer: { "f2": "reise", "r1": "reise", "v2": "verwandlung", "h2": "heimkehr", "b2": "verbot" },
+                seed: 1,
+              },
+            ]
+      - type: single-choice
+        id: nur-ein-wort
+        text: "„Jonas fand unter der Matte einen Schlüssel, schloss auf und rief: ‚Ich bin wieder da!‘ Er war ein Jahr fort gewesen.“ Welches Motiv trägt den Text?"
+        options:
+          - text: "Verbot, denn ein Schlüssel kommt vor."
+            correct: false
+            info: "Niemand verbietet etwas. Ein Schlüssel allein ist noch kein Verbot."
+          - text: "Reise, denn er war ein Jahr fort."
+            correct: false
+            info: "Vom Unterwegssein wird nichts erzählt, nur vom Ankommen."
+          - text: "Heimkehr, denn erzählt wird, wie er zurückkommt."
+            correct: true
+            info: "Richtig: Entscheidend ist, was geschieht, nicht ein einzelner Gegenstand."
+        explanation: "Ein einzelnes Wort ist noch kein Motiv."
+      - type: open-task
+        id: eigene-motivsaetze
+        task: |
+          Wähle eines der fünf Motive. Schreib zwei Sätze, in denen man es erkennt, **ohne das Wort für das Motiv** zu
+          benutzen. Sag danach, woran man es merkt.
+        points:
+          - { text: "Das Wort für das Motiv kommt nicht vor.", source: /motive/motive-erkennen/#regel }
+          - {
+              text: "Deine Sätze zeigen ein Geschehen, nicht nur einen Gegenstand.",
+              source: /motive/motive-erkennen/#regel,
+            }
+          - { text: "Du nennst das Motiv und das Zeichen dafür.", source: /motive/motive-erkennen/#regel }
+        solution: |
+          Zum Beispiel (Verbot): „Die Lehrerin legte den Finger auf die Schublade. Timo sah sie an und dann auf den
+          Schlüssel in ihrer Tasche.“ Man merkt es daran, dass etwas tabu ist und Timo trotzdem neugierig wird.
+        hint: Denk an eine Handlung, die nur zu diesem Motiv passt, zum Beispiel heimlich etwas öffnen.

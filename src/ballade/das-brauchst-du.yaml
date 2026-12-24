@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Vers, Strophe und Reim."
+recap: deutsch/vers-strophe-reim
+recapTitles: { deutsch/vers-strophe-reim: "Vers, Strophe, Reim" }
+scope: |
+  Wiederholung: Vers, Strophe und Reim in einem Gedicht.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann in einem Gedicht Verse, Strophen und Reime erkennen.
+
+      - **Vers:** eine Zeile des Gedichts.
+      - **Strophe:** mehrere Verse, die zusammengehören, durch eine Leerzeile getrennt.
+      - **Reim:** Die Endwörter klingen gleich, zum Beispiel „Wind“ und „Kind“.

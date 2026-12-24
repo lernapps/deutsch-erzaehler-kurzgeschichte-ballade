@@ -1,0 +1,129 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "John Maynard: Ballade und Bericht"
+description: Fontanes „John Maynard“ lesen, die Handlung ordnen und mit einer Erzählung vergleichen.
+competencies: [ballade]
+scope: |
+  „John Maynard“: Handlung in Stufen, Höhepunkt, Vergleich mit einer Erzählung über dasselbe Geschehen.
+blocks:
+  - type: section
+    id: text
+    title: Der Text
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du **die Handlung einer Ballade ordnen** und erklären, was die Ballade anders kann als
+          eine Erzählung.
+
+          Der **Höhepunkt** ist die Stelle höchster Spannung. Er ist verwandt mit dem Wendepunkt, an dem die Lage kippt.
+      - type: text
+        text: "**John Maynard** von Theodor Fontane"
+      - type: vue-component
+        component: TextReader
+        props:
+          id: john-maynard
+          name: John Maynard
+          categories:
+            - { id: rede, name: Rede }
+            - { id: zeit, name: Zeitangabe }
+            - { id: frage, name: Frage }
+          text: { file: john-maynard }
+          credit: { file: john-maynard, as: credit }
+        nojs: { file: john-maynard }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: Handlungstreppe
+        props:
+          modus: ordnen
+          geschichten: { data: handlungen }
+          auswahl: maynard
+          hoehepunktMarkieren: true
+          texte:
+            aufgabe: "Ordne die Schritte aus „{titel}“ von unten nach oben. Markiere dann den Höhepunkt."
+            stufe: "Stufe {n} von {von} {name}"
+            ablegen: hier ablegen
+            vorrat: Schritte
+            hoch: hoch
+            runter: runter
+            hoehepunkt: Höhepunkt
+            fuss: Angaben
+            ort: Ort
+            zeit: Zeit
+            bitteWaehlen: bitte wählen
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            lehre: Lehre
+            gelegt: Schritt gelegt.
+            zurueck: Schritt zurückgelegt.
+            falschFolge: "„{schritt}“ liegt noch falsch. {grund}"
+            falschHoehepunkt: "„{schritt}“ ist nicht der Höhepunkt. {grund}"
+            falschFuss: "{was} stimmt noch nicht."
+            falschLehre: "{lehre}: {grund}"
+            unbeantwortet: Lege alle Schritte und markiere den Höhepunkt.
+        examples:
+          accepted: [{ answer: { "folge": ["a", "b", "c", "d", "e", "f"], "hoehepunkt": "d" }, seed: 1 }]
+          rejected: [{ answer: { "folge": ["b", "a", "c", "d", "e", "f"], "hoehepunkt": "d" }, seed: 1 }]
+      - type: single-choice
+        id: countdown
+        text: "Stell dir die Ballade ohne die Zeilen „Und noch … Minuten bis Buffalo“ vor. Was ginge verloren?"
+        options:
+          - text: Ohne sie ginge nur die Information verloren, wie weit Buffalo ist.
+            correct: false
+            info: Die Zeilen nennen Minuten, nicht Meilen, und sie kehren wieder. Das hat eine Wirkung.
+          - text: Ohne sie fehlte der Takt der ablaufenden Zeit, der die Spannung steigert.
+            correct: true
+            info: "Richtig: Die kleiner werdende Zahl drängt zum Höhepunkt."
+          - text: Ohne sie wäre die Ballade keine Ballade mehr, sondern ein Gespräch.
+            correct: false
+            info: "Erzählung und Verse blieben. Es fehlte aber die Wirkung der wiederkehrenden Zeile."
+        explanation: Wiederholungen mit kleinen Änderungen bauen Spannung auf.
+      - type: single-choice
+        id: ende-zuerst
+        text: "Schon der Anfang verrät, dass John Maynard das Schiff gerettet hat und gestorben ist. Was bewirkt das?"
+        options:
+          - text: "Die Spannung ist weg, deshalb ist die Strophe ein Fehler."
+            correct: false
+            info: "Die Spannung verschiebt sich: Du fragst nicht ob, sondern wie."
+          - text: "Du liest mit der Frage, wie er das geschafft hat, und ahnst bei jeder Minute, was es kostet."
+            correct: true
+            info: "Richtig: Wissen macht die Minuten noch schwerer."
+          - text: "Du erfährst dadurch, was er beim Steuern denkt."
+            correct: false
+            info: "Gedanken nennt der Anfang nicht."
+        explanation: "Ein vorweggenommenes Ende lenkt den Blick auf das Wie."
+  - type: section
+    id: vergleich
+    title: Ballade und Erzählung
+    blocks:
+      - type: table
+        caption: Derselbe Augenblick
+        header: ["Fassung", "Wortlaut"]
+        rows:
+          - [
+              "Erzählung",
+              "Der Steuermann hielt das Steuer fest, obwohl der Rauch ihn kaum atmen ließ. Er wusste, dass der Strand die einzige Hoffnung war.",
+            ]
+          - [
+              "Ballade",
+              "„„Noch da, John Maynard?““ Und Antwort schallt’s / Mit ersterbender Stimme: „Ja, Herr, ich halt’s“",
+            ]
+      - type: open-task
+        id: ballade-vergleichen
+        task: |
+          Was macht die Ballade hier anders als diese Erzählfassung? Nenne zwei Dinge und belege sie mit
+          Versen aus „John Maynard“.
+        points:
+          - { text: "Du nennst zwei Unterschiede.", source: /ballade/merkmale/#regel }
+          - { text: "Zu beiden gibt es einen Vers als Beleg.", source: /ballade/john-maynard/#text }
+          - { text: "Du erklärst, was der Unterschied beim Lesen bewirkt.", source: /ballade/john-maynard/#vergleich }
+        solution: |
+          Zum Beispiel:
+
+          1. Die Ballade zeigt nur Frage und Antwort: „Noch da, John Maynard?“ Was er weiß und fühlt, erklärt sie nicht,
+             du musst es dir denken.
+          2. Sie reimt und zählt die Minuten: „Und noch zehn Minuten bis Buffalo.“ Der Rhythmus treibt voran wie ein Takt.
+
+          Die Erzählung erklärt dagegen ruhig, was der Steuermann weiß.
+        hint: Achte darauf, was erklärt wird und was nicht, und auf die wiederkehrende Zeile.

@@ -1,0 +1,36 @@
+# Figuren für die Figurenkarte (K-05), Textstellen aus Goethes „Erlkönig“ (gemeinfrei).
+- id: erlkoenig
+  name: Erlkönig
+  rolle: haupt
+  stellen:
+    - {
+        id: k1,
+        feld: aussehen,
+        text: "mit Kron’ und Schweif",
+        grund: "Krone und Schweif sind, was man an ihm sehen könnte.",
+      }
+    - {
+        id: k2,
+        feld: eigenschaften,
+        text: "Und bist du nicht willig, so brauch’ ich Gewalt.",
+        grund: "Er ist bereit, Gewalt zu gebrauchen: So ist er.",
+      }
+    - { id: k3, feld: wuensche, text: "Du liebes Kind, komm, geh mit mir!", grund: "Er will, dass das Kind mitkommt." }
+    - {
+        id: k4,
+        feld: beziehungen,
+        text: "Meine Töchter führen den nächtlichen Reihn",
+        grund: "Er hat Töchter, die zu ihm gehören.",
+      }
+    - {
+        id: k5,
+        feld: beziehungen,
+        text: "Meine Mutter hat manch gülden Gewand.",
+        grund: "Er spricht von seiner Mutter, also von seiner Familie.",
+      }
+    - {
+        id: k6,
+        feld: wuensche,
+        text: "Willst, feiner Knabe, du mit mir gehn?",
+        grund: "Er fragt, weil er will, dass das Kind mitgeht.",
+      }

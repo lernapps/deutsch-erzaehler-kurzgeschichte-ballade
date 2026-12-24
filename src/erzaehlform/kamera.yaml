@@ -1,0 +1,190 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Innensicht oder Außensicht, nah oder fern?
+description: Sicht und Abstand der Erzählstimme bestimmen und ihre Wirkung beschreiben.
+competencies: [erzaehlform]
+scope: |
+  Sicht (innen oder außen) und Abstand (nah oder fern) der Erzählstimme bestimmen; Wirkung mit Begründung. Keine
+  Begriffe wie auktorial oder personal.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zweimal dieselbe Sekunde
+    blocks:
+      - type: single-choice
+        id: wer-weiss
+        text: In welchem Satz erfährst du, was in Nele vorgeht?
+        material:
+          - type: table
+            caption: Nele an der Tür
+            header: ["Satz", "Wortlaut"]
+            rows:
+              - ["1", "Nele legte die Hand auf die Klinke, zog sie zurück und legte sie wieder darauf."]
+              - ["2", "Nele fürchtete, hinter der Tür könnte schon jemand auf sie warten."]
+        options:
+          - text: In Satz 1
+            correct: false
+            info: Satz 1 zeigt nur, was man von außen sehen kann. Warum Nele zögert, musst du selbst erschließen.
+          - text: In Satz 2
+            correct: true
+            info: "Richtig: „fürchtete“ und der Gedanke an den Wartenden kommen aus ihrem Kopf."
+          - text: In beiden Sätzen gleich deutlich
+            correct: false
+            info: Nur ein Satz nennt ein Gefühl und einen Gedanken. Der andere beschreibt eine Bewegung.
+        explanation: Steht ein Gedanke oder Gefühl im Text, ist die Sicht innen.
+  - type: section
+    id: regel
+    title: Zwei neue Regler
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du sagen, **ob die Kamera in eine Figur hineinschaut oder sie nur von außen sieht** und **ob sie nah oder fern ist**.
+      - type: table
+        caption: Die Regler
+        header: ["Regler", "Stufe", "Woran du es merkst"]
+        rows:
+          - ["Sicht", "innen", "Gedanken, Gefühle, Wünsche einer Figur stehen da."]
+          - ["Sicht", "außen", "Nur was man sehen und hören kann, auch die wörtliche Rede."]
+          - ["Abstand", "nah", "Ein Augenblick mit kleinen Einzelheiten."]
+          - ["Abstand", "fern", "Viele Leute, viel Zeit oder viel Raum auf einmal."]
+      - type: note
+        title: Die Probe
+        blocks:
+          - type: text
+            text: |
+              Frag bei jedem Satz: Könnte eine Kamera ohne Gedankenlesen das filmen? Wenn nicht, ist die Sicht innen.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Er seufzte.“
+
+              Das ist noch **keine** Innensicht: Einen Seufzer hört man. Erst „Er seufzte, weil er sich überfordert fühlte“
+              erzählt von innen.
+  - type: section
+    id: ausprobieren
+    title: Verstell die Regler
+    blocks:
+      - type: vue-component
+        component: ErzaehlerKameraAnzeige
+        props:
+          regler: { data: regler }
+          szenen: { data: szenen }
+          szene: bus
+          fragen: "sicht,abstand"
+          meldung: "Fassung geändert: {stellung}"
+        nojs: |
+          Die Szene „Der letzte Bus“ in mehreren Fassungen, zum Beispiel von innen: „Ich schämte mich.“ Von außen steht nur
+          da, was man sieht: das Mädchen zieht das Handy aus der Tasche.
+      - type: text
+        text: "Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann zurück auf innen und den Abstand auf fern (von außen und fern gibt es diese Szene nicht): Jetzt erzählt die Stimme einen ganzen Winter auf einmal."
+  - type: section
+    id: wirkung
+    title: Was die Regler bewirken
+    blocks:
+      - type: table
+        caption: Wirkung
+        header: ["Einstellung", "Wirkung"]
+        rows:
+          - ["innen und nah", "Du erlebst mit, fühlst dich der Figur nahe."]
+          - ["außen und nah", "Du beobachtest genau und musst selbst deuten. Das kann spannend sein."]
+          - ["innen und fern", "Du erfährst, was jemand fühlt, aber nur zusammengefasst."]
+          - ["außen und fern", "Du überblickst viel, fühlst mit niemandem besonders."]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: ErzaehlerKamera
+        props:
+          regler: { data: regler }
+          szenen: { data: szenen }
+          modus: bestimmen
+          fragen: "sicht"
+          auswahl: "kuerbis,referat,garten"
+          texte:
+            bestimmen: Lies die Szene. Stell die Kamera passend ein.
+            waehlen: Die Regler stehen fest. Wähle die Fassung, die zu dieser Kamera passt.
+            fassung: "Fassung {n}"
+            falschBestimmen: "Der Regler {regler} passt nicht: „{gewaehlt}“. {hinweis}"
+            falschWaehlen: "Diese Fassung passt nicht zum Regler {regler}. {hinweis}"
+            weitere: "Insgesamt passen {n} Regler noch nicht."
+            unbeantwortet: Stell die Sicht ein.
+        examples:
+          accepted: [{ answer: { "sicht": "aussen" }, seed: 1 }]
+          rejected: [{ answer: { "sicht": "nicht-aussen" }, seed: 1 }]
+      - type: vue-component
+        component: ErzaehlerKamera
+        props:
+          regler: { data: regler }
+          szenen: { data: szenen }
+          modus: bestimmen
+          fragen: "sicht,abstand"
+          auswahl: "kuerbis,referat"
+          texte:
+            bestimmen: Lies die Szene. Stell die Kamera passend ein.
+            waehlen: Die Regler stehen fest. Wähle die Fassung, die zu dieser Kamera passt.
+            fassung: "Fassung {n}"
+            falschBestimmen: "Der Regler {regler} passt nicht: „{gewaehlt}“. {hinweis}"
+            falschWaehlen: "Diese Fassung passt nicht zum Regler {regler}. {hinweis}"
+            weitere: "Insgesamt passen {n} Regler noch nicht."
+            unbeantwortet: Stell beide Regler ein.
+        examples:
+          accepted: [{ answer: { "sicht": "aussen", "abstand": "nah" }, seed: 1 }]
+          rejected: [{ answer: { "sicht": "nicht-aussen", "abstand": "nah" }, seed: 1 }]
+      - type: vue-component
+        component: ErzaehlerKamera
+        props:
+          regler: { data: regler }
+          szenen: { data: szenen }
+          modus: waehlen
+          fragen: "form,sicht,abstand"
+          auswahl: "kuerbis,referat"
+          texte:
+            bestimmen: Lies die Szene. Stell die Kamera passend ein.
+            waehlen: Die Regler stehen fest. Wähle die Fassung, die zu dieser Kamera passt.
+            fassung: "Fassung {n}"
+            falschBestimmen: "Der Regler {regler} passt nicht: „{gewaehlt}“. {hinweis}"
+            falschWaehlen: "Diese Fassung passt nicht zum Regler {regler}. {hinweis}"
+            weitere: "Insgesamt passen {n} Regler noch nicht."
+            unbeantwortet: Wähle eine Fassung.
+        examples:
+          accepted: [{ answer: { "fassung": "ich-aussen" }, seed: 1 }]
+          rejected: [{ answer: { "fassung": "ich-innen" }, seed: 1 }]
+      - type: single-choice
+        id: welche-kamera
+        text: "Ein Autor will, dass du selbst rätselst, warum ein Mann nachts im Garten gräbt. Welche Einstellung und Begründung passt?"
+        options:
+          - text: Sicht innen, weil du dann alle Gedanken des Mannes mitliest.
+            correct: false
+            info: Dann wüsstest du sofort, warum er gräbt. Es gäbe nichts zu rätseln.
+          - text: Sicht außen, weil du nur sein Verhalten siehst und den Grund selbst erschließen musst.
+            correct: true
+            info: "Richtig: Außensicht lässt die Gründe offen."
+          - text: Sicht innen, weil die Außensicht nichts Spannendes zeigen kann.
+            correct: false
+            info: Gerade verschwiegene Gründe machen neugierig.
+          - text: Sicht außen, weil dann die Autorin oder der Autor selbst in den Garten schaut.
+            correct: false
+            info: Die Kamera steht in der erzählten Welt. Der Mensch, der schreibt, bleibt draußen.
+        explanation: Die Sicht entscheidet, wie viel du über die Gründe einer Figur erfährst.
+  - type: section
+    id: selbst-schreiben
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: sicht-umschreiben
+        task: |
+          Diese Szene ist von innen erzählt: „Emre merkte, dass alle ihn ansahen. Ihm wurde heiß, und er wünschte sich
+          weit weg.“
+
+          Erzähle sie in zwei bis drei Sätzen **von außen**. Erkläre danach in einem Satz, was sich für dich ändert.
+        points:
+          - { text: "Kein Satz nennt Gedanken oder Gefühle direkt.", source: /erzaehlform/kamera/#regel }
+          - { text: "Man kann die Gefühle trotzdem an Zeichen erraten.", source: /erzaehlform/kamera/#regel }
+          - { text: "Dein Erklärsatz nennt die Wirkung.", source: /erzaehlform/kamera/#wirkung }
+        solution: |
+          Zum Beispiel: „Alle Köpfe drehten sich zu Emre. Er zog am Kragen, sein Gesicht glühte, und er schaute zur Tür.“
+
+          Wirkung: Ich muss selbst schließen, dass es ihm peinlich ist. Das lässt mehr Raum, ist aber weniger vertraut.
+        hint: Ersetze jedes Gefühl durch etwas, das man sehen kann, zum Beispiel an Gesicht oder Händen.
