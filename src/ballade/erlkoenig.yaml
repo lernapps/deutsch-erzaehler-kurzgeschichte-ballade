@@ -143,6 +143,20 @@ blocks:
             info: Das ist ein Bericht über den Ausgang, kein Ausruf einer Figur.
         explanation: Rede wirkt wie Theater, der Bericht wie eine Erzählung.
       - type: single-choice
+        id: kamera-vater
+        text: "„Dem Vater grauset’s; er reitet geschwind“: Wie sieht die Kamera hier auf den Vater?"
+        options:
+          - text: "Von innen: Du erfährst, dass ihm graut."
+            correct: true
+            info: "Richtig: Die Erzählstimme sagt, was er fühlt, und im selben Vers, was man sieht."
+          - text: "Nur von außen: Man sieht bloß das Pferd."
+            correct: false
+            info: "„Grauset’s“ nennt ein Gefühl."
+          - text: "Gar nicht, denn in einem Gedicht gibt es keine Erzählstimme."
+            correct: false
+            info: "Auch eine Ballade erzählt, und jemand berichtet."
+        explanation: "Die Probe aus Kapitel 2 gilt auch für Balladen."
+      - type: single-choice
         id: ende
         text: Der Vater sagt mehrmals, es sei nur Nebel oder Wind. Was zeigt das Ende darüber?
         options:
@@ -152,7 +166,7 @@ blocks:
           - text: Die Ballade lässt offen, ob das Kind den Erlkönig wirklich sah, aber das Kind stirbt.
             correct: true
             info: "Richtig: Der Vater erklärt alles natürlich, trotzdem endet es mit dem Tod. Ob es den Erlkönig gibt, bleibt offen."
-          - text: Der Erlkönig erklärt am Schluss, dass alles ein Traum war.
+          - text: Das Kind hat nur im Fieber geträumt, das sagt der Text am Schluss.
             correct: false
-            info: Der Erlkönig sagt am Ende nichts davon. Die letzten Verse gehören der Erzählstimme.
+            info: "Von Fieber oder Traum steht nichts da. Die letzten Verse berichten nur vom Tod."
         explanation: Die Spannung entsteht, weil Vater und Sohn verschiedene Dinge wahrnehmen.

@@ -44,10 +44,26 @@ blocks:
           text: { file: wandrers-nachtlied }
           credit: { file: wandrers-nachtlied, as: credit }
         nojs: { file: wandrers-nachtlied }
+      - type: text
+        text: "**Erquickung** bedeutet Erfrischung, Stärkung. **Des Treibens müde** heißt: vom Umherziehen und Getriebe erschöpft."
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: brunnen-fragen
+        text: "Denk an „Der römische Brunnen“. Zu wem spricht die Stimme dort, und wann?"
+        options:
+          - text: "Zu niemandem Bestimmten, und wann, bleibt offen."
+            correct: true
+            info: "Richtig: Es gibt kein „du“ und keine Zeitangabe. Auch das ist eine Antwort."
+          - text: "Zum Wasser, denn es kommt am häufigsten vor."
+            correct: false
+            info: "Das Wasser wird beschrieben, nicht angeredet."
+          - text: "Zum Dichter, am Mittag in Rom."
+            correct: false
+            info: "Weder ein Mittag noch eine Anrede stehen im Gedicht."
+        explanation: "Erfinde nichts dazu, was nicht im Gedicht steht."
       - type: single-choice
         id: zu-wem
         text: Zu wem spricht die Stimme in „Wandrers Nachtlied“?
@@ -87,8 +103,8 @@ blocks:
           - { text: "Ein Vers belegt deine Aussage.", source: /lyrisches-ich/sprechsituation/#gedicht }
         solution: |
           Das lyrische Ich wendet sich an den Frieden („Süßer Friede, / Komm, ach komm in meine Brust!“). Es fühlt sich
-          unruhig und müde („Ach ich bin des Treibens müde!“) und sehnt sich nach Ruhe. Wann und wo es spricht, bleibt
-          offen.
+          unruhig und müde („Ach ich bin des Treibens müde!“) und sehnt sich nach Ruhe. Wo genau es spricht, steht nicht da;
+          der Titel deutet an: ein Wanderer in der Nacht.
         hint: Beginne mit „Das lyrische Ich …“ und suche zuerst den Vers, der sagt, wie es sich fühlt.
       - type: open-task
         id: neues-gedicht
@@ -98,7 +114,7 @@ blocks:
           „Der Stuhl am Fenster steht noch da,
           die Tasse ist schon lange kalt.
           Ich zähle jeden Schritt im Flur,
-          und keiner macht vor meiner Halt.“
+          doch vor der Tür macht keiner Halt.“
 
           Schreib zwei Dinge auf, die im Gedicht **stehen**, und zwei, die du nur **vermutest**. Begründe eine Vermutung mit
           einem Vers.
@@ -109,6 +125,6 @@ blocks:
         solution: |
           Im Gedicht steht: Die Tasse ist kalt. Die Stimme zählt Schritte im Flur.
 
-          Vermutet: Die Stimme wartet auf jemanden („keiner macht vor meiner Halt“). Sie ist einsam. Wer fehlt und warum,
+          Vermutet: Die Stimme wartet auf jemanden („vor der Tür macht keiner Halt“). Sie ist einsam. Wer fehlt und warum,
           steht nirgends, und ob es um die Dichterin selbst geht, auch nicht.
-        hint: "„Vor meiner“ heißt hier „vor meiner Tür“. Frag bei jeder Aussage, ob du mit dem Finger darauf zeigen kannst."
+        hint: "Frag bei jeder Aussage, ob du mit dem Finger darauf zeigen kannst."

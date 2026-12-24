@@ -131,27 +131,33 @@
     - {
         id: a7,
         fach: stimme,
-        text: "„Ich“ ist zehn und sucht seit gestern den linken Turnschuh.",
+        text: "Sie ist zehn und sucht seit gestern den linken Turnschuh.",
         hinweis: "Wo wird gesucht: in unserer Welt oder in der Geschichte?",
       }
     - {
         id: a8,
         fach: stimme,
-        text: "„Ich“ wohnt über einer Bäckerei, in der die Brötchen singen.",
+        text: "Sein Nachbar ist ein Bäcker, dessen Brötchen singen.",
         hinweis: "Gibt es so eine Bäckerei in unserer Welt?",
       }
     - {
         id: a9,
         fach: stimme,
-        text: "„Ich“ weiß noch nicht, wie die Geschichte ausgeht.",
+        text: "Sie weiß noch nicht, wie die Geschichte ausgeht.",
         hinweis: "Wer steckt mitten in der Geschichte?",
         grenzfall: "gehört zur Erzählstimme: Wer die Geschichte erfindet, kennt oder wählt das Ende, die Stimme darin nicht.",
       }
     - {
         id: a10,
         fach: stimme,
-        text: "„Ich“ sitzt im ersten Kapitel auf dem Dach der Schule.",
+        text: "Er sitzt im ersten Kapitel auf dem Dach der Schule.",
         hinweis: "In welcher Welt liegt dieses Dach?",
+      }
+    - {
+        id: a11,
+        fach: stimme,
+        text: "Sie weiß, was alle im Dorf heimlich denken.",
+        hinweis: "Kann ein Mensch in unserer Welt das wissen?",
       }
 - id: signale
   auftrag: Woran merkst du, dass hier erzählt wird?
@@ -160,7 +166,21 @@
     - { id: gedanken, name: Gedanken von anderen }
     - { id: anfang, name: typischer Anfang }
     - { id: gattung, name: Gattungsangabe }
+    - { id: keins, name: kein Signal }
   karten:
+    - {
+        id: s9,
+        fach: keins,
+        text: "Herr Baum aus Köln hat zweimal hintereinander im Lotto gewonnen.",
+        hinweis: "Selten ist nicht unmöglich. Steht hier sonst ein Zeichen?",
+        grenzfall: "klingt unwahrscheinlich, aber so etwas kann in unserer Welt geschehen.",
+      }
+    - {
+        id: s10,
+        fach: keins,
+        text: "Am Montag fiel der Bus aus, und Lea kam zu spät.",
+        hinweis: "Gibt es ein Zeichen, dass das erfunden ist?",
+      }
     - {
         id: s1,
         fach: unmoeglich,
@@ -303,7 +323,7 @@
     - {
         id: ly1,
         fach: dichter,
-        text: "Hat das Gedicht in einem Buch drucken lassen.",
+        text: "Lässt das Gedicht in einem Buch drucken.",
         hinweis: "Wer kann ein Buch drucken lassen?",
       }
     - {
@@ -316,7 +336,7 @@
     - {
         id: ly3,
         fach: dichter,
-        text: "Hat wirklich gelebt und einen Geburtstag.",
+        text: "Feiert jedes Jahr in unserer Welt Geburtstag.",
         hinweis: "Wer hat ein Leben in unserer Welt?",
       }
     - {
@@ -329,7 +349,7 @@
     - {
         id: ly5,
         fach: ich,
-        text: "Sitzt im Regen auf einem Kaktus und wartet auf den Frühling.",
+        text: "Hat den ganzen Winter auf einem Kaktus gesessen.",
         hinweis: "Kommt das in unserer Welt oder nur im Gedicht vor?",
       }
     - {
@@ -350,4 +370,67 @@
         fach: ich,
         text: "Friert unter dem Sternenhimmel und spricht den Mond mit „du“ an.",
         hinweis: "Wer steht da und redet?",
+      }
+- id: ballade
+  auftrag: Alle Stellen sind Verse, also lyrisch. Was steckt außerdem darin?
+  faecher:
+    - { id: erzaehlt, name: nur Erzählen }
+    - { id: spielt, name: nur Rede wie im Theater }
+    - { id: beides, name: Erzählen und Rede }
+  karten:
+    - {
+        "id": "b1",
+        "fach": "erzaehlt",
+        "text": "Er hat den Knaben wohl in dem Arm, / Er fasst ihn sicher, er hält ihn warm.",
+        "hinweis": "Spricht hier jemand, oder wird berichtet?",
+      }
+    - {
+        "id": "b2",
+        "fach": "erzaehlt",
+        "text": "Dem Vater grauset’s; er reitet geschwind, / Er hält in Armen das ächzende Kind,",
+        "hinweis": "Wer sagt das: eine Figur oder die Erzählstimme?",
+      }
+    - {
+        "id": "b3",
+        "fach": "erzaehlt",
+        "text": "Und die Passagiere, buntgemengt, / Am Bugspriet stehn sie zusammengedrängt,",
+        "hinweis": "Hörst du hier jemanden reden?",
+      }
+    - {
+        "id": "b4",
+        "fach": "spielt",
+        "text": "Mein Sohn, was birgst du so bang dein Gesicht? — / Siehst, Vater, du den Erlkönig nicht?",
+        "hinweis": "Kommt außer den Worten der Figuren noch ein Bericht vor?",
+        "grenzfall": "besteht nur aus Rede und Gegenrede, auch ohne Anführungszeichen.",
+      }
+    - {
+        "id": "b5",
+        "fach": "spielt",
+        "text": "Mein Vater, mein Vater, und hörest du nicht, / Was Erlenkönig mir leise verspricht? —",
+        "hinweis": "Wer redet hier, und wird dazu etwas berichtet?",
+      }
+    - {
+        "id": "b6",
+        "fach": "spielt",
+        "text": "„Willst, feiner Knabe, du mit mir gehn? / Meine Töchter sollen dich warten schön;",
+        "hinweis": "Steht hier etwas, das keine Figur sagt?",
+      }
+    - {
+        "id": "b7",
+        "fach": "beides",
+        "text": "Er sieht nicht mehr seinen Steuermann, / Aber durchs Sprachrohr fragt er an: / „Noch da, John Maynard?“",
+        "hinweis": "Wird nur gerufen, oder auch berichtet?",
+      }
+    - {
+        "id": "b8",
+        "fach": "beides",
+        "text": "Und das Schiffsvolk jubelt: „Halt aus. Halloh.“ / Und noch zehn Minuten bis Buffalo.",
+        "hinweis": "Wer jubelt, und wer zählt die Minuten?",
+        "grenzfall": "mischt beides: Menschen rufen, und die Erzählstimme berichtet.",
+      }
+    - {
+        "id": "b9",
+        "fach": "beides",
+        "text": "Am Steuer aber lagert sich’s dicht, / Und ein Jammern wird laut: „Wo sind wir? wo?“",
+        "hinweis": "Gibt es einen Bericht und eine wörtliche Frage?",
       }

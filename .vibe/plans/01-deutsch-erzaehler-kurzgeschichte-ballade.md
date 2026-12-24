@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 4 }
+failedChecks: { checks-pass: 5 }
 ---
 
 # Plan: deutsch-erzaehler-kurzgeschichte-ballade, first version
@@ -232,6 +232,11 @@ Weiteres Kapitel: neuer Ordner in src/, in app.yaml und chapter.yaml eintragen, 
 - Fachprüfung: keine klar falsche Aussage; zu absolute Sätze, mehrdeutige Karten, triviale Fragen, Quellenvermerk ohne
   „Rechtschreibung angepasst“. Behoben. Nicht geändert: „Das Brot“ bleibt ein Satz je Zeile (K-16 braucht Zeilen;
   Vermerk „Zeilen dieser App“); Wortlaut „Das Brot“ nur gegen zwei Online-Kopien geprüft, nicht gegen die Druckausgabe.
+- Fable-Prüfung: 4 schwere, 9 mittlere Funde. Behoben: Balladen-Übung jetzt mit echten Versen; beide Kamera-Anzeigen;
+  Musterlösung Das Brot mit Zeilen; Sortierrunden ohne Oberflächenmuster, mit Fach „kein Signal“; Kamera-Fragen an den
+  Balladen und am Brot; Wendepunkt am Brot gefragt; Scherz-Antworten ersetzt; Reihenfolge leicht → schwer.
+  Offen gelassen: keine zweite Geschichte für die Erzählkurve (stattdessen Frage zur Einleitung); nicht jede richtige
+  Antwort ist kürzer als die Ablenker.
 
 ## Retrospective
 

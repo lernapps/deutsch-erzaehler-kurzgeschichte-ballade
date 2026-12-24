@@ -76,12 +76,12 @@ blocks:
               {
                 answer:
                   {
-                    "s5": "anfang",
-                    "s6": "anfang",
+                    "s1": "unmoeglich",
+                    "s10": "keins",
+                    "s4": "gedanken",
                     "s7": "gattung",
+                    "s5": "anfang",
                     "s8": "gattung",
-                    "s3": "gedanken",
-                    "s2": "unmoeglich",
                   },
                 seed: 1,
               },
@@ -90,14 +90,7 @@ blocks:
             [
               {
                 answer:
-                  {
-                    "s5": "gattung",
-                    "s6": "anfang",
-                    "s7": "gattung",
-                    "s8": "gattung",
-                    "s3": "gedanken",
-                    "s2": "unmoeglich",
-                  },
+                  { "s1": "keins", "s10": "keins", "s4": "gedanken", "s7": "gattung", "s5": "anfang", "s8": "gattung" },
                 seed: 1,
               },
             ]
@@ -121,9 +114,9 @@ blocks:
         id: textpaar-signal
         text: "Text B ist eine Erzählung. Woran sieht man das am deutlichsten?"
         options:
-          - text: An dem Stromausfall, denn den gibt es nur in Geschichten.
+          - text: An der Fünf in Mathe, denn Noten gehören nicht in Berichte.
             correct: false
-            info: Text A berichtet von demselben Stromausfall. Er kann also wirklich sein.
+            info: "Auch ein Bericht kann von Noten handeln. Auf den Inhalt allein kommt es nicht an."
           - text: An der Länge, denn Berichte sind immer kürzer.
             correct: false
             info: Berichte können lang sein, Erzählungen kurz. Die Länge sagt nichts.

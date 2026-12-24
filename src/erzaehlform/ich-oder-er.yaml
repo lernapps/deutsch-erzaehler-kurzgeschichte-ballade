@@ -92,7 +92,7 @@ blocks:
           Die Szene „Der letzte Bus“ in zwei Fassungen: „Ich sah die Rücklichter des Busses um die Ecke biegen.“ (Ich-Form)
           und „Mia sah die Rücklichter des Busses um die Ecke biegen.“ (Er-/Sie-Form).
       - type: text
-        text: Stell die Form um. Die geänderten Wörter sind unterstrichen. Welche Wörter sind es, und was bleibt gleich?
+        text: "Stell die Form um. Die geänderten Wörter sind unterstrichen: Namen und Fürwörter. Gedanken und Gefühle bleiben gleich, die Form ändert also nicht, was du über die Figur erfährst."
   - type: section
     id: wirkung
     title: Was die Form bewirkt

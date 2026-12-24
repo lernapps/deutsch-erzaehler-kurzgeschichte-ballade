@@ -48,7 +48,7 @@ personal, neutral), Erzählzeit, Novelle, Metrum (spätere Explainer).
   geänderte Wörter unterstrichen). Fassungen sind handgeschrieben; „waehlen“-Fassungen unterscheiden sich in genau einem
   Regler. Die Szene „bus“ gehört der Anzeige und kommt in den Übungen nicht vor.
 - `Sortieren` (`sortieren.yaml`, Runden form, autor, signale, sprecher, lyrisch): jede Karte mit Leitfrage, Grenzfälle.
-- `Steckbrief` (`steckbriefe.yaml`, `steckbrief-karten.yaml`): kurzgeschichte, maerchen, motive, ballade. Merkmal-ids
+- `Steckbrief` (`steckbriefe.yaml`, `steckbrief-karten.yaml`): kurzgeschichte, maerchen, motive (die Ballade übt mit Sortieren `ballade`: echte Verse aus den beiden Balladen). Merkmal-ids
   über Apps gleich.
 - `Erzaehlkurve` (`erzaehlkurven.yaml`), erweitert um „fehlt“ (`zonenFehlen`, `fehltGrund`); die Höhepunkt-Zone heißt in
   der Kurzgeschichte „Wendepunkt“ (nur Beschriftung).

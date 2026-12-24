@@ -50,37 +50,28 @@ blocks:
     title: Übung
     blocks:
       - type: vue-component
-        component: Steckbrief
+        component: Sortieren
         props:
-          modus: stelle-merkmal
-          gattungen: { data: steckbriefe }
-          karten: { data: steckbrief-karten }
-          gattung: ballade
+          runden: { data: sortieren }
+          auswahl: ballade
           anzahl: 6
           texte:
-            aufgabe: "Welches Feld der {gattung} zeigt jede Textstelle? Tippe eine Karte und dann ein Feld an."
-            beide: beide
-            ablegen: hier ablegen
-            vorrat: Karten
-            feld: "{ziel}, {n} Karten"
-            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
-            zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Frag dich: Wird erzählt, spricht eine Figur, oder ist es die Gedichtform? Schau auf {signal}: {grund}"
-            falschGattung: "{karte} liegt nicht richtig: {unterschied}"
-            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
-            weitere: "Insgesamt liegen {n} Karten noch falsch."
+            karte: Was steckt in diesen Versen?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Stelle an: „{karte}“. „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: Ordne jede Stelle zu.
+            grenzfall: Gut gelöst. Diese Stellen waren knifflig
         examples:
           accepted:
             [
               {
                 answer:
                   {
-                    "ba-e2": "erzaehlend",
-                    "ba-d1": "dramatisch",
-                    "ba-d2": "dramatisch",
-                    "ba-e3": "erzaehlend",
-                    "ba-d3": "dramatisch",
-                    "ba-l2": "lyrisch",
+                    "b9": "beides",
+                    "b6": "spielt",
+                    "b2": "erzaehlt",
+                    "b4": "spielt",
+                    "b8": "beides",
+                    "b3": "erzaehlt",
                   },
                 seed: 1,
               },
@@ -90,12 +81,12 @@ blocks:
               {
                 answer:
                   {
-                    "ba-e2": "lyrisch",
-                    "ba-d1": "dramatisch",
-                    "ba-d2": "dramatisch",
-                    "ba-e3": "erzaehlend",
-                    "ba-d3": "dramatisch",
-                    "ba-l2": "lyrisch",
+                    "b9": "spielt",
+                    "b6": "spielt",
+                    "b2": "erzaehlt",
+                    "b4": "spielt",
+                    "b8": "beides",
+                    "b3": "erzaehlt",
                   },
                 seed: 1,
               },

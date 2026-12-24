@@ -13,9 +13,9 @@ blocks:
         id: kuehlschrank
         text: "Die Erzählung von Ute Sommer, geboren 1975, beginnt: „Ich bin Kalle, ich bin elf, und mein Kühlschrank redet nur dienstags.“ Was stimmt?"
         options:
-          - text: Ute Sommer hat einen Kühlschrank, der dienstags redet.
+          - text: Ute Sommer erzählt aus ihrer eigenen Kindheit.
             correct: false
-            info: Sie hat den Kühlschrank nur erfunden. In unserer Welt redet keiner.
+            info: "Vielleicht steckt Erlebtes darin, aber „ich“ ist Kalle, und die Geschichte ist erfunden."
           - text: Ute Sommer lässt eine Figur namens Kalle erzählen.
             correct: true
             info: "Richtig: Kalle gehört zur Geschichte, Ute Sommer hat ihn erdacht."
@@ -71,7 +71,8 @@ blocks:
           accepted:
             [
               {
-                answer: { "a3": "autor", "a2": "autor", "a4": "autor", "a6": "autor", "a9": "stimme", "a10": "stimme" },
+                answer:
+                  { "a11": "stimme", "a10": "stimme", "a7": "stimme", "a4": "autor", "a3": "autor", "a5": "autor" },
                 seed: 1,
               },
             ]
@@ -79,7 +80,7 @@ blocks:
             [
               {
                 answer:
-                  { "a3": "stimme", "a2": "autor", "a4": "autor", "a6": "autor", "a9": "stimme", "a10": "stimme" },
+                  { "a11": "autor", "a10": "stimme", "a7": "stimme", "a4": "autor", "a3": "autor", "a5": "autor" },
                 seed: 1,
               },
             ]

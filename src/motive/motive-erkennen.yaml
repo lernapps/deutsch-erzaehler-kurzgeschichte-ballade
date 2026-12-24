@@ -19,9 +19,9 @@ blocks:
           - text: Beide spielen am selben Ort.
             correct: false
             info: Ein Hof und die Erde sind nicht derselbe Ort.
-          - text: Beide Figuren sind gleich alt.
+          - text: Beide Texte handeln von einer weiten Reise durch fremde Länder.
             correct: false
-            info: Über das Alter der Astronautin steht nichts da.
+            info: "Nur die Astronautin war weit fort, und erzählt wird nicht die Reise, sondern die Rückkehr."
         explanation: Lass Figuren und Ort weg und frag, was im Kern geschieht.
   - type: section
     id: regel
@@ -77,14 +77,14 @@ blocks:
           accepted:
             [
               {
-                answer: { "f2": "freundschaft", "b1": "verbot", "r2": "reise", "v2": "verwandlung", "h2": "heimkehr" },
+                answer: { "f2": "freundschaft", "r1": "reise", "v2": "verwandlung", "h2": "heimkehr", "b2": "verbot" },
                 seed: 1,
               },
             ]
           rejected:
             [
               {
-                answer: { "f2": "reise", "b1": "verbot", "r2": "reise", "v2": "verwandlung", "h2": "heimkehr" },
+                answer: { "f2": "reise", "r1": "reise", "v2": "verwandlung", "h2": "heimkehr", "b2": "verbot" },
                 seed: 1,
               },
             ]

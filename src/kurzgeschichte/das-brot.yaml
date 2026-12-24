@@ -52,6 +52,34 @@ blocks:
             info: Sie merkt ausdrücklich, dass er lügt. Lies, was sie über seine Stimme denkt.
         explanation: Was die Figuren sagen, ist nicht immer, was sie meinen.
       - type: single-choice
+        id: kippt
+        text: "An welcher Stelle kippt für die Frau alles?"
+        options:
+          - text: "Als sie den Brotteller, das Messer und die Krümel sieht."
+            correct: true
+            info: "Richtig: Ab jetzt weiß sie, dass er heimlich gegessen hat, und muss entscheiden, was sie sagt."
+          - text: "Als sie aufwacht und auf die Uhr achtet."
+            correct: false
+            info: "Da weiß sie noch nichts. Etwas stört sie, aber nichts hat sich geändert."
+          - text: "Als beide wieder im Bett liegen und vom Wind reden."
+            correct: false
+            info: "Da hat sie sich längst entschieden mitzuspielen."
+        explanation: "Am Wendepunkt ändert sich, was eine Figur weiß oder tut."
+      - type: single-choice
+        id: form-sicht
+        text: "„Sie sieht doch schon alt aus, dachte er“ (Zeile 34). Und in Zeile 30 steht, was sie über ihn findet. Wie wird erzählt?"
+        options:
+          - text: "Er-/Sie-Form, und die Stimme sieht in beide hinein."
+            correct: true
+            info: "Richtig: Du erfährst die Gedanken von ihm und von ihr."
+          - text: "Er-/Sie-Form, und die Stimme sieht alles nur von außen."
+            correct: false
+            info: "Gedanken kann man von außen nicht sehen."
+          - text: "Ich-Form, denn im Text kommt „ich“ vor."
+            correct: false
+            info: "„Ich“ steht in wörtlicher Rede und in Gedanken der Figuren. Die Stimme sagt „sie“ und „er“."
+        explanation: "Die Kamera aus Kapitel 2 hilft auch hier."
+      - type: single-choice
         id: wende
         text: Was tut die Frau am nächsten Abend, und warum?
         options:
@@ -71,9 +99,9 @@ blocks:
           text: { file: das-brot-anfang }
           credit: { file: das-brot-anfang, as: credit }
           tasks:
-            - task: "Markiere, woran die Frau merkt, dass ihr Mann nicht neben ihr liegt."
-              category: Zeichen
-              passages: ["als sie mit der Hand über das Bett neben sich fuhr, fand sie es leer."]
+            - task: "Die Geschichte beginnt mittenrein. Markiere den Satz, mit dem sie das tut."
+              category: Anfang
+              passages: ["Plötzlich wachte sie auf."]
             - task: "Markiere den Satz, in dem die Stimme zum ersten Mal verrät, was der Mann über das Aussehen seiner Frau denkt."
               category: Innensicht
               passages:
@@ -83,8 +111,8 @@ blocks:
               passages: ["Sie sah ihn nicht an, weil sie nicht ertragen konnte, dass er log."]
         nojs: { file: das-brot-anfang }
         examples:
-          accepted: [{ answer: [{ "from": 38, "to": 52 }], seed: 1 }]
-          rejected: [{ answer: [{ "from": 0, "to": 0 }], seed: 1 }]
+          accepted: [{ answer: [{ "from": 0, "to": 3 }], seed: 1 }]
+          rejected: [{ answer: [{ "from": 4, "to": 4 }], seed: 1 }]
   - type: section
     id: selbst-schreiben
     title: Jetzt du
@@ -102,6 +130,6 @@ blocks:
           Zum Beispiel:
 
           - Unvermittelter Anfang: „Plötzlich wachte sie auf.“ (Zeile 1). Niemand wird vorgestellt.
-          - Alltägliche Situation: Es geht um Brot und Krümel auf dem Tisch. Das ist Alltag, aber für die beiden ernst.
-          - Offenes Ende: „Erst nach einer Weile setzte sie sich unter die Lampe an den Tisch.“ Was sie dabei denken, bleibt offen.
+          - Alltägliche Situation (Zeile 19–22): „Auf dem Küchentisch stand der Brotteller.“ Es geht um Brot und Krümel.
+          - Offenes Ende: „Erst nach einer Weile setzte sie sich unter die Lampe an den Tisch.“ (Zeile 95) Was sie dabei denken, bleibt offen.
         hint: Nimm den Anfang, die Figuren oder das Ende. Dazu findest du leicht Belege.

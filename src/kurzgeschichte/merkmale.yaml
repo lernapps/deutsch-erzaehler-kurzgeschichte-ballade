@@ -48,7 +48,7 @@ blocks:
           - oft ein **offenes Ende:** Man erfährt nicht, wie es weitergeht.
 
           Zum Vergleich das **Märchen:** Es beginnt oft mit „Es war einmal“ und endet glücklich. Ort und Zeit bleiben unbestimmt,
-          Gute und Böse stehen sich gegenüber, und Wunder wie sprechende Tiere sind ganz normal.
+          es gibt nur wenige Figuren, Gute und Böse stehen sich gegenüber, und Wunder wie sprechende Tiere sind ganz normal.
 
           Ein Merkmal allein macht noch keine Kurzgeschichte. Erst mehrere zusammen passen.
       - type: example
@@ -63,55 +63,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        component: Steckbrief
-        props:
-          modus: stelle-merkmal
-          gattungen: { data: steckbriefe }
-          karten: { data: steckbrief-karten }
-          gattung: kurzgeschichte
-          anzahl: 5
-          texte:
-            aufgabe: "Welches Merkmal der {gattung} zeigt jede Textstelle? Tippe eine Karte und dann ein Feld an."
-            beide: beide
-            ablegen: hier ablegen
-            vorrat: Karten
-            feld: "{ziel}, {n} Karten"
-            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
-            zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Schau noch einmal auf {signal}: {grund}"
-            falschGattung: "{karte} liegt nicht richtig: {unterschied}"
-            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
-            weitere: "Insgesamt liegen {n} Karten noch falsch."
-        examples:
-          accepted:
-            [
-              {
-                answer:
-                  {
-                    "kg-wende": "wendepunkt",
-                    "kg-ort": "ort-zeit",
-                    "kg-ende": "anfang-schluss",
-                    "kg-sprache": "sprache",
-                    "kg-figuren": "figuren",
-                  },
-                seed: 1,
-              },
-            ]
-          rejected:
-            [
-              {
-                answer:
-                  {
-                    "kg-wende": "anfang-schluss",
-                    "kg-ort": "ort-zeit",
-                    "kg-ende": "anfang-schluss",
-                    "kg-sprache": "sprache",
-                    "kg-figuren": "figuren",
-                  },
-                seed: 1,
-              },
-            ]
       - type: vue-component
         component: Steckbrief
         props:
@@ -159,6 +110,55 @@ blocks:
                     "b-wenige": "beide",
                     "kg-situation": "kurzgeschichte",
                     "m-anfang": "maerchen",
+                  },
+                seed: 1,
+              },
+            ]
+      - type: vue-component
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: kurzgeschichte
+          anzahl: 5
+          texte:
+            aufgabe: "Welches Merkmal der {gattung} zeigt jede Textstelle? Tippe eine Karte und dann ein Feld an."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "Schau noch einmal auf {signal}: {grund}"
+            falschGattung: "{karte} liegt nicht richtig: {unterschied}"
+            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
+            weitere: "Insgesamt liegen {n} Karten noch falsch."
+        examples:
+          accepted:
+            [
+              {
+                answer:
+                  {
+                    "kg-wende": "wendepunkt",
+                    "kg-ort": "ort-zeit",
+                    "kg-ende": "anfang-schluss",
+                    "kg-sprache": "sprache",
+                    "kg-figuren": "figuren",
+                  },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer:
+                  {
+                    "kg-wende": "anfang-schluss",
+                    "kg-ort": "ort-zeit",
+                    "kg-ende": "anfang-schluss",
+                    "kg-sprache": "sprache",
+                    "kg-figuren": "figuren",
                   },
                 seed: 1,
               },

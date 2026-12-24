@@ -77,7 +77,7 @@ blocks:
           Die Szene „Der letzte Bus“ in mehreren Fassungen, zum Beispiel von innen: „Ich schämte mich.“ Von außen steht nur
           da, was man sieht: das Mädchen zieht das Handy aus der Tasche.
       - type: text
-        text: "Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann den Abstand auf fern: Jetzt erzählt die Stimme einen ganzen Winter auf einmal."
+        text: "Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann zurück auf innen und den Abstand auf fern: Jetzt erzählt die Stimme einen ganzen Winter auf einmal."
   - type: section
     id: wirkung
     title: Was die Regler bewirken
@@ -88,6 +88,7 @@ blocks:
         rows:
           - ["innen und nah", "Du erlebst mit, fühlst dich der Figur nahe."]
           - ["außen und nah", "Du beobachtest genau und musst selbst deuten. Das kann spannend sein."]
+          - ["innen und fern", "Du erfährst, was jemand fühlt, aber nur zusammengefasst."]
           - ["außen und fern", "Du überblickst viel, fühlst mit niemandem besonders."]
   - type: section
     id: uebung

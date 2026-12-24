@@ -19,9 +19,9 @@ blocks:
           - text: Das Ende ist offen, du sollst selbst weiterdenken.
             correct: true
             info: "Richtig: Du erfährst nicht, ob er klingelt."
-          - text: Die Geschichte kann nur ein Gedicht sein.
+          - text: Die Geschichte bricht ab, weil nichts mehr geschehen kann.
             correct: false
-            info: Offene Enden gibt es in vielen Textsorten, vor allem in Kurzgeschichten.
+            info: "Es kann durchaus weitergehen: Er kann klingeln oder umkehren. Gerade das bleibt offen."
         explanation: Ein offenes Ende ist ein Stilmittel.
   - type: section
     id: regel
@@ -126,6 +126,20 @@ blocks:
         examples:
           accepted: [{ answer: { "folge": ["a", "b", "c", "d", "e"], "hoehepunkt": "d" }, seed: 1 }]
           rejected: [{ answer: { "folge": ["b", "a", "c", "d", "e"], "hoehepunkt": "d" }, seed: 1 }]
+      - type: single-choice
+        id: einleitung
+        text: "Welcher Anfang wäre eine Einleitung, wie sie „Der Anruf“ gerade nicht hat?"
+        options:
+          - text: "„Und dann klingelte es schon wieder.“"
+            correct: false
+            info: "Das setzt mitten im Geschehen ein."
+          - text: "„Finn und Noah spielten seit drei Jahren in derselben Mannschaft und gingen in dieselbe Klasse.“"
+            correct: true
+            info: "Richtig: Figuren und Lage werden vorgestellt, bevor etwas passiert."
+          - text: "„Warum antwortete er nicht?“"
+            correct: false
+            info: "Eine Frage ohne Vorstellung wirft dich ins Geschehen."
+        explanation: "Eine Einleitung stellt Figuren, Ort oder Zeit vor."
       - type: single-choice
         id: warum-offen
         text: "Jemand hängt an „Der Anruf“ an: „Finn rief an, die beiden vertrugen sich und lachten.“ Was geht dadurch verloren?"

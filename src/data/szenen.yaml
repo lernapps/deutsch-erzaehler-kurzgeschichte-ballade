@@ -37,7 +37,7 @@
           "saetze":
             [
               "Ich hielt den Kürbis mit beiden Händen fest.",
-              "Hoffentlich merkte niemand, dass er summte.",
+              "Hoffentlich merkte niemand, dass der Kürbis summte.",
               "Frau Özdemir kam langsam an meinem Tisch vorbei.",
               "„Ich höre etwas“, sagte sie, und mein Herz klopfte bis zum Hals.",
             ],
@@ -65,7 +65,7 @@
           "saetze":
             [
               "Paul hielt den Kürbis mit beiden Händen fest.",
-              "Hoffentlich merkte niemand, dass er summte.",
+              "Hoffentlich merkte niemand, dass der Kürbis summte.",
               "Frau Özdemir kam langsam an seinem Tisch vorbei.",
               "„Ich höre etwas“, sagte sie, und Pauls Herz klopfte bis zum Hals.",
             ],
@@ -74,7 +74,7 @@
               {
                 "regler": "form",
                 "stufe": "er",
-                "hinweis": "Das „Ich“ in Zeile 4 steht in Anführungszeichen. Wie wird den Jungen außerhalb davon genannt?",
+                "hinweis": "Das „Ich“ in Zeile 4 steht in Anführungszeichen. Wie wird der Junge außerhalb davon genannt?",
               },
               {
                 "regler": "sicht",
@@ -102,7 +102,7 @@
               {
                 "regler": "form",
                 "stufe": "er",
-                "hinweis": "Das „Ich“ in Zeile 4 steht in Anführungszeichen. Wie wird den Jungen außerhalb davon genannt?",
+                "hinweis": "Das „Ich“ in Zeile 4 steht in Anführungszeichen. Wie wird der Junge außerhalb davon genannt?",
               },
               {
                 "regler": "sicht",
@@ -151,62 +151,6 @@
     "titel": "Der letzte Bus",
     "fassungen":
       [
-        {
-          "id": "ich-aussen",
-          "saetze":
-            [
-              "Ich sah den Rücklichtern des Busses nach, bis sie um die Ecke verschwanden.",
-              "Ich blieb einen Moment stehen und trat gegen den Bordstein.",
-              "Ich zog mein Handy aus der Tasche, der Bildschirm blieb schwarz.",
-              "„Na toll“, murmelte ich und setzte mich auf die Bank.",
-            ],
-          "stellungen":
-            [
-              {
-                "regler": "form",
-                "stufe": "ich",
-                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
-              },
-              {
-                "regler": "sicht",
-                "stufe": "aussen",
-                "hinweis": "Such einen Satz, in dem steht, was jemand denkt oder fühlt. Oder steht hier, wie in Zeile 2, nur, was man sehen und hören kann?",
-              },
-              {
-                "regler": "abstand",
-                "stufe": "nah",
-                "hinweis": "Lies Zeile 1: Siehst du einen einzelnen Augenblick mit Kleinigkeiten oder eine lange Zeit oder viele Leute auf einmal?",
-              },
-            ],
-        },
-        {
-          "id": "ich-innen-fern",
-          "saetze":
-            [
-              "Den ganzen Winter über ärgerte ich mich, weil der Bus im Dorf oft zu früh abfuhr.",
-              "Jeden Abend rannte ich los und hoffte, dass der Fahrer diesmal wartete.",
-              "Manchmal schaffte ich es, meistens nicht.",
-              "Erst im März wurde der Fahrplan geändert, und ich atmete auf.",
-            ],
-          "stellungen":
-            [
-              {
-                "regler": "form",
-                "stufe": "ich",
-                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
-              },
-              {
-                "regler": "sicht",
-                "stufe": "innen",
-                "hinweis": "Lies Zeile 2: Könnte eine Kamera, die nur von außen filmt, das aufnehmen?",
-              },
-              {
-                "regler": "abstand",
-                "stufe": "fern",
-                "hinweis": "Lies Zeile 1: Siehst du einen einzelnen Augenblick mit Kleinigkeiten oder eine lange Zeit oder viele Leute auf einmal?",
-              },
-            ],
-        },
         {
           "id": "ich-innen",
           "saetze":
@@ -264,6 +208,34 @@
             ],
         },
         {
+          "id": "ich-aussen",
+          "saetze":
+            [
+              "Ich sah den Rücklichtern des Busses nach, bis sie um die Ecke verschwanden.",
+              "Ich blieb einen Moment stehen und trat gegen den Bordstein.",
+              "Ich zog mein Handy aus der Tasche, der Bildschirm blieb schwarz.",
+              "„Na toll“, murmelte ich und setzte mich auf die Bank.",
+            ],
+          "stellungen":
+            [
+              {
+                "regler": "form",
+                "stufe": "ich",
+                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+              },
+              {
+                "regler": "sicht",
+                "stufe": "aussen",
+                "hinweis": "Such einen Satz, in dem steht, was jemand denkt oder fühlt. Oder steht hier, wie in Zeile 2, nur, was man sehen und hören kann?",
+              },
+              {
+                "regler": "abstand",
+                "stufe": "nah",
+                "hinweis": "Lies Zeile 1: Siehst du einen einzelnen Augenblick mit Kleinigkeiten oder eine lange Zeit oder viele Leute auf einmal?",
+              },
+            ],
+        },
+        {
           "id": "er-aussen",
           "saetze":
             [
@@ -287,6 +259,34 @@
               {
                 "regler": "abstand",
                 "stufe": "nah",
+                "hinweis": "Lies Zeile 1: Siehst du einen einzelnen Augenblick mit Kleinigkeiten oder eine lange Zeit oder viele Leute auf einmal?",
+              },
+            ],
+        },
+        {
+          "id": "ich-innen-fern",
+          "saetze":
+            [
+              "Den ganzen Winter über ärgerte ich mich, weil der Bus im Dorf oft zu früh abfuhr.",
+              "Jeden Abend rannte ich los und hoffte, dass der Fahrer diesmal wartete.",
+              "Manchmal schaffte ich es, meistens nicht.",
+              "Erst im März wurde der Fahrplan geändert, und ich atmete auf.",
+            ],
+          "stellungen":
+            [
+              {
+                "regler": "form",
+                "stufe": "ich",
+                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Mit welchem Wort wird die Hauptfigur dann genannt?",
+              },
+              {
+                "regler": "sicht",
+                "stufe": "innen",
+                "hinweis": "Lies Zeile 2: Könnte eine Kamera, die nur von außen filmt, das aufnehmen?",
+              },
+              {
+                "regler": "abstand",
+                "stufe": "fern",
                 "hinweis": "Lies Zeile 1: Siehst du einen einzelnen Augenblick mit Kleinigkeiten oder eine lange Zeit oder viele Leute auf einmal?",
               },
             ],
@@ -396,7 +396,7 @@
               {
                 "regler": "form",
                 "stufe": "er",
-                "hinweis": "Das „Ich“ in Zeile 4 steht in Anführungszeichen. Wie wird den Jungen außerhalb davon genannt?",
+                "hinweis": "Das „Ich“ in Zeile 4 steht in Anführungszeichen. Wie wird der Junge außerhalb davon genannt?",
               },
               {
                 "regler": "sicht",
@@ -424,7 +424,7 @@
               {
                 "regler": "form",
                 "stufe": "er",
-                "hinweis": "Das „Ich“ in Zeile 4 steht in Anführungszeichen. Wie wird den Jungen außerhalb davon genannt?",
+                "hinweis": "Das „Ich“ in Zeile 4 steht in Anführungszeichen. Wie wird der Junge außerhalb davon genannt?",
               },
               {
                 "regler": "sicht",
@@ -578,7 +578,7 @@
               {
                 "regler": "form",
                 "stufe": "ich",
-                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Welches Wort bleibt für die Figur übrig, die etwas tut?",
+                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Steht dann noch „ich“, „mir“ oder „mich“ da?",
               },
             ],
         },
@@ -596,7 +596,7 @@
               {
                 "regler": "form",
                 "stufe": "er",
-                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Welches Wort bleibt für die Figur übrig, die etwas tut?",
+                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Steht dann noch „ich“, „mir“ oder „mich“ da?",
               },
             ],
         },
@@ -621,7 +621,7 @@
               {
                 "regler": "form",
                 "stufe": "ich",
-                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Welches Wort bleibt für die Figur übrig, die etwas tut?",
+                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Steht dann noch „ich“, „mir“ oder „mich“ da?",
               },
             ],
         },
@@ -639,7 +639,7 @@
               {
                 "regler": "form",
                 "stufe": "er",
-                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Welches Wort bleibt für die Figur übrig, die etwas tut?",
+                "hinweis": "Lass in Gedanken alles weg, was in Anführungszeichen steht. Steht dann noch „ich“, „mir“ oder „mich“ da?",
               },
             ],
         },

@@ -213,95 +213,25 @@
   }
 - {
     "id": "b2",
-    "text": "Auf dem Schild stand: Betreten verboten. Mira kletterte trotzdem über den Zaun.",
+    "text": "Mira hatte versprochen, nie allein zum Steg zu gehen. Am Abend stand sie doch dort.",
     "zeigt":
       [
         {
           "gattung": "motive",
           "merkmal": "verbot",
-          "grund": "„verboten“ und „trotzdem“: Ein Verbot treibt die Handlung an.",
+          "grund": "„nie“ und „doch“: Mira bricht eine Grenze, das treibt die Handlung an.",
         },
       ],
   }
 - {
-    "id": "ba-e1",
-    "text": "Am Abend zog der Sturm herauf, und die Fischer ruderten hinaus, um das Boot zu holen.",
+    "id": "f3",
+    "text": "Am Bahnsteig winkte Ali nicht zum Abschied, er stieg mit ein, damit Jo nicht allein fahren musste.",
     "zeigt":
       [
         {
-          "gattung": "ballade",
-          "merkmal": "erzaehlend",
-          "grund": "„zog … herauf“ und „ruderten hinaus“: Es geschieht etwas, Schritt für Schritt.",
+          "gattung": "motive",
+          "merkmal": "freundschaft",
+          "grund": "Ein Zug kommt vor, aber erzählt wird, dass Ali Jo nicht allein lässt.",
         },
       ],
-  }
-- {
-    "id": "ba-e2",
-    "text": "Sie gingen drei Tage, dann sahen sie die Stadt brennen.",
-    "zeigt":
-      [
-        {
-          "gattung": "ballade",
-          "merkmal": "erzaehlend",
-          "grund": "„Sie gingen … dann sahen sie“: Eine Handlung läuft ab.",
-        },
-      ],
-  }
-- {
-    "id": "ba-e3",
-    "text": "Zuletzt stand nur noch einer auf der Mauer.",
-    "zeigt":
-      [{ "gattung": "ballade", "merkmal": "erzaehlend", "grund": "„Zuletzt“ zeigt den Ausgang einer Handlung." }],
-  }
-- {
-    "id": "ba-l1",
-    "text": "O Nacht, o Nacht, so weit und sacht.",
-    "zeigt":
-      [
-        {
-          "gattung": "ballade",
-          "merkmal": "lyrisch",
-          "grund": "„Nacht“ und „sacht“ reimen sich, und nichts geschieht: Das ist die Sprache eines Gedichts.",
-        },
-      ],
-  }
-- {
-    "id": "ba-l2",
-    "text": "Ach Mond, ach Mond, der einsam wohnt.",
-    "zeigt":
-      [{ "gattung": "ballade", "merkmal": "lyrisch", "grund": "„Mond“ und „wohnt“ reimen sich wie in einem Lied." }],
-  }
-- {
-    "id": "ba-l3",
-    "text": "Im Wind, im Wind, da wiegt das Rind.",
-    "zeigt":
-      [
-        {
-          "gattung": "ballade",
-          "merkmal": "lyrisch",
-          "grund": "„Wind“ und „Rind“ reimen sich, und die Wiederholung gibt einen Rhythmus.",
-        },
-      ],
-  }
-- {
-    "id": "ba-d1",
-    "text": "‚Halt an!‘ – ‚Ich halte nicht!‘",
-    "zeigt":
-      [
-        {
-          "gattung": "ballade",
-          "merkmal": "dramatisch",
-          "grund": "„Halt an!“ und die Antwort „Ich halte nicht!“: Rede und Gegenrede.",
-        },
-      ],
-  }
-- {
-    "id": "ba-d2",
-    "text": "‚Wer klopft?‘ – ‚Ich bin’s, mach auf!‘ – ‚Nein, niemals!‘",
-    "zeigt": [{ "gattung": "ballade", "merkmal": "dramatisch", "grund": "Frage und Antwort wie auf einer Bühne." }],
-  }
-- {
-    "id": "ba-d3",
-    "text": "‚Gib mir den Ring!‘ – ‚Du bekommst ihn nie.‘",
-    "zeigt": [{ "gattung": "ballade", "merkmal": "dramatisch", "grund": "Zwei Stimmen stoßen direkt aufeinander." }],
   }

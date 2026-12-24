@@ -79,6 +79,20 @@ blocks:
             correct: false
             info: Ein Bericht zählt nicht so feierlich mit. Die Wiederholung ist ein Mittel der Ballade.
         explanation: Wiederholungen mit kleinen Änderungen bauen Spannung auf.
+      - type: single-choice
+        id: ende-zuerst
+        text: "Schon die erste Strophe verrät, dass John Maynard das Schiff gerettet hat und gestorben ist. Was bewirkt das?"
+        options:
+          - text: "Die Spannung ist weg, deshalb ist die Strophe ein Fehler."
+            correct: false
+            info: "Die Spannung verschiebt sich: Du fragst nicht ob, sondern wie."
+          - text: "Du liest mit der Frage, wie er das geschafft hat, und ahnst bei jeder Minute, was es kostet."
+            correct: true
+            info: "Richtig: Wissen macht die Minuten noch schwerer."
+          - text: "Du erfährst dadurch, was er beim Steuern denkt."
+            correct: false
+            info: "Gedanken nennt die erste Strophe nicht."
+        explanation: "Ein vorweggenommenes Ende lenkt den Blick auf das Wie."
   - type: section
     id: vergleich
     title: Ballade und Erzählung
@@ -93,12 +107,12 @@ blocks:
             ]
           - [
               "Ballade",
-              "„„Noch da, John Maynard?““ Und Antwort schallt’s / Mit ersterbender Stimme: „Ja, Herr, ich halt’s“",
+              "„Noch da, John Maynard?“ Und Antwort schallt’s / Mit ersterbender Stimme: „Ja, Herr, ich halt’s“",
             ]
       - type: open-task
         id: ballade-vergleichen
         task: |
-          Was kann die Ballade an dieser Stelle, was die Erzählung nicht so kann? Nenne zwei Dinge und belege sie mit
+          Was macht die Ballade hier anders als diese Erzählfassung? Nenne zwei Dinge und belege sie mit
           Versen aus „John Maynard“.
         points:
           - { text: "Du nennst zwei Unterschiede.", source: /ballade/merkmale/#regel }
@@ -107,8 +121,9 @@ blocks:
         solution: |
           Zum Beispiel:
 
-          1. Die Ballade lässt die Figuren direkt sprechen: „„Noch da, John Maynard?““ So hörst du die Angst und den Mut.
+          1. Die Ballade zeigt nur Frage und Antwort: „Noch da, John Maynard?“ Was er weiß und fühlt, erklärt sie nicht,
+             du musst es dir denken.
           2. Sie reimt und zählt die Minuten: „Und noch zehn Minuten bis Buffalo.“ Der Rhythmus treibt voran wie ein Takt.
 
           Die Erzählung erklärt dagegen ruhig, was der Steuermann weiß.
-        hint: Achte auf die wörtliche Rede und auf die wiederkehrende Zeile.
+        hint: Achte darauf, was erklärt wird und was nicht, und auf die wiederkehrende Zeile.
