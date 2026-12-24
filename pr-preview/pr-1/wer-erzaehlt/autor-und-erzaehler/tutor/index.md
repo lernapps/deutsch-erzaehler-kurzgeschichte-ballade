@@ -77,6 +77,8 @@ den Satz schrieb.
 
 - Aufgabe `sicher-wissen` (unten)
 
+- Aufgabe `stimme-erfinden` (unten)
+
 ### Aufgabe kuehlschrank
 
 - Aufgabe: Die Erzählung von Ute Sommer, geboren 1975, beginnt: „Ich bin Kalle, ich bin elf, und mein Kühlschrank redet nur dienstags.“ Was stimmt?
@@ -149,9 +151,7 @@ den Satz schrieb.
   - Nr. 49: Lebt die Person in unserer Welt oder in der erzählten Welt? Autorin oder Autor · Erzählstimme - Er ist 1950 geboren und schreibt aus der Sicht eines Kindes. - Sie hat vom Verlag Geld für das Buch bekommen. - Sein Name steht vorn auf dem Buch. - „Ich“ wohnt über einer Bäckerei, in der die Brötchen singen. - Sie hat entschieden, dass die Geschichte in der Ich-Form erzählt wird. - „Ich“ weiß noch nicht, wie die Geschichte ausgeht. → Lösung: - Er ist 1950 geboren und schreibt aus der Sicht eines Kindes. → Autorin oder Autor - Sie hat vom Verlag Geld für das Buch bekommen. → Autorin oder Autor - Sein Name steht vorn auf dem Buch. → Autorin oder Autor - „Ich“ wohnt über einer Bäckerei, in der die Brötchen singen. → Erzählstimme - Sie hat entschieden, dass die Geschichte in der Ich-Form erzählt wird. → Autorin oder Autor - „Ich“ weiß noch nicht, wie die Geschichte ausgeht. → Erzählstimme
   - Nr. 50: Lebt die Person in unserer Welt oder in der erzählten Welt? Autorin oder Autor · Erzählstimme - Sie hat vom Verlag Geld für das Buch bekommen. - Sie hat entschieden, dass die Geschichte in der Ich-Form erzählt wird. - „Ich“ ist zehn und sucht seit gestern den linken Turnschuh. - „Ich“ sitzt im ersten Kapitel auf dem Dach der Schule. - Er ist 1950 geboren und schreibt aus der Sicht eines Kindes. - „Ich“ weiß noch nicht, wie die Geschichte ausgeht. → Lösung: - Sie hat vom Verlag Geld für das Buch bekommen. → Autorin oder Autor - Sie hat entschieden, dass die Geschichte in der Ich-Form erzählt wird. → Autorin oder Autor - „Ich“ ist zehn und sucht seit gestern den linken Turnschuh. → Erzählstimme - „Ich“ sitzt im ersten Kapitel auf dem Dach der Schule. → Erzählstimme - Er ist 1950 geboren und schreibt aus der Sicht eines Kindes. → Autorin oder Autor - „Ich“ weiß noch nicht, wie die Geschichte ausgeht. → Erzählstimme
   - Nr. 51: Lebt die Person in unserer Welt oder in der erzählten Welt? Autorin oder Autor · Erzählstimme - Sie hat entschieden, dass die Geschichte in der Ich-Form erzählt wird. - „Ich“ wohnt über einer Bäckerei, in der die Brötchen singen. - Sie hat vom Verlag Geld für das Buch bekommen. - „Ich“ weiß noch nicht, wie die Geschichte ausgeht. - Er ist 1950 geboren und schreibt aus der Sicht eines Kindes. - „Ich“ ist zehn und sucht seit gestern den linken Turnschuh. → Lösung: - Sie hat entschieden, dass die Geschichte in der Ich-Form erzählt wird. → Autorin oder Autor - „Ich“ wohnt über einer Bäckerei, in der die Brötchen singen. → Erzählstimme - Sie hat vom Verlag Geld für das Buch bekommen. → Autorin oder Autor - „Ich“ weiß noch nicht, wie die Geschichte ausgeht. → Erzählstimme - Er ist 1950 geboren und schreibt aus der Sicht eines Kindes. → Autorin oder Autor - „Ich“ ist zehn und sucht seit gestern den linken Turnschuh. → Erzählstimme
-  - Nr. 52: Lebt die Person in unserer Welt oder in der erzählten Welt? Autorin oder Autor · Erzählstimme - Er ist 1950 geboren und schreibt aus der Sicht eines Kindes. - Sein Name steht vorn auf dem Buch. - Sie hat entschieden, dass die Geschichte in der Ich-Form erzählt wird. - „Ich“ sitzt im ersten Kapitel auf dem Dach der Schule. - „Ich“ wohnt über einer Bäckerei, in der die Brötchen singen. - Sie hat vom Verlag Geld für das Buch bekommen. → Lösung: - Er ist 1950 geboren und schreibt aus der Sicht eines Kindes. → Autorin oder Autor - Sein Name steht vorn auf dem Buch. → Autorin oder Autor - Sie hat entschieden, dass die Geschichte in der Ich-Form erzählt wird. → Autorin oder Autor - „Ich“ sitzt im ersten Kapitel auf dem Dach der Schule. → Erzählstimme - „Ich“ wohnt über einer Bäckerei, in der die Brötchen singen. → Erzählstimme - Sie hat vom Verlag Geld für das Buch bekommen. → Autorin oder Autor
-  - Nr. 53: Lebt die Person in unserer Welt oder in der erzählten Welt? Autorin oder Autor · Erzählstimme - Sie hat entschieden, dass die Geschichte in der Ich-Form erzählt wird. - „Ich“ ist zehn und sucht seit gestern den linken Turnschuh. - Sie hat vom Verlag Geld für das Buch bekommen. - Er ist 1950 geboren und schreibt aus der Sicht eines Kindes. - Sein Name steht vorn auf dem Buch. - Er liest am Freitag in der Stadtbücherei aus seinem Buch vor. → Lösung: - Sie hat entschieden, dass die Geschichte in der Ich-Form erzählt wird. → Autorin oder Autor - „Ich“ ist zehn und sucht seit gestern den linken Turnschuh. → Erzählstimme - Sie hat vom Verlag Geld für das Buch bekommen. → Autorin oder Autor - Er ist 1950 geboren und schreibt aus der Sicht eines Kindes. → Autorin oder Autor - Sein Name steht vorn auf dem Buch. → Autorin oder Autor - Er liest am Freitag in der Stadtbücherei aus seinem Buch vor. → Autorin oder Autor
-- Hier stehen die Nummern 1 bis 53 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe alte-stimme
 
@@ -176,3 +176,16 @@ den Satz schrieb.
 - Lösung: Jan Roth hat diese Stimme so erzählen lassen.
 - Erklärung: Aus der erzählten Welt folgt nichts über das Leben der Autorin oder des Autors.
 - Link: [../?via=tutor#sicher-wissen](../?via=tutor#sicher-wissen)
+
+### Aufgabe stimme-erfinden
+
+- Aufgabe: Erfinde eine Erzählstimme, die ganz anders ist als du, zum Beispiel viel älter oder kein Mensch. Schreib zwei Sätze in der Ich-Form. Sag danach in einem Satz, was diese Stimme von dir unterscheidet.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Deine zwei Sätze sagen „ich“. Quelle: [/wer-erzaehlt/autor-und-erzaehler/#regel](../../../wer-erzaehlt/autor-und-erzaehler/#regel)
+  - P2 (Inhalt) Die Stimme ist eine erfundene Figur, nicht du. Quelle: [/wer-erzaehlt/autor-und-erzaehler/#regel](../../../wer-erzaehlt/autor-und-erzaehler/#regel)
+  - P3 (Inhalt) Dein dritter Satz nennt einen Unterschied zu dir. Quelle: [/wer-erzaehlt/autor-und-erzaehler/#regel](../../../wer-erzaehlt/autor-und-erzaehler/#regel)
+- Musterantwort: Zum Beispiel: „Ich bin seit hundert Jahren die Standuhr im Flur. Nachts zähle ich, wer zu spät nach Hause schleicht.“ Unterschied: Die Stimme ist eine Uhr und uralt. Geschrieben hat die Sätze trotzdem ein Mensch von heute.
+- Tipp der App: Frag dich zuerst, was deine Figur sehen kann und du nicht.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#stimme-erfinden](../?via=tutor#stimme-erfinden)
