@@ -154,3 +154,17 @@ blocks:
             correct: true
             info: "Richtig: Der neue Schluss beantwortet, was vorher offen war."
         explanation: "Ein offenes Ende überlässt dir die Deutung."
+      - type: open-task
+        id: eigener-anfang
+        task: |
+          Schreib vier bis sechs Sätze wie den Kern einer Kurzgeschichte: mittenrein, mit einem Wendepunkt und offenem Ende.
+          Nenne danach den Satz, der dein Wendepunkt ist.
+        points:
+          - { text: "Der erste Satz setzt ohne Einführung ein.", source: /kurzgeschichte/aufbau/#regel }
+          - { text: "Ein Satz ändert, was die Figur weiß oder tut.", source: /kurzgeschichte/aufbau/#regel }
+          - { text: "Der Schluss lässt eine Frage offen.", source: /kurzgeschichte/aufbau/#regel }
+        solution: |
+          Zum Beispiel: „Der Zettel lag immer noch auf dem Tisch. Mama hatte ihn also nicht gelesen. Oder doch? Neben dem
+          Zettel stand jetzt ihre Lieblingstasse, noch warm. Aus dem Flur kamen Schritte.“ Wendepunkt ist der Satz mit der
+          Tasse.
+        hint: Beginne mit einem Gegenstand, der schon da liegt, und lass am Ende jemanden kommen.

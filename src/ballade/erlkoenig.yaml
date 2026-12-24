@@ -170,3 +170,17 @@ blocks:
             correct: false
             info: "Von Fieber oder Traum steht nichts da. Die letzten Verse berichten nur vom Tod."
         explanation: Die Spannung entsteht, weil Vater und Sohn verschiedene Dinge wahrnehmen.
+      - type: open-task
+        id: wer-hat-recht
+        task: |
+          Vater oder Sohn: Wessen Wahrnehmung stützt der Text stärker? Schreib drei bis vier Sätze und belege sie mit zwei
+          Versen.
+        points:
+          - { text: "Du beziehst Stellung oder sagst, warum es offen bleibt.", source: /ballade/erlkoenig/#uebung }
+          - { text: "Zwei Verse belegen deine Sätze.", source: /ballade/erlkoenig/#text }
+          - { text: "Du sagst, wer spricht: eine Figur oder die Erzählstimme.", source: /ballade/erlkoenig/#uebung }
+        solution: |
+          Zum Beispiel: Der Text lässt es offen. Für den Vater spricht „In dürren Blättern säuselt der Wind“, denn so lässt
+          sich das Gehörte natürlich erklären. Für den Sohn spricht „In seinen Armen das Kind war tot“, denn so berichtet die
+          Erzählstimme, und seine Angst war nicht grundlos. Ob es den Erlkönig gibt, sagt sie nicht.
+        hint: Such zuerst, was die Erzählstimme selbst berichtet und was nur Figuren sagen.
