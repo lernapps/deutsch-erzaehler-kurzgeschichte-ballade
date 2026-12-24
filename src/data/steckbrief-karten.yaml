@@ -1,6 +1,6 @@
 # Textstellen für den Steckbrief (K-06). Für diese App geschrieben (CC BY 4.0).
 - id: kg-anfang
-  text: "„Schon wieder kalt“, sagte er und stellte die Tasse ab."
+  text: "‚Schon wieder kalt‘, sagte er und stellte die Tasse ab."
   zeigt:
     [
       {
@@ -42,7 +42,7 @@
     ]
   unterschied: "Eine Note ist Alltag. Das Märchen kennt eher Aufgaben, Prüfungen und Zauber."
 - id: kg-sprache
-  text: "„Lass mal. Ist egal. Echt.“"
+  text: "‚Lass mal. Ist egal. Echt.‘"
   zeigt:
     [
       {
@@ -194,7 +194,7 @@
   }
 - {
     "id": "b1",
-    "text": "„Den Keller öffnest du nie“, sagte die Tante, und genau davor stand Ole um Mitternacht.",
+    "text": "‚Den Keller öffnest du nie‘, sagte die Tante, und genau davor stand Ole um Mitternacht.",
     "zeigt":
       [
         {
@@ -278,7 +278,7 @@
   }
 - {
     "id": "ba-d1",
-    "text": "„Halt an!“, rief der Wächter. „Ich halte nicht!“",
+    "text": "‚Halt an!‘, rief der Wächter. ‚Ich halte nicht!‘",
     "zeigt":
       [
         {
@@ -290,11 +290,11 @@
   }
 - {
     "id": "ba-d2",
-    "text": "„Wer klopft?“ – „Ich bin’s, mach auf!“ – „Nein, niemals!“",
+    "text": "‚Wer klopft?‘ – ‚Ich bin’s, mach auf!‘ – ‚Nein, niemals!‘",
     "zeigt": [{ "gattung": "ballade", "merkmal": "dramatisch", "grund": "Frage und Antwort wie auf einer Bühne." }],
   }
 - {
     "id": "ba-d3",
-    "text": "„Gib mir den Ring!“ – „Du bekommst ihn nie.“",
+    "text": "‚Gib mir den Ring!‘ – ‚Du bekommst ihn nie.‘",
     "zeigt": [{ "gattung": "ballade", "merkmal": "dramatisch", "grund": "Zwei Stimmen stoßen direkt aufeinander." }],
   }
