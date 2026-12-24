@@ -1,10 +1,21 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: deutsch/texte-medien
+title: Erzähler, Kurzgeschichte, Ballade
+intro: |
+  Bei jedem Text kannst du fragen: **Wer erzählt oder spricht hier, und von wo aus?** Damit unterscheidest du die
+  Autorin oder den Autor von der Erzählstimme und vom lyrischen Ich. Du erkennst Kurzgeschichten, Balladen und
+  wiederkehrende Motive.
+
+  Unser Bild dafür ist eine Kamera. Wer schreibt, baut die Kamera und stellt sie in die erzählte Welt. Die Regler
+  bestimmen, was wir sehen.
 languages: [de]
-chapters: [thema]
+chapters: [erzaehlform]
+scope:
+  text: |
+    Autor und Erzählstimme, Fiktionalitätssignale, Ich- und Er-/Sie-Erzähler, Sicht und Abstand, Kurzgeschichte,
+    Motive, Ballade, lyrisches Ich.
+  out:
+    - Erzählverhalten (auktorial, personal, neutral) und Erzählzeit
+    - Novelle, Metrum, Gedichtvergleich
+    - Kameraeinstellungen im Film

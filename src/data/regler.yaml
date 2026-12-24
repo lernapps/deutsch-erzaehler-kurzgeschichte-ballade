@@ -1,0 +1,16 @@
+# Die Regler der Erzähler-Kamera (K-08). Spätere Explainer ergänzen Regler und Stufen hier.
+- id: form
+  name: Form
+  stufen:
+    - { id: ich, wort: Ich }
+    - { id: er, wort: Er/Sie }
+- id: sicht
+  name: Sicht
+  stufen:
+    - { id: innen, wort: innen }
+    - { id: aussen, wort: außen }
+- id: abstand
+  name: Abstand
+  stufen:
+    - { id: nah, wort: nah }
+    - { id: fern, wort: fern }
