@@ -5,7 +5,7 @@
 Ich-Erzähler und Er-/Sie-Erzähler unterscheiden, auch bei „ich“ in wörtlicher Rede. Der Ich-Erzähler ist nicht die
 Autorin oder der Autor. Wirkung beider Formen.
 
-## Drinnen oder draußen, nah oder fern?
+## Innensicht oder Außensicht, nah oder fern?
 
 Sicht (innen oder außen) und Abstand (nah oder fern) der Erzählstimme bestimmen; Wirkung mit Begründung. Keine
 Begriffe wie auktorial oder personal.

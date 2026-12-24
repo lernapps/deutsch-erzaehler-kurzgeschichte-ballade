@@ -52,7 +52,7 @@ Den Aufbau einer Kurzgeschichte erkennen.
 Nach dieser Seite kannst du sagen, **welche Teile in einer Kurzgeschichte fehlen** und **wo der Wendepunkt liegt**.
 
 Eine Erzählung hat oft Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Die Kurzgeschichte lässt häufig die
-**Einleitung** weg und endet **offen**. In der Mitte steht der **Wendepunkt**: Ab dort sieht alles anders aus.
+**Einleitung** weg und endet **offen**. Der **Wendepunkt** liegt, wo sonst oft der Höhepunkt liegt: Ab dort sieht alles anders aus. Er kann ganz am Ende stehen.
 
 ### Übung
 

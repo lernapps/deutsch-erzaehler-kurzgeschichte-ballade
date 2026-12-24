@@ -50,7 +50,7 @@ Nach dieser Seite kannst du **die Sprechsituation eines Gedichts beschreiben**.
 Fünf Fragen an ein Gedicht:
 - Frage | Du suchst
 - Wer? | die Sprechstimme
-- Zu wem? | ein „du“, ein Name, eine Anrede
+- Zu wem? | ein „du“ oder eine Anrede, also wie jemand angesprochen wird
 - Wo und wann? | Ort und Zeit
 - Was? | die Lage der Stimme
 - Wie? | die Stimmung
@@ -60,6 +60,8 @@ Fünf Fragen an ein Gedicht:
 Manchmal verrät ein Gedicht nicht, wo oder wann. Schreib dann „bleibt offen“, statt etwas zu erfinden.
 
 ### Ein Gedicht
+
+**Wandrers Nachtlied** von Johann Wolfgang von Goethe
 
 Interaktiv: Der du von dem Himmel bist, Alles Leid und Schmerzen stillest, Den, der doppelt elend ist, Doppelt mit Erquickung füllest, Ach ich bin des Treibens müde! Was soll all der Schmerz und Lust? Süßer Friede, Komm, ach komm in meine Brust!
 

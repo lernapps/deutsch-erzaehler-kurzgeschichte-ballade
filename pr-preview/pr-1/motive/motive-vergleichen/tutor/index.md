@@ -47,7 +47,11 @@ Dasselbe Motiv in zwei Geschichten finden und vergleichen.
 
 Nach dieser Seite kannst du **dasselbe Motiv in zwei Texten erkennen und vergleichen**.
 
-Interaktiv: Herr Weiß stellte den Koffer auf den Küchentisch. Der Stuhl am Fenster war noch da, nur das Kissen war neu. Seine Schwester goss Tee ein und sah ihn nicht an. „Elf Jahre“, sagte sie. „Ich weiß.“ Sie schob ihm den Zucker hin, zwei Löffel, so wie früher. Da musste er auf die Tischdecke schauen.
+**Der Koffer**
+
+Interaktiv: Herr Baum stellte den Koffer auf den Küchentisch. Der Stuhl am Fenster war noch da, nur das Kissen war neu. Seine Schwester goss Tee ein und sah ihn nicht an. „Elf Jahre“, sagte sie. „Ich weiß.“ Sie schob ihm den Zucker hin, zwei Löffel, so wie früher. Da musste er auf die Tischdecke schauen.
+
+**Der Kater**
 
 Interaktiv: Dreimal war der Kater Mimo durch den Regen gelaufen, immer am falschen Gartenzaun vorbei. Beim vierten Mal roch er die Fischsuppe von Frau Berg. Die Haustür stand einen Spalt offen. „Na, du Herumtreiber“, rief Frau Berg, „jetzt reicht es aber!“ Dann nahm sie ihn auf den Arm, nass, wie er war, und lachte und weinte zugleich.
 
@@ -76,10 +80,10 @@ Interaktiv: Dreimal war der Kater Mimo durch den Regen gelaufen, immer am falsch
 - Aufgabe: Worin unterscheidet sich die Stimmung der Ankunft am stärksten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im „Koffer“ ist alles gedämpft, bei der Katze wird laut gefreut und geschimpft. – Richtig: Schweigen und Zucker dort, Ruf, Lachen und Weinen hier.
-  - ✗ Im „Koffer“ wird gestritten, bei der Katze bleibt alles stumm. – Umgekehrt. Die Schwester schreit nicht, Frau Berg ruft sehr wohl.
+  - ✓ Im „Koffer“ ist alles gedämpft, beim Kater wird laut gefreut und geschimpft. – Richtig: Schweigen und Zucker dort, Ruf, Lachen und Weinen hier.
+  - ✗ Im „Koffer“ wird gestritten, beim Kater bleibt alles stumm. – Umgekehrt. Die Schwester schreit nicht, Frau Berg ruft sehr wohl.
   - ✗ Beide Ankünfte sind genau gleich erzählt. – Vergleiche, wie laut und wie ausführlich die Figuren reagieren.
-- Lösung: Im „Koffer“ ist alles gedämpft, bei der Katze wird laut gefreut und geschimpft.
+- Lösung: Im „Koffer“ ist alles gedämpft, beim Kater wird laut gefreut und geschimpft.
 - Erklärung: Dasselbe Motiv kann ganz verschieden klingen.
 - Link: [../?via=tutor#unterschied](../?via=tutor#unterschied)
 
@@ -91,7 +95,7 @@ Interaktiv: Dreimal war der Kater Mimo durch den Regen gelaufen, immer am falsch
   - P1 (Inhalt) Das Motiv ist genannt. Quelle: [/motive/motive-erkennen/#regel](../../../motive/motive-erkennen/#regel)
   - P2 (Inhalt) Zu jeder Geschichte steht eine Textstelle. Quelle: [/motive/motive-vergleichen/#lesen](../../../motive/motive-vergleichen/#lesen)
   - P3 (Inhalt) Ein Unterschied in der Gestaltung ist beschrieben. Quelle: [/motive/motive-vergleichen/#uebung](../../../motive/motive-vergleichen/#uebung)
-- Musterantwort: Beide Geschichten haben das Motiv Heimkehr. Im „Koffer“ kommt Herr Weiß nach elf Jahren zurück („Der Stuhl am Fenster war noch da“), bei der „Katze“ kommt Mimo durch den Regen heim („roch er die Fischsuppe“). Die erste Ankunft ist leise und zögernd, die zweite laut und herzlich.
+- Musterantwort: Beide Geschichten haben das Motiv Heimkehr. Im „Koffer“ kommt Herr Baum nach elf Jahren zurück („Der Stuhl am Fenster war noch da“), beim „Kater“ kommt Mimo durch den Regen heim („roch er die Fischsuppe“). Die erste Ankunft ist leise und zögernd, die zweite laut und herzlich.
 - Tipp der App: Suche zuerst je einen Satz, an dem man merkt, dass jemand wieder da ist.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#heimkehr-vergleich](../?via=tutor#heimkehr-vergleich)
