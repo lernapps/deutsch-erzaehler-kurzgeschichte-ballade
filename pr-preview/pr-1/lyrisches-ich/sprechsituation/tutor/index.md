@@ -73,6 +73,8 @@ Interaktiv: Der du von dem Himmel bist, Alles Leid und Schmerzen stillest, Den, 
 
 - Aufgabe `sprechsituation-beschreiben` (unten)
 
+- Aufgabe `neues-gedicht` (unten)
+
 ### Aufgabe zu-wem
 
 - Aufgabe: Zu wem spricht die Stimme in „Wandrers Nachtlied“?
@@ -91,7 +93,7 @@ Interaktiv: Der du von dem Himmel bist, Alles Leid und Schmerzen stillest, Den, 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Fröhlich, belegt mit „Doppelt mit Erquickung füllest“ – Die Erquickung ist eine Bitte, keine Freude, die schon da ist.
-  - ✗ Gelangweilt, belegt mit „Der du von dem Himmel bist“ – Dieser Vers ist nur die Anrede und sagt nichts über Langeweile.
+  - ✗ Friedlich, belegt mit „Süßer Friede“ – Den Frieden wünscht sich die Stimme erst. Sie hat ihn noch nicht.
   - ✓ Müde und sehnsüchtig, belegt mit „Ach ich bin des Treibens müde!“ – Richtig: Die Stimme ist müde und ruft nach Ruhe.
 - Lösung: Müde und sehnsüchtig, belegt mit „Ach ich bin des Treibens müde!“
 - Erklärung: Ein Vers als Beleg macht die Deutung nachprüfbar.
@@ -109,3 +111,16 @@ Interaktiv: Der du von dem Himmel bist, Alles Leid und Schmerzen stillest, Den, 
 - Tipp der App: Beginne mit „Das lyrische Ich …“ und suche zuerst den Vers, der sagt, wie es sich fühlt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sprechsituation-beschreiben](../?via=tutor#sprechsituation-beschreiben)
+
+### Aufgabe neues-gedicht
+
+- Aufgabe: Ein Gedicht, das du noch nicht kennst: „Der Stuhl am Fenster steht noch da, die Tasse ist schon lange kalt. Ich zähle jeden Schritt im Flur, und keiner macht vor meiner Halt.“ Schreib zwei Dinge auf, die im Gedicht **stehen**, und zwei, die du nur **vermutest**. Begründe eine Vermutung mit einem Vers.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Zwei Aussagen stehen wörtlich im Gedicht. Quelle: [/lyrisches-ich/wer-spricht/#regel](../../../lyrisches-ich/wer-spricht/#regel)
+  - P2 (Inhalt) Zwei sind als Vermutung gekennzeichnet. Quelle: [/lyrisches-ich/wer-spricht/#regel](../../../lyrisches-ich/wer-spricht/#regel)
+  - P3 (Inhalt) Eine Vermutung stützt sich auf einen Vers. Quelle: [/lyrisches-ich/sprechsituation/#regel](../../../lyrisches-ich/sprechsituation/#regel)
+- Musterantwort: Im Gedicht steht: Die Tasse ist kalt. Die Stimme zählt Schritte im Flur. Vermutet: Die Stimme wartet auf jemanden („keiner macht vor meiner Halt“). Sie ist einsam. Wer fehlt und warum, steht nirgends, und ob es um die Dichterin selbst geht, auch nicht.
+- Tipp der App: „Vor meiner“ heißt hier „vor meiner Tür“. Frag bei jeder Aussage, ob du mit dem Finger darauf zeigen kannst.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#neues-gedicht](../?via=tutor#neues-gedicht)

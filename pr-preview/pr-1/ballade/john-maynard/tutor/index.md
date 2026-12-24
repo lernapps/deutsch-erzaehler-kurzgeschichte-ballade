@@ -135,13 +135,13 @@ Derselbe Augenblick:
 
 ### Aufgabe countdown
 
-- Aufgabe: In mehreren Strophen heißt es „Und noch … Minuten bis Buffalo“. Was bewirkt das?
+- Aufgabe: Stell dir die Ballade ohne die Zeilen „Und noch … Minuten bis Buffalo“ vor. Was ginge verloren?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Du erfährst, wie das Schiff heißt. – Den Namen erfährst du schon vorher, „Schwalbe“. Die Zeile nennt Minuten.
-  - ✓ Die Zeit läuft ab, die Spannung steigt. – Richtig: Die kleiner werdende Zahl drängt zum Höhepunkt.
+  - ✗ Ohne sie ginge nur die Information verloren, wie weit Buffalo ist. – Die Zeilen nennen Minuten, nicht Meilen, und sie kehren wieder. Das hat eine Wirkung.
+  - ✓ Ohne sie fehlte der Takt der ablaufenden Zeit, der die Spannung steigert. – Richtig: Die kleiner werdende Zahl drängt zum Höhepunkt.
   - ✗ Die Ballade wird dadurch zu einem Bericht. – Ein Bericht zählt nicht so feierlich mit. Die Wiederholung ist ein Mittel der Ballade.
-- Lösung: Die Zeit läuft ab, die Spannung steigt.
+- Lösung: Ohne sie fehlte der Takt der ablaufenden Zeit, der die Spannung steigert.
 - Erklärung: Wiederholungen mit kleinen Änderungen bauen Spannung auf.
 - Link: [../?via=tutor#countdown](../?via=tutor#countdown)
 

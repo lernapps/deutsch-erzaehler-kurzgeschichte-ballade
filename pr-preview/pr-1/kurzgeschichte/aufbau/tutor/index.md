@@ -157,17 +157,16 @@ Eine Erzählung hat oft Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Die
   - Nr. 37: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ - Sie geht hinüber und klopft. - Die Gartenbank ihres Nachbarn bleibt leer. - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
   - Nr. 38: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Sie geht hinüber und klopft. - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Die Gartenbank ihres Nachbarn bleibt leer. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
   - Nr. 39: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Die Gartenbank ihres Nachbarn bleibt leer. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Sie geht hinüber und klopft. → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
-  - Nr. 40: Ordne die Schritte aus „Die Bank“ von unten nach oben. Markiere dann den Wendepunkt. - Sie geht hinüber und klopft. - Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ - Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. - Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. - Die Gartenbank ihres Nachbarn bleibt leer. → Lösung: 1. Frau Yilmaz stellt wie jeden Abend zwei Tassen auf den Tisch. 2. Die Gartenbank ihres Nachbarn bleibt leer. 3. Sie geht hinüber und klopft. 4. Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“ 5. Sie stehen in der Tür, und keiner weiß, wer wen vergessen hat. Wendepunkt: Herr Brandt öffnet im Schlafanzug: „Ich dachte, Sie kommen heute nicht.“
-- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe warum-offen
 
-- Aufgabe: Warum lassen viele Kurzgeschichten das Ende offen?
+- Aufgabe: Jemand hängt an „Der Anruf“ an: „Finn rief an, die beiden vertrugen sich und lachten.“ Was geht dadurch verloren?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil die Autorin oder der Autor nicht mehr weiterwusste. – Das Offene ist gewollt und gehört zur Form.
-  - ✗ Weil Kurzgeschichten immer genau eine Seite lang sein müssen. – Eine feste Länge gibt es nicht.
-  - ✓ Weil du selbst über die Figuren nachdenken und deuten sollst. – Richtig: Die Frage bleibt bei dir.
-- Lösung: Weil du selbst über die Figuren nachdenken und deuten sollst.
-- Erklärung: Ein offenes Ende gibt dir Raum zum Deuten.
+  - ✗ Der Wendepunkt, denn das Foto kommt dann nicht mehr vor. – Das Foto steht weiter da. Der angehängte Satz kommt erst danach.
+  - ✗ Nichts, denn jede Geschichte braucht so einen Schluss. – Kurzgeschichten kommen oft ohne ausgeführten Schluss aus.
+  - ✓ Die offene Frage, was Finn jetzt tut: Du musst nicht mehr selbst darüber nachdenken. – Richtig: Der neue Schluss beantwortet, was vorher offen war.
+- Lösung: Die offene Frage, was Finn jetzt tut: Du musst nicht mehr selbst darüber nachdenken.
+- Erklärung: Ein offenes Ende überlässt dir die Deutung.
 - Link: [../?via=tutor#warum-offen](../?via=tutor#warum-offen)

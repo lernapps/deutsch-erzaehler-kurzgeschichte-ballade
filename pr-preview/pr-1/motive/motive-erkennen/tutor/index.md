@@ -142,13 +142,13 @@ Falsch: Wenn jemand den Zug nur beobachtet, reist niemand. Frag nach dem, was ge
 
 ### Aufgabe nur-ein-wort
 
-- Aufgabe: „Vom Fenster aus sah Frau Kurz jeden Tag den Zug nach Hamburg. Sie blieb immer sitzen.“ Welche Aussage stimmt?
+- Aufgabe: „Jonas fand unter der Matte einen Schlüssel, schloss auf und rief: ‚Ich bin wieder da!‘ Er war ein Jahr fort gewesen.“ Welches Motiv trägt den Text?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Motiv ist Reise, denn es kommt ein Zug vor. – Ein Zug allein macht noch keine Reise. Niemand fährt mit.
-  - ✓ Der Text zeigt eher, dass jemand nicht reist. Das Wort „Zug“ reicht nicht. – Richtig: Entscheidend ist, was die Figur tut.
-  - ✗ Das Motiv ist Verbot, denn sie bleibt sitzen. – Niemand verbietet ihr etwas.
-- Lösung: Der Text zeigt eher, dass jemand nicht reist. Das Wort „Zug“ reicht nicht.
+  - ✗ Verbot, denn ein Schlüssel kommt vor. – Niemand verbietet etwas. Ein Schlüssel allein ist noch kein Verbot.
+  - ✗ Reise, denn er war ein Jahr fort. – Vom Unterwegssein wird nichts erzählt, nur vom Ankommen.
+  - ✓ Heimkehr, denn erzählt wird, wie er zurückkommt. – Richtig: Entscheidend ist, was geschieht, nicht ein einzelner Gegenstand.
+- Lösung: Heimkehr, denn erzählt wird, wie er zurückkommt.
 - Erklärung: Ein einzelnes Wort ist noch kein Motiv.
 - Link: [../?via=tutor#nur-ein-wort](../?via=tutor#nur-ein-wort)
 
