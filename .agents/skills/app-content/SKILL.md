@@ -29,10 +29,11 @@ vers-strophe-reim.
 ## Content structure
 
 Kein Rahmen mit Figuren; jede Seite trägt sich über ihre Aufgaben. Seite: Einstiegsaufgabe oder Leitfrage, Erklärung
-(Prinzip, Beispiel, Gegenbeispiel, typischer Fehler, Probe), Üben von leicht zu schwer; am Kapitelende eine offene
-Aufgabe mit Prüfpunkten und Musterlösung. Modell: Die Kamera. Die Autorin oder der Autor baut sie und steht draußen.
-Regler: Form (Ich | Er/Sie), Sicht (innen | außen), Abstand (nah | fern). Reihenfolge im Lernen: erst Form, dann Sicht,
-zuletzt Wirkung mit Begründung.
+(Prinzip, Beispiel oder Tabelle, typischer Fehler, Probe), Üben von leicht zu schwer; am Kapitelende eine offene Aufgabe
+mit Prüfpunkten und Musterlösung. Modell: Die Kamera. Die Autorin oder der Autor baut sie und steht draußen. Regler:
+Form (Ich | Er/Sie), Sicht (innen | außen), Abstand (nah | fern). Reihenfolge im Lernen: erst Form, dann Sicht, zuletzt
+Wirkung mit Begründung. Kapitel in `src/app.yaml`: wer-erzaehlt, erzaehlform, kurzgeschichte, motive, ballade,
+lyrisches-ich. Wiederholungsseiten haben keine Aufgabe.
 
 ## Terminology
 
@@ -43,13 +44,18 @@ personal, neutral), Erzählzeit, Novelle, Metrum (spätere Explainer).
 
 ## Exercise patterns
 
-- Kamera (`ErzaehlerKamera`, Daten `src/data/szenen.yaml`): bestimmen, waehlen, verschieben. Fassungen sind
-  handgeschrieben; „waehlen“-Fassungen unterscheiden sich in genau einem Regler.
-- Sortieren (`Sortieren`, `src/data/sortieren.yaml`): Karten in Fächer, jede Karte mit Leitfrage.
-- Steckbrief (`Steckbrief`, `src/data/steckbriefe.yaml`): Textstellen auf Merkmale.
-- Erzählkurve, Handlungstreppe, Figurenkarte: Kopien, Daten in `src/data/`.
-- Markieren (`MarkingExercise`, Plattform) an Texten in `src/texts/`.
-- Runtime-Fragen: die richtige Option steht nicht immer an derselben Stelle; jede Frage gleich viele Optionen.
+- `ErzaehlerKamera` (bestimmen, waehlen; Daten `regler`, `szenen`) und `ErzaehlerKameraAnzeige` (verschieben, zeigt
+  geänderte Wörter unterstrichen). Fassungen sind handgeschrieben; „waehlen“-Fassungen unterscheiden sich in genau einem
+  Regler. Die Szene „bus“ gehört der Anzeige und kommt in den Übungen nicht vor.
+- `Sortieren` (`sortieren.yaml`, Runden form, autor, signale, sprecher, lyrisch): jede Karte mit Leitfrage, Grenzfälle.
+- `Steckbrief` (`steckbriefe.yaml`, `steckbrief-karten.yaml`): kurzgeschichte, maerchen, motive, ballade. Merkmal-ids
+  über Apps gleich.
+- `Erzaehlkurve` (`erzaehlkurven.yaml`), erweitert um „fehlt“ (`zonenFehlen`, `fehltGrund`); die Höhepunkt-Zone heißt in
+  der Kurzgeschichte „Wendepunkt“ (nur Beschriftung).
+- `Handlungstreppe` (`handlungen.yaml`, je Aufgabe `auswahl`), `Figurenkarte` (`figuren.yaml`).
+- `TextReader` und `MarkingExercise` (Plattform, K-16) an Texten in `src/texts/`.
+- Runtime-Fragen: die richtige Option steht nicht immer an derselben Stelle; jede Frage gleich viele Optionen. Beispiele
+  einer Seite oder ihrer Fragen dürfen keine spätere Übung verraten.
 
 ## Figures
 
@@ -58,20 +64,22 @@ Die Kamera-Zeichnung in der Komponente schmückt nur. Sonst Tabellen; keine frem
 ## Sources
 
 - Eigene Texte: CC BY 4.0, für diese App geschrieben.
-- „Das Brot“, Wolfgang Borchert (1921-1947, seit 2018 gemeinfrei): Wortlaut aus
-  http://teachsam.de/deutsch/d_literatur/d_aut/bor/bor_das_brot_txt.htm (Borchert, Das Gesamtwerk, Rowohlt
-  1949/2009, S. 320-322), verglichen mit
-  https://blog.assets.studyflix.de/wp-content/uploads/2025/01/Das-Brot_Kurzgeschichte-Text.pdf.
-- „Erlkönig“ (Goethe, 1782) und „John Maynard“ (Fontane, 1886): Wortlaut an de.wikisource.org geprüft, behutsam in
-  heutiger Schreibung.
+- Gemeinfreie Texte in `src/texts/`, Quelle und Ausgabe im Front Matter: „Das Brot“ (Borchert), „Erlkönig“,
+  „Wandrers Nachtlied“ (Goethe), „John Maynard“ (Fontane), „Der römische Brunnen“ (C. F. Meyer). Schreibung behutsam
+  heutig, ohne Wörter zu ändern. „Das Brot“: teachsam.de, verglichen mit studyflix; übrige: de.wikisource.org.
 - Lernlandkarte: https://lernapps.net/apps/map/deutsch.json.
 
 ## Adding a chapter or round
 
 1. Ordner in `src/` mit `chapter.yaml` und Seiten, Kapitel in `src/app.yaml` eintragen.
-2. Texte nach `src/texts/` (Quelle, Lizenz), Karten und Szenen nach `src/data/`.
-3. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`, committen.
+2. Texte nach `src/texts/` (Front Matter: title, author, year, source, licence), Karten und Szenen nach `src/data/`.
+   Neue Runden in `sortieren.yaml` mit eigener id, neue Geschichten mit `auswahl` auf der Seite.
+3. `examples` der Übungen sind an Startwert 1 gebunden: nach jeder Datenänderung neu berechnen.
+4. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`, committen.
 
 ## Rules learned from mistakes
 
 - Keine Klassenstufe in Texten der App (Regel des Epics).
+- Auswahl nie mit „✓“ markieren, sondern mit Rahmen und ➜.
+- Keine verschachtelten „ “ in zitierten Karten: innen ‚ ‘.
+- Beispiele aus Übungen nicht in Fragen oder Erklärungen vorwegnehmen.
