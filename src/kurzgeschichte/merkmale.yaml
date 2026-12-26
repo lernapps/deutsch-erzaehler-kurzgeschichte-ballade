@@ -164,13 +164,13 @@ blocks:
         id: kurz-allein
         text: "„Fritzchen kommt zu spät. ‚Warum?‘, fragt die Lehrerin. ‚Auf dem Schild stand: Schule, langsam fahren.‘ Alle lachen.“ Ist das eine Kurzgeschichte?"
         options:
-          - text: "Ja, denn der Text ist kurz und hat wenige Figuren."
+          - text: "Ja, denn der Text ist kurz, hat wenige Figuren und spielt im Alltag einer Schule."
             correct: false
             info: "Zwei Merkmale reichen hier nicht. Der Text ist auf eine Pointe zum Lachen gebaut."
-          - text: "Nein, denn in einer Kurzgeschichte darf niemand sprechen, und hier stellt die Lehrerin sogar eine Frage."
+          - text: "Nein, denn in einer Kurzgeschichte darf niemand sprechen."
             correct: false
             info: "In Kurzgeschichten wird oft viel gesprochen."
-          - text: "Eher nicht: Es ist ein Witz. Am Ende steht eine Pointe, nichts bleibt zum Deuten offen."
+          - text: "Nein, es ist ein Witz: Am Ende steht eine Pointe, nichts bleibt offen."
             correct: true
             info: "Richtig: Kürze und wenige Figuren hat auch ein Witz."
         explanation: "Prüfe mehrere Merkmale und frag, worauf der Text hinauswill."

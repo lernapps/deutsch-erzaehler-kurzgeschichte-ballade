@@ -27,13 +27,13 @@ blocks:
         options:
           - text: Ein Gespräch, eine Handlung und Reime
             correct: true
-            info: "Richtig: „ein“ und „allein“, „an“ und „aufgetan“ reimen sich, zwei sind beteiligt, eine Stimme spricht, und etwas geschieht."
-          - text: "Nur ein Gespräch wie im Theater, ohne jede Handlung"
+            info: "Richtig: „ein“ und „allein“, „an“ und „aufgetan“ reimen sich, jemand bittet um Einlass, und sie öffnet die Tür."
+          - text: "Ein Gespräch und Reime, aber keine Handlung"
             correct: false
             info: Es wird auch erzählt, was sie tut, und die Verse reimen sich.
-          - text: Nur eine Erzählung in Sätzen
+          - text: "Eine Handlung und Reime, aber niemand spricht"
             correct: false
-            info: Erzählt wird auch, aber die Rede und die Reime gehören ebenso dazu.
+            info: "Lies die ersten beiden Verse: Da spricht jemand."
         explanation: Diese Mischung ist typisch für Balladen.
   - type: section
     id: regel
@@ -100,15 +100,15 @@ blocks:
         id: nur-reim
         text: "„Der Müller lief die ganze Nacht, / er hat das Kind nach Haus gebracht.“ So geht es über sechs Strophen, doch niemand spricht. Was stimmt?"
         options:
-          - text: "Keine Ballade, denn ohne wörtliche Rede gibt es keine."
+          - text: "Keine Ballade, denn ohne wörtliche Rede, in der Figuren sprechen, gibt es überhaupt keine Ballade."
             correct: false
             info: "Rede ist häufig, aber nicht der einzige Teil. Handlung und Gedichtform sind hier da."
-          - text: "Ganz sicher eine Ballade, denn ein langes Gedicht in sechs Strophen, das sich durchgehend reimt, ist immer eine."
+          - text: "Ganz sicher eine Ballade, denn jedes lange Gedicht, das sich reimt, ist eine."
             correct: false
             info: "Reime allein reichen nicht. Entscheidend ist auch die Handlung."
-          - text: "Sie erzählt und ist ein Gedicht, nur die Rede fehlt: Sie hat zwei der drei Seiten einer Ballade."
+          - text: "Wahrscheinlich eine Ballade: Sie erzählt in Versen. Rede ist häufig, aber nicht Pflicht."
             correct: true
-            info: "Richtig: So kannst du genau begründen, was dafür und was dagegen spricht."
+            info: "Richtig: Handlung und Verse sind da. Im Merksatz steht „spricht meist jemand“."
         explanation: "Prüfe jedes der drei Felder einzeln."
   - type: section
     id: selbst-schreiben

@@ -51,7 +51,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Stimme redet mit dem „Süßen Frieden“, als wäre er eine Person. Wer so fragt, erschließt die
+          Die Stimme redet mit dem „Süßen Frieden“, als wäre er eine Person. Zu wem sie spricht, gehört zur
           **Sprechsituation**: **Wer** spricht, **zu wem**, **wo und wann**, in welcher **Lage** und mit welcher **Stimmung**?
           Die Antworten holst du aus den Versen: eine Anrede zeigt, an wen sich die Stimme wendet, und Wörter wie „müde“
           zeigen, wie es ihr geht. Nicht alles steht da. Manche Frage bleibt offen, und dann sagst du das, statt etwas zu
@@ -78,12 +78,25 @@ blocks:
         explanation: Ein Vers als Beleg macht die Deutung nachprüfbar.
       - type: single-choice
         id: brunnen-fragen
-        text: "In Meyers „Der römische Brunnen“ beschreibt eine Stimme, wie das Wasser von Schale zu Schale fließt. Ein „du“ und eine Uhrzeit kommen nicht vor. Zu wem spricht die Stimme dort, und wann?"
+        text: "Zu wem spricht die Stimme in diesem Gedicht, und wann?"
+        material:
+          - type: text
+            text: |
+              **Der römische Brunnen** von Conrad Ferdinand Meyer (1882, Rechtschreibung angepasst)
+
+              Aufsteigt der Strahl und fallend gießt\
+              Er voll der Marmorschale Rund,\
+              Die, sich verschleiernd, überfließt\
+              In einer zweiten Schale Grund;\
+              Die zweite gibt, sie wird zu reich,\
+              Der dritten wallend ihre Flut,\
+              Und jede nimmt und gibt zugleich\
+              Und strömt und ruht.
         options:
           - text: "Zu niemandem Bestimmten, und wann, bleibt offen."
             correct: true
             info: "Richtig: Es gibt kein „du“ und keine Zeitangabe. Auch das ist eine Antwort."
-          - text: "Zum Wasser, denn um das Wasser geht es."
+          - text: "Zum Wasser, denn das ganze Gedicht handelt vom Wasser."
             correct: false
             info: "Das Wasser wird beschrieben, nicht angeredet."
           - text: "Zum Dichter, am Mittag in Rom."

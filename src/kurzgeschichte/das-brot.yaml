@@ -56,7 +56,7 @@ blocks:
           - text: "Als sie aufwacht und auf die Uhr achtet."
             correct: false
             info: "Da weiß sie noch nichts. Etwas stört sie, aber nichts hat sich geändert."
-          - text: "Als beide wieder im Bett liegen und vom Wind reden."
+          - text: "Als beide wieder im Bett liegen und über den Wind draußen reden."
             correct: false
             info: "Da hat sie sich längst entschieden mitzuspielen."
         explanation: "Am Wendepunkt ändert sich, was eine Figur weiß oder tut."
@@ -92,7 +92,7 @@ blocks:
         id: wende
         text: Was tut die Frau am nächsten Abend, und warum?
         options:
-          - text: "Sie stellt ihn beim Abendbrot wegen der nächtlichen Lüge zur Rede und verlangt eine Entschuldigung."
+          - text: "Sie stellt ihn wegen der Lüge zur Rede, damit er sich entschuldigt."
             correct: false
             info: Kein Vorwurf steht da. Sie spricht vom Abendbrot.
           - text: Sie isst selbst vier Scheiben, um ihm zu zeigen, dass es reicht.
@@ -122,6 +122,11 @@ blocks:
         examples:
           accepted: [{ answer: [{ "from": 0, "to": 3 }], seed: 1 }]
           rejected: [{ answer: [{ "from": 4, "to": 4 }], seed: 1 }]
+      - type: text
+        text: |
+          **Was nicht gesagt wird:** Sie sagt nicht, was sie sieht, weil sie ihn nicht beschämen will. Er lügt, sie spielt mit,
+          und am nächsten Abend gibt sie ihm von ihrem Brot, statt ihm etwas vorzuwerfen. Darum geschieht beim Reden über den
+          Wind sehr viel: Beide wissen mehr, als sie aussprechen.
   - type: section
     id: selbst-schreiben
     title: Jetzt du

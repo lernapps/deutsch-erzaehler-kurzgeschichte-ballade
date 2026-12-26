@@ -1,6 +1,6 @@
 # Textstellen für den Steckbrief (K-06). Für diese App geschrieben (CC BY 4.0).
 - id: kg-anfang
-  text: "‚Schon wieder kalt‘, sagte er und stellte die Tasse ab."
+  text: "Der erste Satz: ‚Schon wieder kalt‘, sagte er und stellte die Tasse ab."
   zeigt:
     [
       {
@@ -22,16 +22,16 @@
     ]
   unterschied: "Das Märchen erzählt sein Ende aus, die Kurzgeschichte lässt es oft offen."
 - id: kg-ort
-  text: "Ihm blieben zehn Minuten, dann schloss der Supermarkt an der Ecke."
+  text: "Alles spielt an der Bushaltestelle, in den zehn Minuten vor dem letzten Bus."
   zeigt:
     [
       {
         gattung: kurzgeschichte,
         merkmal: ort-zeit,
-        grund: "„Supermarkt“ und „zehn Minuten“: ein alltäglicher Ort und eine kurze Zeit.",
+        grund: "„Bushaltestelle“ und „zehn Minuten“: ein alltäglicher Ort und eine kurze Zeit.",
       },
     ]
-  unterschied: "Ein Märchen spielt irgendwo und irgendwann, nicht im Supermarkt an der Ecke."
+  unterschied: "Ein Märchen spielt irgendwo und irgendwann, nicht an einer Bushaltestelle."
 - id: kg-figuren
   text: "In der Küche saßen nur Vater und Sohn und schwiegen."
   zeigt:
@@ -159,7 +159,7 @@
   }
 - {
     "id": "v2",
-    "text": "Seit dem Umzug war aus dem stillen Mädchen eine geworden, die alle zum Lachen brachte.",
+    "text": "Nach dem Sommer erkannte keiner Herrn Vogt wieder: Der mürrische Nachbar grüßte jeden und verschenkte Kirschen.",
     "zeigt":
       [
         {

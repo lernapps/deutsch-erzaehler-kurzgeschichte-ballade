@@ -128,10 +128,10 @@ blocks:
         id: einleitung
         text: "Welcher Anfang wäre eine Einleitung, wie sie „Der Anruf“ gerade nicht hat?"
         options:
-          - text: "„Und dann klingelte es schon wieder.“"
+          - text: "„Und dann klingelte es schon wieder, gerade als Finn das Handy weglegen wollte.“"
             correct: false
             info: "Das setzt mitten im Geschehen ein."
-          - text: "„Warum antwortete er nicht?“"
+          - text: "„Warum antwortete Noah nicht, wo er doch sonst immer sofort zurückschrieb?“"
             correct: false
             info: "Eine Frage ohne Vorstellung wirft dich ins Geschehen."
           - text: "„Finn und Noah spielten seit drei Jahren in derselben Mannschaft und gingen in dieselbe Klasse.“"
@@ -142,13 +142,13 @@ blocks:
         id: warum-offen
         text: "Jemand hängt an „Der Anruf“ an: „Finn rief an, die beiden vertrugen sich und lachten.“ Was geht dadurch verloren?"
         options:
-          - text: "Die offene Frage, was Finn jetzt tut: Du musst nicht mehr selbst darüber nachdenken."
+          - text: "Die offene Frage, was Finn tut: Darüber musst du nicht mehr nachdenken."
             correct: true
             info: "Richtig: Der neue Schluss beantwortet, was vorher offen war."
-          - text: "Der Wendepunkt, denn das Foto kommt dann nicht mehr vor."
+          - text: "Der Wendepunkt, denn das Foto spielt dann in der Geschichte keine Rolle mehr."
             correct: false
             info: "Das Foto steht weiter da. Der angehängte Satz kommt erst danach."
-          - text: "Nichts, denn jede gute Geschichte braucht einen Schluss, der alle offenen Fragen eindeutig beantwortet."
+          - text: "Nichts, denn jede Geschichte braucht einen Schluss, der alles beantwortet."
             correct: false
             info: "Kurzgeschichten kommen oft ohne ausgeführten Schluss aus."
         explanation: "Ein offenes Ende überlässt dir die Deutung."
@@ -176,7 +176,8 @@ blocks:
           - text: "Die Erklärung mit Praktikum und Lachen soll weg, weil sie alles auflöst: Der neue letzte Satz lässt offen, ob Paul zurückkommt."
             source: /kurzgeschichte/aufbau/#regel
         solution: |
-          Zum Beispiel: „Liebe Samira, streich den Anfang über Lea und die Gartenstraße. Fang gleich an: ‚Lea hob Pauls Jacke
+          Zum Beispiel: „Liebe Samira, streich den Anfang über Lea und die Gartenstraße, denn eine Kurzgeschichte
+          beginnt mittendrin. Fang gleich an: ‚Lea hob Pauls Jacke
           vom Boden auf.‘ Dann rutscht die Fahrkarte heraus, Montag, nur hin. Das ist dein Wendepunkt, lass ihn. Die Erklärung beim Abendessen
           nimmst du raus, sonst bleibt nichts zum Denken. Als Schluss: ‚Paul schob den Teller weg und sah sie lange an.‘“
         hint: Frag bei jedem Satz, ob er dem Leser etwas erklärt, was er sich besser selbst erschließt.

@@ -9,13 +9,13 @@
         "id": "f1",
         "fach": "ich",
         "text": "Seit Montag sammle ich Flaschendeckel, und keiner darf sie anfassen.",
-        "hinweis": "Welches Wort steht für die Figur, die erzählt?",
+        "hinweis": "Welches Wort steht für die Figur in diesem Satz?",
       }
     - {
         "id": "f2",
         "fach": "er",
         "text": "Ben kippte die Kiste um und zählte jede einzelne Murmel.",
-        "hinweis": "Welches Wort steht für die Figur, um die es geht?",
+        "hinweis": "Welches Wort steht für die Figur in diesem Satz?",
       }
     - {
         "id": "f3",
@@ -35,7 +35,7 @@
         "id": "f5",
         "fach": "er",
         "text": "Sie wusste nicht, warum ihr Fahrrad plötzlich blau war.",
-        "hinweis": "Welches Wort steht für die Figur, um die es geht?",
+        "hinweis": "Welches Wort steht für die Figur in diesem Satz?",
       }
     - {
         "id": "f6",
@@ -69,7 +69,7 @@
         "id": "f10",
         "fach": "er",
         "text": "Wer den Zettel geschrieben hatte, ahnte Frau Lange noch nicht.",
-        "hinweis": "Welches Wort steht für die Figur, um die es geht?",
+        "hinweis": "Welches Wort steht für die Figur in diesem Satz?",
       }
     - {
         "id": "f11",
@@ -210,7 +210,7 @@
         id: s5,
         fach: anfang,
         text: "Es war einmal eine Müllerin, die hatte drei Siebe.",
-        hinweis: "Achte auf die ersten drei Wörter.",
+        hinweis: "Welche Wörter zeigen, um welche Textsorte es geht?",
         grenzfall: "beginnt typisch für ein Märchen: „Es war einmal“ kündigt an, dass erzählt wird.",
       }
     - {
@@ -230,7 +230,7 @@
         id: s8,
         fach: gattung,
         text: "Über dem Text in der Zeitschrift steht klein: „Erzählung“.",
-        hinweis: "Welches Wort nennt die Textsorte?",
+        hinweis: "Welche Wörter zeigen, um welche Textsorte es geht?",
       }
 - id: sprecher
   auftrag: Wer spricht diese Zeile im „Erlkönig“?

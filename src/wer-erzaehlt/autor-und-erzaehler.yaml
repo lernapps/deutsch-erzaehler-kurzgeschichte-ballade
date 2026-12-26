@@ -96,7 +96,7 @@ blocks:
           - text: Er hat eine alte Figur erfunden und lässt sie aus ihrem Leben erzählen.
             correct: true
             info: "Richtig: Autor und Erzählstimme müssen nichts gemeinsam haben."
-          - text: "Er hat beim Schreiben einen Fehler gemacht, denn ein „ich“ im Text muss immer zum Alter des Autors passen."
+          - text: "Er hat sich vertan, denn das „ich“ muss so alt sein wie der Autor."
             correct: false
             info: Eine Erzählstimme darf jedes Alter haben, auch achtzig.
         explanation: Eine Autorin oder ein Autor darf jede Stimme erfinden, jünger, älter oder auch ein Tier.

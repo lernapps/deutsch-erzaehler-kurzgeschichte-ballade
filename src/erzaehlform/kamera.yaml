@@ -72,7 +72,7 @@ blocks:
           Die Szene „Der letzte Bus“ in mehreren Fassungen, zum Beispiel von innen: „Ich schämte mich.“ Von außen steht nur
           da, was man sieht: das Mädchen zieht das Handy aus der Tasche.
       - type: text
-        text: "Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann zurück auf innen und den Abstand auf fern (von außen und fern gibt es diese Szene nicht): Jetzt erzählt die Stimme einen ganzen Winter auf einmal."
+        text: "Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann zurück auf innen und den Abstand auf fern, die Sicht bleibt innen: Jetzt erzählt die Stimme einen ganzen Winter auf einmal."
   - type: section
     id: uebung
     title: Kamera einstellen
@@ -138,7 +138,7 @@ blocks:
         id: welche-kamera
         text: "Ein Autor will, dass du selbst rätselst, warum ein Mann nachts im Garten gräbt. Welche Einstellung und Begründung passt?"
         options:
-          - text: Sicht innen, weil du dann alle Gedanken des Mannes mitliest.
+          - text: Sicht innen, weil du dann seine Gedanken liest und mit ihm zusammen weiter rätseln kannst.
             correct: false
             info: Dann wüsstest du sofort, warum er gräbt. Es gäbe nichts zu rätseln.
           - text: Sicht außen, weil du nur sein Verhalten siehst und den Grund selbst erschließen musst.
@@ -147,7 +147,7 @@ blocks:
           - text: Sicht innen, weil die Außensicht nichts Spannendes zeigen kann.
             correct: false
             info: Gerade verschwiegene Gründe machen neugierig.
-          - text: "Sicht außen, weil dann die Autorin oder der Autor selbst mit eigenen Augen in den nächtlichen Garten schaut."
+          - text: "Sicht außen, weil dann der Autor selbst in den Garten schaut."
             correct: false
             info: Die Kamera steht in der erzählten Welt. Der Mensch, der schreibt, bleibt draußen.
         explanation: Die Sicht entscheidet, wie viel du über die Gründe einer Figur erfährst.

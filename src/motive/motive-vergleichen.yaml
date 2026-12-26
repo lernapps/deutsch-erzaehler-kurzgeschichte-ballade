@@ -60,6 +60,17 @@ blocks:
             info: Vergleiche, wie laut und wie ausführlich die Figuren reagieren.
         explanation: Dasselbe Motiv kann ganz verschieden klingen.
   - type: section
+    id: regel
+    title: Laut oder leise erzählt
+    blocks:
+      - type: text
+        text: |
+          Dasselbe Motiv kann über **Worte** erzählt werden oder über **Gesten**. Beim Kater rufen und weinen die Figuren,
+          im „Koffer“ sagen sie wenig: Die Schwester sieht ihn nicht an und schiebt ihm doch den Zucker hin, „so wie früher“.
+          Daran siehst du, was zwischen den beiden noch da ist.
+
+          **Merke: Beim Vergleichen fragst du, was die Figuren sagen, was sie tun und was sie verschweigen.**
+  - type: section
     id: selbst-schreiben
     title: Eine dritte Heimkehr
     blocks:
@@ -74,11 +85,13 @@ blocks:
               (ausgedacht) „Nina kam drei Tage früher aus dem Ferienlager zurück. Ihre Mutter fragte nichts. Sie nahm einen
               zweiten Teller aus dem Schrank, stellte ihn an Ninas Platz und drehte das Radio leiser.“
         points:
-          - text: "Ich nenne das Motiv Heimkehr und zeige an einer Stelle, dass Nina zurückkommt."
-            source: /motive/motive-erkennen/#regel
-          - text: "Ich wähle eine der beiden Geschichten und vergleiche an je einer Stelle, wie die Ankunft erzählt wird (laut oder leise, gefragt oder geschwiegen, kleine Geste)."
+          - text: "Ich habe an Nina belegt, dass nicht gefragt wird: Die Mutter stellt den Teller hin und dreht das Radio leiser."
+            source: /motive/motive-vergleichen/#regel
+          - text: "Ich habe gesagt, dass das dem „Koffer“ gleicht: Die Schwester sieht ihn nicht an und schiebt den Zucker hin."
+            source: /motive/motive-vergleichen/#regel
+          - text: "Beim Kater wird gerufen, gelacht und geweint, deshalb passt er weniger. Wer ihn wählt, braucht eine Stelle, die trotzdem gleich ist."
             source: /motive/motive-vergleichen/#lesen
-          - text: "Ich nenne auch einen Unterschied zwischen Ninas Geschichte und der gewählten."
+          - text: "Ich habe einen Unterschied genannt, etwa: Herr Baum war elf Jahre fort, Nina kommt drei Tage zu früh."
             source: /motive/motive-vergleichen/#lesen
         solution: |
           Zum Beispiel: „Elif, lies sie nach dem ‚Koffer‘. Beide Male kommt jemand heim, Nina ‚kam … zurück‘. Auch hier wird

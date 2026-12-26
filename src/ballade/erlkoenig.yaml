@@ -42,6 +42,9 @@ blocks:
           Anfang, wer da reitet, und berichtet am Ende, wie es ausgeht. Der **Sohn** ruft „Mein Vater“, der **Vater**
           antwortet mit Erklärungen aus der Natur, und was in Anführungszeichen steht, sagt der **Erlkönig**. So wird aus
           der Erzählung eine Szene wie auf der Bühne, in der zwei dasselbe verschieden wahrnehmen.
+
+          Wer recht hat, entscheidet der Text nicht: Der Vater erklärt alles natürlich, das Kind sieht und hört den
+          Erlkönig, und am Ende ist das Kind tot.
   - type: section
     id: uebung
     title: Stimmen und Figuren
@@ -107,7 +110,7 @@ blocks:
               - { id: aussehen, name: Aussehen, frage: "Was kann man sehen?", zeichen: "◼" }
               - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
               - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
-              - { id: beziehungen, name: Beziehungen, frage: "Wie steht sie zu anderen?", zeichen: "⇄" }
+              - { id: beziehungen, name: Beziehungen, frage: "Wer gehört zu ihr?", zeichen: "⇄" }
             ablegen: hier ablegen
             vorrat: Textstellen
             feld: "{feld}, {n} Stellen"
@@ -208,7 +211,7 @@ blocks:
             source: /ballade/erlkoenig/#text
           - text: "Ich habe mit einem Vers belegt, was das Kind wahrnimmt oder wie es ausgeht („das Kind war tot“)."
             source: /ballade/erlkoenig/#text
-          - text: "Meine Sprechweise für den Erlkönig passt zu meiner Deutung und ich sage warum."
+          - text: "Ich habe gesagt, wie der Erlkönig klingt und was das bedeutet: Eine eigene Stimme lässt offen, ob es ihn gibt. Spricht ihn das Kind, ist es die Fieber-Deutung."
             source: /ballade/erlkoenig/#regel
         solution: |
           Zum Beispiel: „Paul, sicher ist das nicht. Der Vater sieht nur einen ‚Nebelstreif‘ und ‚alte Weiden‘, das spricht für
