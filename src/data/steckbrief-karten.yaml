@@ -11,13 +11,13 @@
     ]
   unterschied: "Ein Märchen führt erst Zeit und Figur ein, die Kurzgeschichte beginnt mittendrin."
 - id: kg-ende
-  text: "So endet der Text: Sie sah lange auf das Telefon."
+  text: "Die letzten Worte: Sie sah lange auf das Telefon."
   zeigt:
     [
       {
         gattung: kurzgeschichte,
         merkmal: anfang-schluss,
-        grund: "„So endet der Text“, und wie es weitergeht, bleibt offen.",
+        grund: "Es sind „die letzten Worte“, und wie es weitergeht, bleibt offen.",
       },
     ]
   unterschied: "Das Märchen erzählt sein Ende aus, die Kurzgeschichte lässt es oft offen."

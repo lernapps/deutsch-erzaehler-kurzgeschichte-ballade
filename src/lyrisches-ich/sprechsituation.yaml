@@ -1,36 +1,21 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Die Sprechsituation
-description: Die Sprechsituation eines Gedichts beschreiben.
+description: In „Wandrers Nachtlied“ herausfinden, wer zu wem spricht, und eine Deutung an einem neuen Gedicht prüfen.
 competencies: [lyrisches-ich]
 scope: |
-  Sprechsituation: Wer spricht, zu wem, wo und wann, in welcher Lage und Stimmung; mit Versen belegen.
+  Sprechsituation: Wer spricht, zu wem, wo und wann, in welcher Lage und Stimmung. Belegt wird mit Versen. Was im Gedicht
+  nicht steht, bleibt offen; Deutungen dürfen vermuten, müssen sich aber auf den Text stützen.
 blocks:
-  - type: section
-    id: regel
-    title: Fünf Fragen
-    blocks:
-      - type: text
-        text: |
-          Nach dieser Seite kannst du **die Sprechsituation eines Gedichts beschreiben**.
-      - type: table
-        caption: Fünf Fragen an ein Gedicht
-        header: ["Frage", "Du suchst"]
-        rows:
-          - ["Wer?", "die Sprechstimme"]
-          - ["Zu wem?", "ein „du“ oder eine Anrede, also wie jemand angesprochen wird"]
-          - ["Wo und wann?", "Ort und Zeit"]
-          - ["Was?", "die Lage der Stimme"]
-          - ["Wie?", "die Stimmung"]
-      - type: example
-        title: Nicht alles steht da
-        blocks:
-          - type: text
-            text: |
-              Manchmal verrät ein Gedicht nicht, wo oder wann. Schreib dann „bleibt offen“, statt etwas zu erfinden.
+  - type: text
+    text: |
+      Du weißt: In einem Gedicht spricht jemand, der nicht der Dichter sein muss. Jetzt fragst du, **wer da wem in welcher
+      Lage** etwas sagt. Das ist wie bei einer Sprachnachricht ohne Namen: Wenn du die Lage erschließt, verstehst du sie.
   - type: section
     id: gedicht
-    title: Ein Gedicht
+    title: Zu wem spricht die Stimme?
     blocks:
+      - type: text
+        text: "Lies das Gedicht und überlege, mit wem die Stimme eigentlich redet."
       - type: text
         text: "**Wandrers Nachtlied** von Johann Wolfgang von Goethe"
       - type: vue-component
@@ -46,24 +31,6 @@ blocks:
         nojs: { file: wandrers-nachtlied }
       - type: text
         text: "**Erquickung** bedeutet Erfrischung, Stärkung. **Des Treibens müde** heißt: vom Umherziehen und Getriebe erschöpft."
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
-      - type: single-choice
-        id: brunnen-fragen
-        text: "In Meyers „Der römische Brunnen“ beschreibt eine Stimme, wie das Wasser von Schale zu Schale fließt. Ein „du“ und eine Uhrzeit kommen nicht vor. Zu wem spricht die Stimme dort, und wann?"
-        options:
-          - text: "Zu niemandem Bestimmten, und wann, bleibt offen."
-            correct: true
-            info: "Richtig: Es gibt kein „du“ und keine Zeitangabe. Auch das ist eine Antwort."
-          - text: "Zum Wasser, denn es kommt am häufigsten vor."
-            correct: false
-            info: "Das Wasser wird beschrieben, nicht angeredet."
-          - text: "Zum Dichter, am Mittag in Rom."
-            correct: false
-            info: "Weder ein Mittag noch eine Anrede stehen im Gedicht."
-        explanation: "Erfinde nichts dazu, was nicht im Gedicht steht."
       - type: single-choice
         id: zu-wem
         text: Zu wem spricht die Stimme in „Wandrers Nachtlied“?
@@ -78,11 +45,28 @@ blocks:
             correct: false
             info: Die Leser werden nicht angeredet, es gibt aber ein bestimmtes „du“.
         explanation: Die Anrede zeigt, an wen sich die Stimme wendet.
+  - type: section
+    id: regel
+    title: Die Sprechsituation
+    blocks:
+      - type: text
+        text: |
+          Die Stimme redet mit dem „Süßen Frieden“, als wäre er eine Person. Wer so fragt, erschließt die
+          **Sprechsituation**: **Wer** spricht, **zu wem**, **wo und wann**, in welcher **Lage** und mit welcher **Stimmung**?
+          Die Antworten holst du aus den Versen: eine Anrede zeigt, an wen sich die Stimme wendet, und Wörter wie „müde“
+          zeigen, wie es ihr geht. Nicht alles steht da. Manche Frage bleibt offen, und dann sagst du das, statt etwas zu
+          erfinden. Vermuten darfst du, aber als Vermutung.
+
+          **Merke: Belege jede Antwort mit einem Vers, und sag, was offen bleibt.**
+  - type: section
+    id: uebung
+    title: Belegen und offenlassen
+    blocks:
       - type: single-choice
         id: stimmung
         text: Welche Stimmung passt am besten, und welcher Vers belegt sie?
         options:
-          - text: "Fröhlich, belegt mit „Doppelt mit Erquickung füllest“"
+          - text: "Fröhlich und dankbar, belegt mit dem Vers „Doppelt mit Erquickung füllest“ am Anfang"
             correct: false
             info: Die Erquickung ist eine Bitte, keine Freude, die schon da ist.
           - text: "Friedlich, belegt mit „Süßer Friede“"
@@ -92,39 +76,48 @@ blocks:
             correct: true
             info: "Richtig: Die Stimme ist müde und ruft nach Ruhe."
         explanation: Ein Vers als Beleg macht die Deutung nachprüfbar.
-      - type: open-task
-        id: sprechsituation-beschreiben
-        task: |
-          Beschreibe in zwei bis drei Sätzen die Sprechsituation von „Wandrers Nachtlied“: Wer spricht, zu wem, in welcher
-          Lage und Stimmung? Belege mit mindestens einem Vers.
-        points:
-          - { text: "Du sprichst vom lyrischen Ich, nicht vom Dichter.", source: /lyrisches-ich/wer-spricht/#regel }
-          - { text: "Anrede, Lage und Stimmung sind genannt.", source: /lyrisches-ich/sprechsituation/#regel }
-          - { text: "Ein Vers belegt deine Aussage.", source: /lyrisches-ich/sprechsituation/#gedicht }
-        solution: |
-          Das lyrische Ich wendet sich an den Frieden („Süßer Friede, / Komm, ach komm in meine Brust!“). Es fühlt sich
-          unruhig und müde („Ach ich bin des Treibens müde!“) und sehnt sich nach Ruhe. Wo genau es spricht, steht nicht da;
-          der Titel deutet an: ein Wanderer in der Nacht.
-        hint: Beginne mit „Das lyrische Ich …“ und suche zuerst den Vers, der sagt, wie es sich fühlt.
+      - type: single-choice
+        id: brunnen-fragen
+        text: "In Meyers „Der römische Brunnen“ beschreibt eine Stimme, wie das Wasser von Schale zu Schale fließt. Ein „du“ und eine Uhrzeit kommen nicht vor. Zu wem spricht die Stimme dort, und wann?"
+        options:
+          - text: "Zu niemandem Bestimmten, und wann, bleibt offen."
+            correct: true
+            info: "Richtig: Es gibt kein „du“ und keine Zeitangabe. Auch das ist eine Antwort."
+          - text: "Zum Wasser, denn es kommt am häufigsten vor."
+            correct: false
+            info: "Das Wasser wird beschrieben, nicht angeredet."
+          - text: "Zum Dichter, am Mittag in Rom."
+            correct: false
+            info: "Weder ein Mittag noch eine Anrede stehen im Gedicht."
+        explanation: "Erfinde nichts dazu, was nicht im Gedicht steht."
+  - type: section
+    id: selbst
+    title: Kims Deutung
+    blocks:
       - type: open-task
         id: neues-gedicht
         task: |
-          Ein Gedicht, das du noch nicht kennst:
+          Kim hat zu dem Gedicht unten eine Deutung geschrieben. Antworte Kim: Was davon trägt der Text, was nicht? Beschreib
+          dann die Sprechsituation in zwei Sätzen und belege mit mindestens einem Vers.
+        material:
+          - type: text
+            text: |
+              „Der Stuhl am Fenster steht noch da,\
+              die Tasse ist schon lange kalt.\
+              Ich zähle jeden Schritt im Flur,\
+              doch vor der Tür macht keiner Halt.“
 
-          „Der Stuhl am Fenster steht noch da,\
-          die Tasse ist schon lange kalt.\
-          Ich zähle jeden Schritt im Flur,\
-          doch vor der Tür macht keiner Halt.“
-
-          Schreib zwei Dinge auf, die im Gedicht **stehen**, und zwei, die du nur **vermutest**. Begründe eine Vermutung mit
-          einem Vers.
+              **Kim** (ausgedacht): „Die Dichterin ist traurig, weil ihr Mann gestorben ist. Sie sitzt abends in der Küche.“
         points:
-          - { text: "Zwei Aussagen stehen wörtlich im Gedicht.", source: /lyrisches-ich/wer-spricht/#regel }
-          - { text: "Zwei sind als Vermutung gekennzeichnet.", source: /lyrisches-ich/wer-spricht/#regel }
-          - { text: "Eine Vermutung stützt sich auf einen Vers.", source: /lyrisches-ich/sprechsituation/#regel }
+          - text: "Nicht die Dichterin spricht, sondern das lyrische Ich: Über ihr Leben weiß man aus dem Gedicht nichts."
+            source: /lyrisches-ich/wer-spricht/#regel
+          - text: "Tod, Mann, Abend und Küche stehen nicht im Gedicht. Als Vermutung wäre ein Tod möglich, sicher ist er nicht."
+            source: /lyrisches-ich/sprechsituation/#regel
+          - text: "Im Gedicht steht: Jemand wartet auf jemanden, der nicht kommt (kalte Tasse, gezählte Schritte, „doch vor der Tür macht keiner Halt“)."
+            source: /lyrisches-ich/sprechsituation/#regel
         solution: |
-          Im Gedicht steht: Die Tasse ist kalt. Die Stimme zählt Schritte im Flur.
-
-          Vermutet: Die Stimme wartet auf jemanden („vor der Tür macht keiner Halt“). Sie ist einsam. Wer fehlt und warum,
-          steht nirgends, und ob es um die Dichterin selbst geht, auch nicht.
-        hint: "Frag bei jeder Aussage, ob du mit dem Finger darauf zeigen kannst."
+          Zum Beispiel: „Kim, es spricht ein lyrisches Ich, nicht die Dichterin. Ein Todesfall steht nirgends, das ist nur eine
+          Vermutung, und Abend und Küche auch nicht. Sicher ist: Das Ich wartet zu Hause auf jemanden, der nicht kommt. ‚Ich
+          zähle jeden Schritt im Flur, / doch vor der Tür macht keiner Halt.‘ Es klingt einsam. Wer fehlt und warum, bleibt
+          offen.“
+        hint: Frag bei jedem Satz von Kim, ob du mit dem Finger darauf zeigen kannst.

@@ -1,11 +1,17 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Innensicht oder Außensicht, nah oder fern?
-description: Sicht und Abstand der Erzählstimme bestimmen und ihre Wirkung beschreiben.
+description: Sicht und Abstand der Erzählstimme bestimmen und eine Szene filmbar machen.
 competencies: [erzaehlform]
 scope: |
-  Sicht (innen oder außen) und Abstand (nah oder fern) der Erzählstimme bestimmen; Wirkung mit Begründung. Keine
-  Begriffe wie auktorial oder personal.
+  Sicht (innen oder außen) und Abstand (nah oder fern) der Erzählstimme bestimmen und ihre Wirkung begründen. Innen heißt:
+  Gedanken, Gefühle, Wünsche stehen da. Außen heißt: nur, was man sehen und hören kann. Keine Begriffe wie auktorial oder
+  personal.
 blocks:
+  - type: text
+    text: |
+      „Ich“ oder „er“ ist erst der erste Regler. Zwei Texte können beide in der Er-Form erzählen und sich doch ganz
+      verschieden anfühlen: Bei einem leidest du mit, beim anderen schaust du nur zu. Wenn du weißt, woran das liegt,
+      kannst du diese Wirkung selbst herstellen, etwa für eine Szene, die spannend bleiben soll.
   - type: section
     id: einstieg
     title: Zweimal dieselbe Sekunde
@@ -33,34 +39,23 @@ blocks:
         explanation: Steht ein Gedanke oder Gefühl im Text, ist die Sicht innen.
   - type: section
     id: regel
-    title: Zwei neue Regler
+    title: Hinein oder nur hinschauen, nah oder fern
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du sagen, **ob die Kamera in eine Figur hineinschaut oder sie nur von außen sieht** und **ob sie nah oder fern ist**.
-      - type: table
-        caption: Die Regler
-        header: ["Regler", "Stufe", "Woran du es merkst"]
-        rows:
-          - ["Sicht", "innen", "Gedanken, Gefühle, Wünsche einer Figur stehen da."]
-          - ["Sicht", "außen", "Nur was man sehen und hören kann, auch die wörtliche Rede."]
-          - ["Abstand", "nah", "Ein Augenblick mit kleinen Einzelheiten."]
-          - ["Abstand", "fern", "Viele Leute, viel Zeit oder viel Raum auf einmal."]
-      - type: note
-        title: Die Probe
-        blocks:
-          - type: text
-            text: |
-              Frag bei jedem Satz: Könnte eine Kamera ohne Gedankenlesen das filmen? Wenn nicht, ist die Sicht innen.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Er seufzte.“
+          Satz 2 schaut **in Neles Kopf**, Satz 1 nur **auf sie**. Das ist der Regler **Sicht**: **Innensicht** zeigt, was
+          eine Figur denkt, fühlt oder wünscht. **Außensicht** zeigt nur, was man sehen und hören kann, auch die wörtliche
+          Rede. Zum Prüfen stellst du dir eine Filmkamera vor, die keine Gedanken lesen kann: Was sie nicht aufnehmen
+          könnte, ist Innensicht. „Er seufzte“ kann sie aufnehmen. „Er seufzte, weil er sich überfordert fühlte“ nicht.
 
-              Das ist noch **keine** Innensicht: Einen Seufzer hört man. Erst „Er seufzte, weil er sich überfordert fühlte“
-              erzählt von innen.
+          Der zweite Regler ist der **Abstand**. **Nah** erzählt die Stimme einen Augenblick mit kleinen Einzelheiten,
+          **fern** viele Leute, viel Zeit oder viel Raum auf einmal.
+
+          Beides zusammen macht die Wirkung. Innen und nah lässt dich miterleben. Außen und nah lässt dich genau beobachten
+          und selbst deuten, das kann spannend sein. Innen und fern erzählt Gefühle nur zusammengefasst. Außen und fern
+          überblickt viel und fühlt mit niemandem besonders.
+
+          **Merke: Könnte eine Kamera ohne Gedankenlesen das aufnehmen? Wenn nein, ist die Sicht innen.**
   - type: section
     id: ausprobieren
     title: Verstell die Regler
@@ -79,20 +74,8 @@ blocks:
       - type: text
         text: "Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann zurück auf innen und den Abstand auf fern (von außen und fern gibt es diese Szene nicht): Jetzt erzählt die Stimme einen ganzen Winter auf einmal."
   - type: section
-    id: wirkung
-    title: Was die Regler bewirken
-    blocks:
-      - type: table
-        caption: Wirkung
-        header: ["Einstellung", "Wirkung"]
-        rows:
-          - ["innen und nah", "Du erlebst mit, fühlst dich der Figur nahe."]
-          - ["außen und nah", "Du beobachtest genau und musst selbst deuten. Das kann spannend sein."]
-          - ["innen und fern", "Du erfährst, was jemand fühlt, aber nur zusammengefasst."]
-          - ["außen und fern", "Du überblickst viel, fühlst mit niemandem besonders."]
-  - type: section
     id: uebung
-    title: Übung
+    title: Kamera einstellen
     blocks:
       - type: vue-component
         component: ErzaehlerKamera
@@ -164,27 +147,39 @@ blocks:
           - text: Sicht innen, weil die Außensicht nichts Spannendes zeigen kann.
             correct: false
             info: Gerade verschwiegene Gründe machen neugierig.
-          - text: Sicht außen, weil dann die Autorin oder der Autor selbst in den Garten schaut.
+          - text: "Sicht außen, weil dann die Autorin oder der Autor selbst mit eigenen Augen in den nächtlichen Garten schaut."
             correct: false
             info: Die Kamera steht in der erzählten Welt. Der Mensch, der schreibt, bleibt draußen.
         explanation: Die Sicht entscheidet, wie viel du über die Gründe einer Figur erfährst.
   - type: section
     id: selbst-schreiben
-    title: Jetzt du
+    title: Für den Stummfilm
     blocks:
       - type: open-task
         id: sicht-umschreiben
         task: |
-          Diese Szene ist von innen erzählt: „Emre merkte, dass alle ihn ansahen. Ihm wurde heiß, und er wünschte sich
-          weit weg.“
-
-          Erzähle sie in zwei bis drei Sätzen **von außen**. Erkläre danach in einem Satz, was sich für dich ändert.
+          Eure Klasse dreht Jonas' Text als kurzen Film ohne Ton und ohne Erzählstimme. Schreib die Szene für Jonas so um,
+          dass die Kamera alles aufnehmen kann, und sag ihm in einem Satz, was beim Zuschauen anders ist als beim Lesen.
+        material:
+          - type: text
+            text: |
+              (ausgedacht) Jonas' Text: „Aylin wartete seit zwanzig Minuten vor dem Kino. Sie war sauer und hatte ein
+              bisschen Angst, dass Ben sie vergessen hatte. Als er endlich kam, war sie erleichtert, wollte es aber nicht
+              zeigen.“
         points:
-          - { text: "Kein Satz nennt Gedanken oder Gefühle direkt.", source: /erzaehlform/kamera/#regel }
-          - { text: "Man kann die Gefühle trotzdem an Zeichen erraten.", source: /erzaehlform/kamera/#regel }
-          - { text: "Dein Erklärsatz nennt die Wirkung.", source: /erzaehlform/kamera/#wirkung }
+          - text: "Kein Gefühlswort bleibt stehen: nicht „sauer“, „Angst“ oder „erleichtert“."
+            source: /erzaehlform/kamera/#regel
+          - text: "Ärger und Sorge sieht man an Zeichen, etwa am Blick aufs Handy oder an der Uhr."
+            source: /erzaehlform/kamera/#regel
+          - text: "Die Erleichterung, die sie verbergen will, zeigt sich in zwei Zeichen, die sich widersprechen."
+            source: /erzaehlform/kamera/#regel
+          - text: "Mein Satz an Jonas sagt: Die Zuschauer müssen die Gefühle selbst deuten und können sich dabei irren."
+            source: /erzaehlform/kamera/#regel
         solution: |
-          Zum Beispiel: „Alle Köpfe drehten sich zu Emre. Er zog am Kragen, sein Gesicht glühte, und er schaute zur Tür.“
+          Zum Beispiel: „Aylin steht vor dem Kino. Sie schaut auf die Uhr, dann aufs Handy, dann wieder die Straße hinunter
+          und tritt gegen eine Dose. Ben kommt angelaufen. Ihre Schultern sinken, sie atmet aus. Dann verschränkt sie die
+          Arme und schaut weg.“
 
-          Wirkung: Ich muss selbst schließen, dass es ihm peinlich ist. Das lässt mehr Raum, ist aber weniger vertraut.
-        hint: Ersetze jedes Gefühl durch etwas, das man sehen kann, zum Beispiel an Gesicht oder Händen.
+          An Jonas: „Beim Lesen erfährst du, was sie fühlt. Im Film musst du es aus Uhr, Schultern und Armen erraten und
+          kannst auch danebenliegen.“
+        hint: Ersetze jedes Gefühl durch etwas, das man an Händen, Gesicht oder Körper sehen kann.

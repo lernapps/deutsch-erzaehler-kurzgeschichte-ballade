@@ -1,14 +1,19 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Was eine Kurzgeschichte ausmacht
-description: Merkmale der Kurzgeschichte nennen und sie vom Märchen unterscheiden.
+description: An zwei Anfängen entdecken, was eine Kurzgeschichte anders macht als ein Märchen.
 competencies: [kurzgeschichte]
 scope: |
   Merkmale der Kurzgeschichte (unvermittelter Anfang, kurze erzählte Zeit, alltägliche Situation, wenige Figuren,
-  Alltagssprache, Wendepunkt, oft offenes Ende) im Vergleich mit dem Märchen.
+  Alltagssprache, Wendepunkt, oft offenes Ende) im Vergleich mit dem Märchen. Ein Merkmal allein reicht nicht.
 blocks:
+  - type: text
+    text: |
+      Geschichten, die du als Kind gehört hast, haben dich erst einmal eingeführt: Es war einmal, irgendwo, jemand. Viele
+      Geschichten, die du heute liest, tun das nicht. Damit du dabei nicht denkst, dir fehle eine Seite, lohnt es sich zu
+      wissen, was eine **Kurzgeschichte** mit Absicht anders macht.
   - type: section
     id: einstieg
-    title: Zwei Anfänge
+    title: Zwei erste Sätze
     blocks:
       - type: single-choice
         id: zwei-anfaenge
@@ -33,35 +38,27 @@ blocks:
         explanation: Ein Anfang ohne Einführung heißt unvermittelt.
   - type: section
     id: regel
-    title: Die Merkmale
+    title: Warum sie so erzählt
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du **typische Merkmale einer Kurzgeschichte nennen**.
+          Satz 2 wirft dich mitten in ein Gespräch: Wer spricht, warum, seit wann? Du musst es dir erschließen. Das nennt
+          man einen **unvermittelten Anfang**, und er passt dazu, was eine Kurzgeschichte will: nicht ein ganzes Leben
+          erzählen, sondern **einen Augenblick**, in dem etwas aufbricht.
 
-          - **unvermittelter Anfang:** mittenrein, ohne Einführung
-          - **kurze erzählte Zeit:** oft nur Minuten oder Stunden
-          - **alltägliche Situation** und gewöhnliche Menschen
-          - **wenige Figuren**
-          - **Alltagssprache**, knapp
-          - **Wendepunkt:** ein Moment, in dem etwas kippt
-          - oft ein **offenes Ende:** Man erfährt nicht, wie es weitergeht.
+          Darum ist die **erzählte Zeit** kurz, oft nur Minuten oder Stunden. Darum sind es **wenige Figuren**, meist
+          gewöhnliche Menschen in einer **alltäglichen Situation**, die in knapper **Alltagssprache** reden. Irgendwann kippt
+          etwas, das ist der **Wendepunkt**. Und oft bleibt das **Ende offen**: Du erfährst nicht, wie es weitergeht, sondern
+          sollst selbst weiterdenken.
 
-          Zum Vergleich das **Märchen:** Es beginnt oft mit „Es war einmal“ und endet glücklich. Ort und Zeit bleiben unbestimmt,
-          es gibt nur wenige Figuren, Gute und Böse stehen sich gegenüber, und Wunder wie sprechende Tiere sind ganz normal.
+          Das **Märchen** macht es anders: Es führt ein („Es war einmal“), spielt irgendwann und irgendwo, stellt Gute gegen
+          Böse, lässt Tiere sprechen und Wunder geschehen und endet meist glücklich. Wenige Figuren hat es übrigens auch, und
+          ein Witz ist ebenfalls kurz.
 
-          Ein Merkmal allein macht noch keine Kurzgeschichte. Erst mehrere zusammen passen.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Die Geschichte ist kurz, also ist sie eine Kurzgeschichte.“
-
-              Falsch: Auch eine Fabel ist kurz. Es kommt darauf an, **wie** erzählt wird.
+          **Merke: Kurz allein macht keine Kurzgeschichte. Erst mehrere Merkmale zusammen passen.**
   - type: section
     id: uebung
-    title: Übung
+    title: Merkmale erkennen und abwägen
     blocks:
       - type: vue-component
         component: Steckbrief
@@ -170,10 +167,10 @@ blocks:
           - text: "Ja, denn der Text ist kurz und hat wenige Figuren."
             correct: false
             info: "Zwei Merkmale reichen hier nicht. Der Text ist auf eine Pointe zum Lachen gebaut."
+          - text: "Nein, denn in einer Kurzgeschichte darf niemand sprechen, und hier stellt die Lehrerin sogar eine Frage."
+            correct: false
+            info: "In Kurzgeschichten wird oft viel gesprochen."
           - text: "Eher nicht: Es ist ein Witz. Am Ende steht eine Pointe, nichts bleibt zum Deuten offen."
             correct: true
             info: "Richtig: Kürze und wenige Figuren hat auch ein Witz."
-          - text: "Nein, weil in Kurzgeschichten niemand spricht."
-            correct: false
-            info: "In Kurzgeschichten wird oft viel gesprochen."
         explanation: "Prüfe mehrere Merkmale und frag, worauf der Text hinauswill."

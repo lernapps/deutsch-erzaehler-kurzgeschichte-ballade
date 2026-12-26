@@ -1,17 +1,22 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: "Erlkönig: Stimmen in der Nacht"
-description: Goethes „Erlkönig“ lesen und die Stimmen der Ballade unterscheiden.
+description: Goethes „Erlkönig“ lesen, die Sprecher unterscheiden und über den Erlkönig mit Versen urteilen.
 competencies: [ballade]
 scope: |
-  „Erlkönig“: Rede und Gegenrede von Vater, Sohn und Erlkönig, die Erzählstimme, die Figur Erlkönig.
+  „Erlkönig“: Rede und Gegenrede von Vater, Sohn und Erlkönig und die Erzählstimme. Ob es den Erlkönig gibt oder das Kind
+  im Fieber spricht, lässt der Text offen; beide Deutungen sind möglich, wenn sie sich auf Verse stützen. Der Vater sieht
+  nur Nebel und Weiden, das Kind sieht und hört den Erlkönig, am Ende ist das Kind tot.
 blocks:
+  - type: text
+    text: |
+      Die drei Seiten der Ballade hast du an kurzen Stellen gesehen. In Goethes „Erlkönig“ kommen sie zusammen. Und es
+      geht um etwas, das du vielleicht kennst: Jemand hat Angst, und ein anderer sagt: „Da ist doch nichts.“ Wer hat recht?
   - type: section
     id: text
-    title: Der Text
+    title: Lies und achte darauf, wer redet
     blocks:
       - type: text
-        text: |
-          Nach dieser Seite kannst du **sagen, wer in einer Ballade spricht**, und zeigen, was daran erzählt und was gespielt wirkt.
+        text: "Ein Kind sieht jemanden, sein Vater nicht. Achte beim Lesen darauf, wer spricht, auch ohne Namen davor."
       - type: text
         text: "**Erlkönig** von Johann Wolfgang von Goethe"
       - type: vue-component
@@ -27,8 +32,18 @@ blocks:
           credit: { file: erlkoenig, as: credit }
         nojs: { file: erlkoenig }
   - type: section
+    id: regel
+    title: Wer spricht wann?
+    blocks:
+      - type: text
+        text: |
+          Vor keinem Vers steht ein Name. Du erkennst die Stimmen an dem, was sie sagen: Die **Erzählstimme** fragt am
+          Anfang, wer da reitet, und berichtet am Ende, wie es ausgeht. Der **Sohn** ruft „Mein Vater“, der **Vater**
+          antwortet mit Erklärungen aus der Natur, und was in Anführungszeichen steht, sagt der **Erlkönig**. So wird aus
+          der Erzählung eine Szene wie auf der Bühne, in der zwei dasselbe verschieden wahrnehmen.
+  - type: section
     id: uebung
-    title: Übung
+    title: Stimmen und Figuren
     blocks:
       - type: vue-component
         component: Sortieren
@@ -75,7 +90,8 @@ blocks:
       - type: text
         text: |
           Eine **Figurenkarte** sammelt, was der Text über eine Figur sagt: **Aussehen** (was man sieht), **Eigenschaften**
-          (wie sie sich verhält), **Wünsche** (was sie will) und **Beziehungen** (wer zu ihr gehört).
+          (wie sie sich verhält), **Wünsche** (was sie will) und **Beziehungen** (wer zu ihr gehört). Beim Erlkönig stammt
+          fast alles aus seinen eigenen Worten oder aus dem, was das Kind sieht.
       - type: vue-component
         component: Figurenkarte
         props:
@@ -160,27 +176,44 @@ blocks:
         id: ende
         text: Der Vater sagt mehrmals, es sei nur Nebel oder Wind. Was zeigt das Ende darüber?
         options:
-          - text: Der Vater hat recht, das Kind ist gesund am Hof.
+          - text: "Der Vater hat mit seinen Erklärungen recht, denn das Kind kommt am Ende gesund auf dem Hof an."
             correct: false
             info: Lies den letzten Vers. Er sagt etwas anderes.
-          - text: Die Ballade lässt offen, ob das Kind den Erlkönig wirklich sah, aber das Kind stirbt.
-            correct: true
-            info: "Richtig: Der Vater erklärt alles natürlich, trotzdem endet es mit dem Tod. Ob es den Erlkönig gibt, bleibt offen."
           - text: Das Kind hat nur im Fieber geträumt, das sagt der Text am Schluss.
             correct: false
             info: "Von Fieber oder Traum steht nichts da. Die letzten Verse berichten nur vom Tod."
+          - text: Die Ballade lässt offen, ob das Kind den Erlkönig wirklich sah, aber das Kind stirbt.
+            correct: true
+            info: "Richtig: Der Vater erklärt alles natürlich, trotzdem endet es mit dem Tod. Ob es den Erlkönig gibt, bleibt offen."
         explanation: Die Spannung entsteht, weil Vater und Sohn verschiedene Dinge wahrnehmen.
+  - type: section
+    id: selbst-schreiben
+    title: Fürs Hörspiel
+    blocks:
       - type: open-task
         id: wer-hat-recht
         task: |
-          Vater oder Sohn: Wessen Wahrnehmung stützt der Text stärker? Schreib drei bis vier Sätze und belege sie mit zwei
-          Versen.
+          Eure Gruppe nimmt den „Erlkönig“ als Hörspiel auf. Paul macht den Vorschlag unten. Antworte Paul in vier bis fünf
+          Sätzen: Trägt der Text seinen Vorschlag? Wie würdest du die Verse des Erlkönigs sprechen lassen?
+        material:
+          - type: text
+            text: |
+              **Paul** (ausgedacht): „Den Erlkönig spricht bei uns das Kind selbst. Den gibt es ja gar nicht, der kommt nur
+              aus seinem Fieber.“
         points:
-          - { text: "Du beziehst Stellung oder sagst, warum es offen bleibt.", source: /ballade/erlkoenig/#uebung }
-          - { text: "Zwei Verse belegen deine Sätze.", source: /ballade/erlkoenig/#text }
-          - { text: "Du sagst, wer spricht: eine Figur oder die Erzählstimme.", source: /ballade/erlkoenig/#uebung }
+          - text: "Ich habe gesagt: Das Wort Fieber steht nicht im Text, die Fieber-Deutung ist möglich, aber nicht sicher."
+            source: /ballade/erlkoenig/#text
+          - text: "Ich habe mit einem Vers belegt, was der Vater wahrnimmt (Nebel, Wind oder alte Weiden)."
+            source: /ballade/erlkoenig/#text
+          - text: "Ich habe mit einem Vers belegt, was das Kind wahrnimmt oder wie es ausgeht („das Kind war tot“)."
+            source: /ballade/erlkoenig/#text
+          - text: "Meine Sprechweise für den Erlkönig passt zu meiner Deutung und ich sage warum."
+            source: /ballade/erlkoenig/#regel
         solution: |
-          Zum Beispiel: Der Text lässt es offen. Für den Vater spricht „In dürren Blättern säuselt der Wind“, denn so lässt
-          sich das Gehörte natürlich erklären. Für den Sohn spricht „In seinen Armen das Kind war tot“, denn so berichtet die
-          Erzählstimme, und seine Angst war nicht grundlos. Ob es den Erlkönig gibt, sagt sie nicht.
-        hint: Such zuerst, was die Erzählstimme selbst berichtet und was nur Figuren sagen.
+          Zum Beispiel: „Paul, sicher ist das nicht. Der Vater sieht nur einen ‚Nebelstreif‘ und ‚alte Weiden‘, das spricht für
+          deine Idee. Aber das Kind hört den König versprechen und ruft ‚jetzt fasst er mich an‘, und am Ende ‚das Kind war
+          tot‘. Ich würde den König von einer eigenen, leisen Stimme sprechen lassen: Dann bleibt offen, ob es ihn gibt.“
+
+          Wer Pauls Vorschlag folgt, kann das auch begründen, muss aber dieselben Verse nennen und sagen, dass der Text es
+          offenlässt.
+        hint: Such zuerst, was der Vater sieht, und dann, was das Kind hört.

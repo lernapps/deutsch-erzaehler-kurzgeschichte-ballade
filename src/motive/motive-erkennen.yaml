@@ -1,57 +1,55 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Motive erkennen
-description: Ein Motiv wie Freundschaft, Reise oder Heimkehr in einer Textstelle erkennen.
+description: Motive wie Freundschaft, Reise oder Heimkehr erkennen und Geschichten für eine Lesenacht danach auswählen.
 competencies: [motiv-erkennen]
 scope: |
-  Ein Motiv ist ein wiederkehrender Baustein von Geschichten: Freundschaft, Reise, Verwandlung, Heimkehr, Verbot.
+  Ein Motiv ist ein Baustein, der in vielen Geschichten wiederkehrt: Freundschaft, Reise, Verwandlung, Heimkehr, Verbot.
+  Es zeigt sich am Geschehen, nicht an einem einzelnen Wort. Ein Text kann zwei Motive tragen. Reise erzählt das
+  Unterwegssein, Heimkehr das Ankommen am vertrauten Ort.
 blocks:
+  - type: text
+    text: |
+      Nach Merkmalen der Kurzgeschichte fragst du jetzt, **was** eigentlich erzählt wird, und merkst, dass manches immer
+      wiederkehrt. Mit diesem Blick kannst du sagen, warum dich ein neuer Film an ein altes Buch erinnert, oder etwas zum
+      Lesen empfehlen, das jemandem wirklich gefällt.
   - type: section
     id: einstieg
-    title: Was bleibt, wenn man die Namen weglässt?
+    title: Was haben die beiden gemeinsam?
     blocks:
       - type: single-choice
         id: gleicher-kern
-        text: "Text 1: Ein Junge sucht den Weg zurück zum Hof seiner Oma. Text 2: Eine Astronautin fliegt nach Jahren wieder zur Erde. Was haben beide gemeinsam?"
+        text: "Text 1: Ein Junge sucht tagelang den Weg zum Hof seiner Oma, wo er groß geworden ist. Text 2: Eine Astronautin landet nach zwei Jahren wieder auf der Erde. Was haben beide gemeinsam?"
         options:
-          - text: Beide kommen nach langer Zeit oder großer Mühe zurück.
+          - text: Jemand kommt nach langer Zeit dorthin zurück, wo er herkommt.
             correct: true
             info: "Richtig: Figuren und Ort sind verschieden, der Kern ist gleich."
-          - text: Beide spielen am selben Ort.
+          - text: Beide spielen an demselben Ort, nur zu verschiedenen Zeiten.
             correct: false
-            info: Ein Hof und die Erde sind nicht derselbe Ort.
-          - text: Beide Texte handeln von einer weiten Reise durch fremde Länder.
+            info: Ein Hof und eine Raumstation sind nicht derselbe Ort.
+          - text: Beide handeln von einer Reise in ein fremdes, unbekanntes Land.
             correct: false
-            info: "Nur die Astronautin war weit fort, und erzählt wird nicht die Reise, sondern die Rückkehr."
+            info: "Beide wollen gerade dorthin, wo sie schon einmal waren."
         explanation: Lass Figuren und Ort weg und frag, was im Kern geschieht.
   - type: section
     id: regel
-    title: Was ist ein Motiv?
+    title: Was wiederkehrt
     blocks:
+      - type: definition
+        term: Motiv
+        explanation: Ein Baustein, der in vielen Geschichten wiederkehrt, eine Lage oder ein Ereignis, das man wiedererkennt.
       - type: text
         text: |
-          Nach dieser Seite kannst du **ein Motiv in einer Textstelle erkennen**.
+          Du findest das Motiv, indem du Namen und Orte weglässt und fragst, was geschieht. Im Beispiel bleibt: Jemand kommt
+          zurück. Das ist das Motiv **Heimkehr**. Andere häufige Motive sind **Freundschaft** (zwei halten zueinander),
+          **Reise** (jemand ist unterwegs), **Verwandlung** (jemand wird ein anderer) und **Verbot** (etwas ist untersagt,
+          und das treibt die Handlung an).
 
-          Ein **Motiv** ist ein Baustein, der in vielen Geschichten wiederkehrt: eine Lage oder ein Ereignis, das man kennt.
-      - type: table
-        caption: Fünf Motive
-        header: ["Motiv", "Kern"]
-        rows:
-          - ["Freundschaft", "Zwei halten zueinander."]
-          - ["Reise", "Jemand ist unterwegs."]
-          - ["Verwandlung", "Jemand wird ein anderer."]
-          - ["Heimkehr", "Jemand kommt zurück."]
-          - ["Verbot", "Etwas ist untersagt."]
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Im Text kommt ein Zug vor, also ist das Motiv Reise.“
-
-              Falsch: Wenn jemand den Zug nur beobachtet, reist niemand. Frag nach dem, was geschieht, nicht nach einem Wort.
+          Ein einzelnes Wort reicht nicht: Wer einen Zug nur vorbeifahren sieht, reist nicht. Reise und Heimkehr liegen nah
+          beieinander. Frag dann, was erzählt wird: der Weg selbst oder das Ankommen am vertrauten Ort. Eine Geschichte kann
+          auch zwei Motive tragen, zum Beispiel eine Reise, auf der zwei Freunde werden.
   - type: section
     id: uebung
-    title: Übung
+    title: Motive zuordnen
     blocks:
       - type: vue-component
         component: Steckbrief
@@ -92,7 +90,7 @@ blocks:
         id: nur-ein-wort
         text: "„Jonas fand unter der Matte einen Schlüssel, schloss auf und rief: ‚Ich bin wieder da!‘ Er war ein Jahr fort gewesen.“ Welches Motiv trägt den Text?"
         options:
-          - text: "Verbot, denn ein Schlüssel kommt vor."
+          - text: "Verbot, denn der Schlüssel unter der Matte zeigt, dass er nicht hineindarf."
             correct: false
             info: "Niemand verbietet etwas. Ein Schlüssel allein ist noch kein Verbot."
           - text: "Reise, denn er war ein Jahr fort."
@@ -102,19 +100,37 @@ blocks:
             correct: true
             info: "Richtig: Entscheidend ist, was geschieht, nicht ein einzelner Gegenstand."
         explanation: "Ein einzelnes Wort ist noch kein Motiv."
+  - type: section
+    id: selbst-schreiben
+    title: Die Lesenacht
+    blocks:
       - type: open-task
         id: eigene-motivsaetze
         task: |
-          Wähle eines der fünf Motive. Schreib zwei Sätze, in denen man es erkennt, **ohne das Wort für das Motiv** zu
-          benutzen. Sag danach, woran man es merkt.
+          Elif sucht für die Lesenacht Geschichten zum Motiv **Freundschaft**. Sie schickt dir drei Klappentexte. Schreib
+          Elif, welche du nimmst und welche nicht, und begründe jeden kurz am Geschehen.
+        material:
+          - type: text
+            text: |
+              (ausgedacht)
+
+              **1 „Beste Freunde“:** Mira zieht um und will an der neuen Schule eine ganz andere werden. Aus der stillen
+              Mira wird die lauteste in der Klasse.
+
+              **2 „Der Schachnachmittag“:** Herr Demir bringt Ben Schach bei, Ben trägt ihm die Einkäufe hoch. Als Herr
+              Demir krank ist, sitzt Ben jeden Tag an seinem Bett.
+
+              **3 „Zum Konzert“:** Jo und Luca fahren quer durchs Land. Unterwegs verstaucht sich Luca den Fuß. Jo lässt das
+              Konzert sausen und bleibt.
         points:
-          - { text: "Das Wort für das Motiv kommt nicht vor.", source: /motive/motive-erkennen/#regel }
-          - {
-              text: "Deine Sätze zeigen ein Geschehen, nicht nur einen Gegenstand.",
-              source: /motive/motive-erkennen/#regel,
-            }
-          - { text: "Du nennst das Motiv und das Zeichen dafür.", source: /motive/motive-erkennen/#regel }
+          - text: "Klappentext 1 passt nicht: Der Titel sagt „Freunde“, aber erzählt wird, wie Mira eine andere wird (Verwandlung)."
+            source: /motive/motive-erkennen/#regel
+          - text: "Klappentext 2 passt, obwohl das Wort Freund fehlt: Die beiden sind füreinander da."
+            source: /motive/motive-erkennen/#regel
+          - text: "Klappentext 3 trägt zwei Motive, Reise und Freundschaft: Er passt, weil Jo wegen Luca auf das Konzert verzichtet."
+            source: /motive/motive-erkennen/#regel
         solution: |
-          Zum Beispiel (Verbot): „Die Lehrerin legte den Finger auf die Schublade. Timo sah sie an und dann auf den
-          Schlüssel in ihrer Tasche.“ Man merkt es daran, dass etwas tabu ist und Timo trotzdem neugierig wird.
-        hint: Denk an eine Handlung, die nur zu diesem Motiv passt, zum Beispiel heimlich etwas öffnen.
+          Zum Beispiel: „Elif, nimm 2 und 3. Bei 1 steht zwar ‚Freunde‘ im Titel, aber erzählt wird, wie Mira sich
+          verwandelt. Bei 2 kommt das Wort nicht vor, trotzdem stehen Herr Demir und Ben füreinander ein. 3 ist auch eine
+          Reise, aber am Ende zählt, dass Jo bei Luca bleibt.“
+        hint: Frag bei jedem Klappentext, was geschieht, und lass den Titel beiseite.

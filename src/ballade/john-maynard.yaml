@@ -1,20 +1,23 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: "John Maynard: Ballade und Bericht"
-description: Fontanes „John Maynard“ lesen, die Handlung ordnen und mit einer Erzählung vergleichen.
+description: Fontanes „John Maynard“ lesen und zeigen, was die Ballade kann, was eine Meldung nicht kann.
 competencies: [ballade]
 scope: |
-  „John Maynard“: Handlung in Stufen, Höhepunkt, Vergleich mit einer Erzählung über dasselbe Geschehen.
+  „John Maynard“: Handlung in Stufen, Höhepunkt, die ablaufenden Minuten, Rede und Antwort, Vergleich mit einer Meldung
+  oder Erzählung über dasselbe Geschehen.
 blocks:
+  - type: text
+    text: |
+      Beim „Erlkönig“ ging es darum, wer spricht. Jetzt geht es darum, **wie** eine Ballade spannend bleibt, obwohl du
+      schon am Anfang erfährst, wie es ausgeht. Das hilft dir, wenn du selbst etwas erzählst und jemand das Ende schon kennt.
   - type: section
     id: text
-    title: Der Text
+    title: Warum noch weiterlesen?
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du **die Handlung einer Ballade ordnen** und erklären, was die Ballade anders kann als
-          eine Erzählung.
-
-          Der **Höhepunkt** ist die Stelle höchster Spannung. Er ist verwandt mit dem Wendepunkt, an dem die Lage kippt.
+          Gleich am Anfang steht, dass John Maynard sie gerettet hat und gestorben ist. Lies trotzdem weiter und achte
+          darauf, was dich dann noch spannt.
       - type: text
         text: "**John Maynard** von Theodor Fontane"
       - type: vue-component
@@ -30,8 +33,18 @@ blocks:
           credit: { file: john-maynard, as: credit }
         nojs: { file: john-maynard }
   - type: section
+    id: regel
+    title: Wie die Spannung entsteht
+    blocks:
+      - type: text
+        text: |
+          Weil du das Ende kennst, fragst du nicht mehr, **ob** alle gerettet werden, sondern **wie**. Die Ballade zählt
+          die Minuten bis Buffalo herunter, und sie lässt Kapitän und Steuermann rufen und antworten, bis die Antwort mit
+          „ersterbender Stimme“ kommt. Am **Höhepunkt**, der Stelle höchster Spannung, jagt Maynard das Schiff in die
+          Brandung. Er ist verwandt mit dem Wendepunkt, an dem die Lage kippt.
+  - type: section
     id: uebung
-    title: Übung
+    title: Handlung und Wirkung
     blocks:
       - type: vue-component
         component: Handlungstreppe
@@ -69,12 +82,12 @@ blocks:
         id: countdown
         text: "Stell dir die Ballade ohne die Zeilen „Und noch … Minuten bis Buffalo“ vor. Was ginge verloren?"
         options:
-          - text: Ohne sie ginge nur die Information verloren, wie weit Buffalo ist.
-            correct: false
-            info: Die Zeilen nennen Minuten, nicht Meilen, und sie kehren wieder. Das hat eine Wirkung.
           - text: Ohne sie fehlte der Takt der ablaufenden Zeit, der die Spannung steigert.
             correct: true
             info: "Richtig: Die kleiner werdende Zahl drängt zum Höhepunkt."
+          - text: "Ohne sie ginge nichts verloren als die Auskunft, wie viele Meilen es noch bis nach Buffalo sind."
+            correct: false
+            info: Die Zeilen nennen Minuten, nicht Meilen, und sie kehren wieder. Das hat eine Wirkung.
           - text: Ohne sie wäre die Ballade keine Ballade mehr, sondern ein Gespräch.
             correct: false
             info: "Erzählung und Verse blieben. Es fehlte aber die Wirkung der wiederkehrenden Zeile."
@@ -86,44 +99,37 @@ blocks:
           - text: "Die Spannung ist weg, deshalb ist die Strophe ein Fehler."
             correct: false
             info: "Die Spannung verschiebt sich: Du fragst nicht ob, sondern wie."
+          - text: "Du erfährst dadurch schon vorher ganz genau, was der Steuermann im Feuer beim Steuern denkt und fühlt."
+            correct: false
+            info: "Gedanken nennt der Anfang nicht."
           - text: "Du liest mit der Frage, wie er das geschafft hat, und ahnst bei jeder Minute, was es kostet."
             correct: true
             info: "Richtig: Wissen macht die Minuten noch schwerer."
-          - text: "Du erfährst dadurch, was er beim Steuern denkt."
-            correct: false
-            info: "Gedanken nennt der Anfang nicht."
         explanation: "Ein vorweggenommenes Ende lenkt den Blick auf das Wie."
   - type: section
     id: vergleich
-    title: Ballade und Erzählung
+    title: Reicht eine Meldung?
     blocks:
-      - type: table
-        caption: Derselbe Augenblick
-        header: ["Fassung", "Wortlaut"]
-        rows:
-          - [
-              "Erzählung",
-              "Der Steuermann hielt das Steuer fest, obwohl der Rauch ihn kaum atmen ließ. Er wusste, dass der Strand die einzige Hoffnung war.",
-            ]
-          - [
-              "Ballade",
-              "„„Noch da, John Maynard?““ Und Antwort schallt’s / Mit ersterbender Stimme: „Ja, Herr, ich halt’s“",
-            ]
       - type: open-task
         id: ballade-vergleichen
         task: |
-          Was macht die Ballade hier anders als diese Erzählfassung? Nenne zwei Dinge und belege sie mit
-          Versen aus „John Maynard“.
+          Lio hat für die Schülerzeitung die Ballade als Meldung zusammengefasst und meint, mehr braucht man nicht.
+          Antworte Lio: Nenne zwei Dinge, die der Meldung fehlen, belege jedes mit einem Vers und sag, was es beim Lesen
+          bewirkt.
+        material:
+          - type: text
+            text: |
+              **Lio** (ausgedacht): „Steuermann rettet alle. Auf dem Erie-See brannte ein Schiff. Der Steuermann steuerte es
+              an den Strand und starb. Alle anderen überlebten. Steht alles drin, die Strophen braucht keiner.“
         points:
-          - { text: "Du nennst zwei Unterschiede.", source: /ballade/merkmale/#regel }
-          - { text: "Zu beiden gibt es einen Vers als Beleg.", source: /ballade/john-maynard/#text }
-          - { text: "Du erklärst, was der Unterschied beim Lesen bewirkt.", source: /ballade/john-maynard/#vergleich }
+          - text: "Es fehlen die ablaufenden Minuten („Und noch zehn Minuten bis Buffalo“): Sie machen die Zeit knapp und spannend."
+            source: /ballade/john-maynard/#regel
+          - text: "Es fehlt das Rufen und Antworten („Noch da, John Maynard?“): Man hört, wie seine Stimme schwächer wird."
+            source: /ballade/john-maynard/#regel
+          - text: "Zu meinem zweiten Unterschied passt auch: „Gerettet alle. Nur Einer fehlt!“ So kurz trifft es härter als ein Satz mit Zahlen."
+            source: /ballade/john-maynard/#text
         solution: |
-          Zum Beispiel:
-
-          1. Die Ballade zeigt nur Frage und Antwort: „Noch da, John Maynard?“ Was er weiß und fühlt, erklärt sie nicht,
-             du musst es dir denken.
-          2. Sie reimt und zählt die Minuten: „Und noch zehn Minuten bis Buffalo.“ Der Rhythmus treibt voran wie ein Takt.
-
-          Die Erzählung erklärt dagegen ruhig, was der Steuermann weiß.
-        hint: Achte darauf, was erklärt wird und was nicht, und auf die wiederkehrende Zeile.
+          Zum Beispiel: „Lio, in der Meldung steht nur, was geschah. Die Ballade zählt herunter: ‚Und noch zehn Minuten bis
+          Buffalo.‘ Ich frage mich bei jeder Zahl, ob er es schafft. Und sie lässt ihn antworten: ‚Ja, Herr, ich halt’s‘,
+          mit ersterbender Stimme. Da höre ich, was ihn das kostet.“
+        hint: Lies die Strophen mit den Minuten und den Rufen noch einmal laut.

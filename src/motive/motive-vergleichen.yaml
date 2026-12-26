@@ -1,17 +1,22 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Ein Motiv, zwei Geschichten
-description: Dasselbe Motiv in zwei Geschichten finden und vergleichen.
+description: Zwei Heimkehrgeschichten lesen, vergleichen und eine dritte einordnen.
 competencies: [motiv-erkennen]
 scope: |
-  Dasselbe Motiv (Heimkehr) in zwei Geschichten erkennen, belegen und die Gestaltung vergleichen.
+  Dasselbe Motiv (Heimkehr) in mehreren Geschichten erkennen, mit Stellen belegen und vergleichen, wie verschieden es
+  erzählt wird: laut oder leise, was gesagt und was verschwiegen wird.
 blocks:
+  - type: text
+    text: |
+      Ein Motiv hast du in einzelnen Sätzen gefunden. Spannend wird es, wenn zwei Geschichten dasselbe Motiv ganz
+      verschieden erzählen: Erst dann merkst du, was jemand beim Schreiben daraus macht, und kannst eine Geschichte nach
+      der Stimmung aussuchen.
   - type: section
     id: lesen
-    title: Zwei Geschichten
+    title: Zweimal kommt jemand heim
     blocks:
       - type: text
-        text: |
-          Nach dieser Seite kannst du **dasselbe Motiv in zwei Texten erkennen und vergleichen**.
+        text: "Beide Male kommt jemand zurück. Lies und achte darauf, wer etwas sagt, wer schweigt und was die anderen tun."
       - type: text
         text: "**Der Koffer**"
       - type: vue-component
@@ -36,22 +41,10 @@ blocks:
         nojs: { file: die-katze }
   - type: section
     id: uebung
-    title: Vergleichen
+    title: Gleiches Motiv, anderer Ton
     blocks:
-      - type: single-choice
-        id: gemeinsam
-        text: Welches Motiv tragen beide Geschichten?
-        options:
-          - text: Reise
-            correct: false
-            info: Beide Figuren sind zwar unterwegs gewesen, doch erzählt wird, was beim Ankommen geschieht.
-          - text: Heimkehr
-            correct: true
-            info: "Richtig: Beide kommen an den vertrauten Ort zurück."
-          - text: Verwandlung
-            correct: false
-            info: Keiner wird zu einem anderen.
-        explanation: Entscheidend ist das Zurückkommen nach einer Weile.
+      - type: text
+        text: Das Motiv ist dasselbe. Der Unterschied liegt darin, **wie** erzählt wird.
       - type: single-choice
         id: unterschied
         text: Worin unterscheidet sich die Stimmung der Ankunft am stärksten?
@@ -59,24 +52,10 @@ blocks:
           - text: Im „Koffer“ ist alles gedämpft, beim Kater wird laut gerufen, gelacht und geweint und geschimpft.
             correct: true
             info: "Richtig: Schweigen und Zucker dort, Ruf, Lachen und Weinen hier."
-          - text: Im „Koffer“ wird gestritten, beim Kater bleibt alles stumm.
+          - text: "Im „Koffer“ streiten die Geschwister laut und lange miteinander, während beim Kater von Anfang bis Ende niemand auch nur ein Wort sagt."
             correct: false
             info: Umgekehrt. Die Schwester schreit nicht, Frau Berg ruft sehr wohl.
           - text: Beide Ankünfte sind genau gleich erzählt.
             correct: false
             info: Vergleiche, wie laut und wie ausführlich die Figuren reagieren.
         explanation: Dasselbe Motiv kann ganz verschieden klingen.
-      - type: open-task
-        id: heimkehr-vergleich
-        task: |
-          Vergleiche beide Geschichten in drei bis vier Sätzen. Nenne das Motiv, belege es je mit einer Textstelle und
-          sag, wie die Ankunft jeweils erzählt wird.
-        points:
-          - { text: "Das Motiv ist genannt.", source: /motive/motive-erkennen/#regel }
-          - { text: "Zu jeder Geschichte steht eine Textstelle.", source: /motive/motive-vergleichen/#lesen }
-          - { text: "Ein Unterschied in der Gestaltung ist beschrieben.", source: /motive/motive-vergleichen/#uebung }
-        solution: |
-          Beide Geschichten haben das Motiv Heimkehr. Im „Koffer“ kommt Herr Baum nach elf Jahren zurück („Der Stuhl am
-          Fenster war noch da“), beim „Kater“ kommt Mimo durch den Regen heim („roch er die Fischsuppe“). Die erste
-          Ankunft ist leise und zögernd, die zweite laut und herzlich.
-        hint: Suche zuerst je einen Satz, an dem man merkt, dass jemand wieder da ist.

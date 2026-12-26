@@ -1,24 +1,29 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Drei in einem
-description: Merkmale der Ballade nennen.
+description: An kurzen Versen entdecken, was eine Ballade verbindet, und für die Theater-AG eine aussuchen.
 competencies: [ballade]
 scope: |
-  Die Ballade verbindet Erzählen (Handlung), Gedicht (Vers, Strophe, Reim) und Drama (Rede und Gegenrede).
+  Die Ballade verbindet Erzählen (eine Handlung), Gedicht (Vers, Strophe, oft Reim) und Drama (Figuren reden, wie auf der
+  Bühne). Reim allein macht keine Ballade.
 blocks:
+  - type: text
+    text: |
+      In einem Gedicht kann viel passieren. Wenn du weißt, was eine **Ballade** verbindet, kannst du sie so vorlesen, dass
+      alle mitfiebern, und erklären, warum manche Gedichte sich zum Spielen eignen und andere nicht.
   - type: section
     id: einstieg
-    title: Was ist das für ein Text?
+    title: Was steckt alles darin?
     blocks:
       - type: single-choice
         id: drei-dinge
         text: "„‚Wer ist da?‘ – ‚Ich! Lass mich ein, der Regen rinnt, ich bin allein.‘ Sie schob den Riegel nicht zurück.“ Was steckt alles darin?"
         options:
-          - text: Nur ein Gespräch, wie im Theater
-            correct: false
-            info: Am Ende wird auch erzählt, was sie tut, und die Zeilen reimen sich.
           - text: Ein Gespräch, eine Handlung und Reime
             correct: true
             info: "Richtig: „ein“ und „allein“ reimen sich, zwei sprechen, und etwas geschieht."
+          - text: "Nur ein Gespräch wie im Theater, ohne jede Handlung"
+            correct: false
+            info: Am Ende wird auch erzählt, was sie tut, und die Zeilen reimen sich.
           - text: Nur eine Erzählung in Sätzen
             correct: false
             info: Erzählt wird auch, aber die Rede und die Reime gehören ebenso dazu.
@@ -29,25 +34,18 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du **die Merkmale einer Ballade nennen** und zeigen, wie sie drei Dinge verbindet.
-      - type: table
-        caption: Was die Ballade verbindet
-        header: ["Feld", "Zeichen"]
-        rows:
-          - ["erzählend", "Handlung mit Höhepunkt"]
-          - ["lyrisch", "Verse, Strophen, oft Reime"]
-          - ["dramatisch", "Rede und Gegenrede"]
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Es reimt sich, also ist es eine Ballade.“
+          In den zwei Versen passiert etwas, jemand spricht, und die Zeilen reimen sich. Diese drei Seiten zusammen machen
+          die Ballade aus. **Erzählend** ist sie, weil es eine Handlung mit einem Höhepunkt gibt. **Lyrisch** ist sie, weil
+          sie in Versen und Strophen steht und sich meist reimt. **Dramatisch** ist sie, weil Figuren in Rede und Gegenrede
+          sprechen, als stünden sie auf der Bühne.
 
-              Falsch: Auch ein Liebesgedicht reimt sich. Erst wenn auch etwas geschieht, und meist auch jemand spricht, wird daraus eine Ballade.
+          Ein Liebesgedicht kann sich reimen, ohne eine Ballade zu sein, denn darin geschieht vielleicht gar nichts. Prüfe
+          also alle drei Seiten einzeln.
+
+          **Merke: Reim allein genügt nicht. Frag: Geschieht etwas, spricht jemand, sind es Verse?**
   - type: section
     id: uebung
-    title: Übung
+    title: Die drei Seiten prüfen
     blocks:
       - type: vue-component
         component: Sortieren
@@ -98,29 +96,49 @@ blocks:
           - text: "Keine Ballade, denn ohne wörtliche Rede gibt es keine."
             correct: false
             info: "Rede ist häufig, aber nicht der einzige Teil. Handlung und Gedichtform sind hier da."
-          - text: "Ganz sicher eine Ballade, denn es reimt sich."
+          - text: "Ganz sicher eine Ballade, denn ein langes Gedicht in sechs Strophen, das sich durchgehend reimt, ist immer eine."
             correct: false
             info: "Reime allein reichen nicht. Entscheidend ist auch die Handlung."
           - text: "Sie erzählt und ist ein Gedicht, nur die Rede fehlt: Sie hat zwei der drei Seiten einer Ballade."
             correct: true
             info: "Richtig: So kannst du genau begründen, was dafür und was dagegen spricht."
         explanation: "Prüfe jedes der drei Felder einzeln."
+  - type: section
+    id: selbst-schreiben
+    title: Für den Balladenabend
+    blocks:
       - type: open-task
         id: eigene-ballade
         task: |
-          Schreib vier Verse, in denen alle drei Felder vorkommen: Etwas geschieht, jemand spricht, und zwei Verse reimen
-          sich. Sag danach, wo du welches Feld findest.
+          Die Theater-AG plant einen Balladenabend. Zwei Gedichte stehen zur Wahl. Schreib der AG, welches eine Ballade ist,
+          warum das andere nicht und wie man die Ballade auf zwei oder drei Sprecher verteilen kann.
+        material:
+          - type: text
+            text: |
+              (ausgedacht)
+
+              **Gedicht A**\
+              Der Abend legt sich auf das Land,\
+              die Wiese schläft, der Bach fließt sacht,\
+              ein Stern steht an des Himmels Rand,\
+              und still und mild wird nun die Nacht.
+
+              **Gedicht B**\
+              Der Bach stieg hoch bis an die Tür,\
+              da rief die Müllerin: „Komm raus!“\
+              Der Knecht sprang auf: „Ich bleibe hier!“\
+              Sie zog ihn fort, da brach das Haus.
         points:
-          - { text: "Es geschieht etwas.", source: /ballade/merkmale/#regel }
-          - { text: "Eine Figur spricht in wörtlicher Rede.", source: /ballade/merkmale/#regel }
-          - { text: "Mindestens zwei Verse reimen sich.", source: /ballade/merkmale/#regel }
+          - text: "B ist eine Ballade: Es geschieht etwas (Wasser, Flucht, das Haus bricht) mit einem Höhepunkt."
+            source: /ballade/merkmale/#regel
+          - text: "B hat Rede und Gegenrede („Komm raus!“, „Ich bleibe hier!“) und Reime (Tür/hier, raus/Haus)."
+            source: /ballade/merkmale/#regel
+          - text: "A reimt sich, aber nichts passiert und niemand spricht: Es ist ein Stimmungsgedicht, keine Ballade."
+            source: /ballade/merkmale/#regel
+          - text: "Verteilung für B: eine Stimme erzählt, eine ruft als Müllerin, eine antwortet als Knecht."
+            source: /ballade/merkmale/#regel
         solution: |
-          Zum Beispiel:
-
-          „Am Morgen fiel der erste Schnee,\
-          da rief der Knecht: ‚Das Eis am See!‘\
-          Er lief und zog den Jungen raus\
-          und trug ihn nass nach Haus.“
-
-          Erzählend: Der Knecht rettet. Dramatisch: Er ruft. Lyrisch: Schnee/See, raus/Haus.
-        hint: Beginne mit einem Ruf, dann erzähle, was die Figur tut.
+          Zum Beispiel: „Nehmt B. Dort steigt der Bach, die Müllerin ruft ‚Komm raus!‘, der Knecht widerspricht, und am Ende
+          bricht das Haus. Dazu reimen sich die Verse. Gedicht A klingt schön, aber es passiert nichts und niemand redet.
+          Für B reicht eine Erzählstimme, eine Müllerin und ein Knecht.“
+        hint: Prüfe beide Gedichte mit denselben drei Fragen.

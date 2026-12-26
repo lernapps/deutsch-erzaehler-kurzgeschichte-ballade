@@ -1,60 +1,62 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wer hat es geschrieben, wer erzählt?
-description: Autorin oder Autor und Erzählstimme unterscheiden.
+description: An einer Lesung herausfinden, wer in einer Geschichte „ich“ sagt, und Autorin oder Autor davon unterscheiden.
 competencies: [erzaehler-und-autor]
 scope: |
-  Autorin oder Autor lebt in unserer Welt und erfindet; die Erzählstimme gehört zur erzählten Welt. Auch ein „Ich“ ist nicht die Autorin.
+  Die Autorin oder der Autor lebt in unserer Welt und erfindet. Die Erzählstimme gehört zur erzählten Welt. Auch ein
+  „Ich“ im Text ist nicht die Autorin oder der Autor. Aus der erzählten Welt folgt nichts über das Leben des Menschen,
+  der geschrieben hat.
 blocks:
+  - type: text
+    text: |
+      Du weißt: Die Welt einer Geschichte ist erfunden. Doch wer redet mit dir, wenn darin jemand „ich“ sagt? Das musst du
+      wissen, wenn du über ein Buch sprichst oder selbst etwas schreibst: Sonst wird aus einer erfundenen Figur schnell ein
+      Gerücht über einen echten Menschen.
   - type: section
     id: einstieg
-    title: Ein Satz, zwei Personen
-    blocks:
-      - type: single-choice
-        id: kuehlschrank
-        text: "Die Erzählung von Ute Sommer, geboren 1975, beginnt: „Ich bin Kalle, ich bin elf, und mein Kühlschrank redet nur dienstags.“ Was steht sicher fest?"
-        options:
-          - text: Ute Sommer erzählt aus ihrer eigenen Kindheit.
-            correct: false
-            info: "Vielleicht steckt Erlebtes darin, aber „ich“ ist Kalle, und die Geschichte ist erfunden."
-          - text: Ute Sommer lässt eine Figur namens Kalle erzählen.
-            correct: true
-            info: "Richtig: Kalle gehört zur Geschichte, Ute Sommer hat ihn erdacht."
-          - text: Ute Sommer war als Kind ein Junge namens Kalle.
-            correct: false
-            info: Das steht nirgends. Die Stimme im Text ist eine erfundene Figur.
-        explanation: Wer „ich“ sagt, gehört zur erzählten Welt.
-  - type: section
-    id: regel
-    title: Die Kamera und ihr Bauherr
+    title: Eine seltsame Frage bei der Lesung
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du **Autorin oder Autor und Erzählstimme auseinanderhalten**.
+          Ute Sommer, geboren 1975, liest in der Bücherei vor. Ihr Buch beginnt: „Ich bin Kalle, ich bin elf, und mein
+          Kühlschrank redet nur dienstags.“ Danach fragt ein Zuhörer: „Frau Sommer, was sagt Ihr Kühlschrank denn so?“ Alle
+          lachen. Warum eigentlich?
+      - type: single-choice
+        id: kuehlschrank
+        text: Was steht nach diesem ersten Satz sicher fest?
+        options:
+          - text: Ute Sommer erzählt hier aus ihrer eigenen Kindheit.
+            correct: false
+            info: "Vielleicht steckt Erlebtes darin. Aber „ich“ ist Kalle, und der Kühlschrank redet nur in der Geschichte."
+          - text: Ute Sommer lässt eine Figur namens Kalle erzählen.
+            correct: true
+            info: "Richtig: Kalle gehört zur Geschichte, Ute Sommer hat ihn sich ausgedacht."
+          - text: Ute Sommer hat daheim ein Gerät, das sprechen kann.
+            correct: false
+            info: Der Kühlschrank steht in Kalles Welt, nicht in Ute Sommers Küche.
+        explanation: Wer in der Geschichte „ich“ sagt, gehört zur erzählten Welt.
+  - type: section
+    id: regel
+    title: Wer steht wo?
+    blocks:
+      - type: text
+        text: |
+          Der Zuhörer hat zwei verwechselt, die in verschiedenen Welten leben. Ute Sommer sitzt in der Bücherei, hat einen
+          Geburtstag und bekommt Geld für ihr Buch. Sie ist die **Autorin**. Kalle gibt es nur in der Geschichte: Er ist die
+          **Erzählstimme** (oder: Erzähler, Erzählerin).
 
-          Stell dir eine Kamera vor, die **in der erzählten Welt** steht. Sie zeigt dir alles, was du liest.
-          Sie heißt **Erzählerin**, **Erzähler** oder **Erzählstimme**.
+          Stell dir eine Kamera vor, die **in der erzählten Welt** steht und dir alles zeigt, was du liest. Das ist die
+          Erzählstimme. Die Autorin oder der Autor hat die Welt erfunden und die Kamera gebaut, steht aber selbst draußen.
+          Darum darf die Stimme ganz anders sein als der Mensch, der schreibt: jünger, älter, ein Junge, eine Uhr.
 
-          **Autorin** oder **Autor** ist der Mensch, der die Kamera gebaut und die Welt erfunden hat. Er oder sie lebt in unserer
-          Welt und steht draußen.
-      - type: note
-        title: Die Probe
-        blocks:
-          - type: text
-            text: |
-              Frage: Lebt diese Person in unserer Welt, oder lebt sie nur in der Geschichte? Nur ein Mensch in unserer Welt kann
-              ein Buch schreiben, ein Honorar bekommen und in der Bücherei vorlesen.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Die Autorin hat Angst im dunklen Wald.“
+          Wenn du unsicher bist, frag bei jeder Aussage: **Lebt diese Person in unserer Welt oder nur in der Geschichte?**
+          Steht im Buch „Ich habe Angst im dunklen Wald“, dann hat die Figur Angst. Die Autorin saß vielleicht mit Tee am
+          Küchentisch, als sie den Satz schrieb.
 
-              Falsch gedacht: Angst hat die Figur, die erzählt. Die Autorin saß vielleicht mit Tee am Küchentisch, als sie
-              den Satz schrieb.
+          **Merke: Auch ein „Ich“ gehört zur erzählten Welt. Über den Menschen, der geschrieben hat, sagt es nichts Sicheres.**
   - type: section
     id: uebung
-    title: Übung
+    title: Zu wem gehört was?
     blocks:
       - type: vue-component
         component: Sortieren
@@ -86,23 +88,23 @@ blocks:
             ]
       - type: single-choice
         id: alte-stimme
-        text: "Der Autor ist 14 und schreibt: „Seit ich im Altenheim wohne, schmeckt mir der Tee nicht mehr.“ Wie kann das sein?"
+        text: "Ein 14-Jähriger schreibt für die Schülerzeitung: „Seit ich im Altenheim wohne, schmeckt mir der Tee nicht mehr.“ Wie passt das zusammen?"
         options:
-          - text: Der Autor wohnt selbst heimlich in einem Altenheim.
+          - text: Er wohnt selbst in einem Altenheim und verschweigt das in der Schule.
             correct: false
             info: Das verrät der Satz nicht. Er gehört zur erzählten Welt.
-          - text: Der Satz ist ein Fehler, denn „ich“ muss zum Alter des Autors passen.
-            correct: false
-            info: Eine Erzählstimme darf jedes Alter haben, auch achtzig.
-          - text: Der Autor hat eine alte Erzählerfigur erfunden, die aus ihrem Leben spricht.
+          - text: Er hat eine alte Figur erfunden und lässt sie aus ihrem Leben erzählen.
             correct: true
             info: "Richtig: Autor und Erzählstimme müssen nichts gemeinsam haben."
-        explanation: Autorin oder Autor dürfen jede Stimme erfinden, jünger, älter oder auch ein Tier.
+          - text: "Er hat beim Schreiben einen Fehler gemacht, denn ein „ich“ im Text muss immer zum Alter des Autors passen."
+            correct: false
+            info: Eine Erzählstimme darf jedes Alter haben, auch achtzig.
+        explanation: Eine Autorin oder ein Autor darf jede Stimme erfinden, jünger, älter oder auch ein Tier.
       - type: single-choice
         id: sicher-wissen
         text: "Ein Buch von Jan Roth beginnt: „Mein Vater ist Leuchtturmwärter, und ich habe Angst vor Wasser.“ Was weißt du damit sicher über Jan Roth?"
         options:
-          - text: Jan Roth hat Angst vor Wasser.
+          - text: Jan Roth fürchtet sich selbst vor tiefem Wasser.
             correct: false
             info: Angst hat die Figur, die erzählt. Über Jan Roth sagt das nichts.
           - text: Jan Roth hat diese Stimme so erzählen lassen.
@@ -110,22 +112,36 @@ blocks:
             info: "Richtig: Sicher ist nur, was zum Schreiben gehört. Alles andere gehört zur erzählten Welt."
           - text: Jan Roths Vater arbeitet auf einem Leuchtturm.
             correct: false
-            info: Der Vater gehört zur Geschichte. Ob Jan Roths Vater so arbeitet, steht nirgends.
+            info: Der Vater gehört zur Geschichte. Wie Jan Roths Vater arbeitet, steht nirgends.
         explanation: Aus der erzählten Welt folgt nichts über das Leben der Autorin oder des Autors.
+  - type: section
+    id: selbst
+    title: Ein Gerücht im Forum
+    blocks:
       - type: open-task
         id: stimme-erfinden
         task: |
-          Erfinde eine Erzählstimme, die ganz anders ist als du, zum Beispiel viel älter oder kein Mensch. Schreib zwei
-          Sätze in der Ich-Form. Sag danach in einem Satz, was diese Stimme von dir unterscheidet.
+          Im Forum deiner Schulbücherei steht der Beitrag unten. Antworte Lesefuchs in drei bis fünf Sätzen: Was stimmt
+          daran nicht, und was kann man über Frau Lind wirklich sagen?
+        material:
+          - type: text
+            text: |
+              **Lesefuchs** schreibt (ausgedacht): „Das Buch ‚Nachts im Freibad‘ von Mara Lind beginnt so: ‚Nächste Woche
+              werde ich dreizehn, und niemand weiß, dass ich nachts über den Zaun ins Freibad klettere.‘ Also ehrlich: Frau
+              Lind bricht ins Freibad ein! Und dreizehn kann sie gar nicht sein, auf dem Foto hat sie graue Haare. Da lügt
+              sie auch noch.“
         points:
-          - { text: "Deine zwei Sätze sagen „ich“.", source: /wer-erzaehlt/autor-und-erzaehler/#regel }
-          - { text: "Die Stimme ist eine erfundene Figur, nicht du.", source: /wer-erzaehlt/autor-und-erzaehler/#regel }
-          - {
-              text: "Dein dritter Satz nennt einen Unterschied zu dir.",
-              source: /wer-erzaehlt/autor-und-erzaehler/#regel,
-            }
+          - text: "„Ich“ ist eine Figur, die Mara Lind erfunden hat, nicht Frau Lind selbst."
+            source: /wer-erzaehlt/autor-und-erzaehler/#regel
+          - text: "Aus dem Klettern über den Zaun folgt nichts über Frau Lind: Es geschieht in der erzählten Welt."
+            source: /wer-erzaehlt/autor-und-erzaehler/#regel
+          - text: "Dreizehn und graue Haare widersprechen sich nicht: Das Alter gehört zur Figur, das Foto zur Autorin. Gelogen ist nichts."
+            source: /wer-erzaehlt/autor-und-erzaehler/#regel
+          - text: "Sicher über Frau Lind: Sie hat das Buch geschrieben und lässt darin eine junge Stimme erzählen."
+            source: /wer-erzaehlt/autor-und-erzaehler/#regel
         solution: |
-          Zum Beispiel: „Ich bin seit hundert Jahren die Standuhr im Flur. Nachts zähle ich, wer zu spät nach Hause schleicht.“
-
-          Unterschied: Die Stimme ist eine Uhr und uralt. Geschrieben hat die Sätze trotzdem ein Mensch von heute.
-        hint: Frag dich zuerst, was deine Figur sehen kann und du nicht.
+          Zum Beispiel: „Lieber Lesefuchs, das ‚ich‘ im Buch ist nicht Frau Lind, sondern eine Figur, die sie erfunden hat.
+          Über den Zaun klettert die Figur, darum ist Frau Lind noch keine Einbrecherin. Dreizehn wird die Figur, graue Haare
+          hat die Autorin, beides passt also zusammen. Sicher wissen wir nur, dass sie das Buch geschrieben und diese Stimme
+          so erzählen lassen hat.“
+        hint: Frag bei jedem Vorwurf, wer in unserer Welt lebt und wer nur in der Geschichte.
