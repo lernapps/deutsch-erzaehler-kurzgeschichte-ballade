@@ -162,7 +162,7 @@ kann von vorn bis hinten erfunden sein.
 
 ### Aufgabe signale-begruenden
 
-- Aufgabe: In eurer Klassengruppe leitet Noor den Text unten weiter und schreibt: „Ist das heute wirklich passiert? Die Marktstraße gibt's doch!“ Antworte Noor in drei bis vier Sätzen: Ist das ein Bericht?
+- Aufgabe: In eurer Klassengruppe leitet Noor den Text unten weiter und schreibt: „Ist das wirklich passiert? Die Marktstraße gibt's doch!“ Antworte Noor in drei bis vier Sätzen: Ist das ein Bericht?
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
