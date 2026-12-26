@@ -19,6 +19,8 @@ blocks:
           Gleich am Anfang steht, dass John Maynard sie gerettet hat und gestorben ist. Lies trotzdem weiter und achte
           darauf, was dich dann noch spannt.
       - type: text
+        text: "Du kannst beim Lesen markieren, was wiederkehrt und wer ruft. Deine Markierungen bleiben auf deinem Gerät."
+      - type: text
         text: "**John Maynard** von Theodor Fontane"
       - type: vue-component
         component: TextReader
@@ -38,10 +40,11 @@ blocks:
     blocks:
       - type: text
         text: |
-          Weil du das Ende kennst, fragst du nicht mehr, **ob** alle gerettet werden, sondern **wie**. Die Ballade zählt
-          die Minuten bis Buffalo herunter, und sie lässt Kapitän und Steuermann rufen und antworten, bis die Antwort mit
-          „ersterbender Stimme“ kommt. Am **Höhepunkt**, der Stelle höchster Spannung, jagt Maynard das Schiff in die
-          Brandung. Er ist verwandt mit dem Wendepunkt, an dem die Lage kippt.
+          Weil du das Ende kennst, fragst du nicht mehr, **ob** es gut ausgeht, sondern **wie**. Eine Ballade kann dich dabei
+          führen: mit Zeilen, die wiederkehren und sich dabei verändern, und mit Stimmen, die mitten im Geschehen rufen.
+
+          Die Stelle höchster Spannung heißt **Höhepunkt**: Hier entscheidet sich, wie es ausgeht. Er ist verwandt mit dem
+          Wendepunkt, an dem die Lage kippt. Such ihn gleich selbst.
   - type: section
     id: uebung
     title: Handlung und Wirkung
@@ -122,12 +125,12 @@ blocks:
               **Lio** (ausgedacht): „Steuermann rettet alle. Auf dem Erie-See brannte ein Schiff. Der Steuermann steuerte es
               an den Strand und starb. Alle anderen überlebten. Steht alles drin, die Strophen braucht keiner.“
         points:
-          - text: "Es fehlen die ablaufenden Minuten („Und noch zehn Minuten bis Buffalo“): Sie machen die Zeit knapp und spannend."
+          - text: "Ich nenne zwei Dinge, die der Meldung fehlen (etwa die herunterzählenden Minuten, das Rufen und Antworten, die Trauer der Stadt)."
             source: /ballade/john-maynard/#regel
-          - text: "Es fehlt das Rufen und Antworten („Noch da, John Maynard?“): Man hört, wie seine Stimme schwächer wird."
-            source: /ballade/john-maynard/#regel
-          - text: "Zu meinem zweiten Unterschied passt auch: „Gerettet alle. Nur Einer fehlt!“ So kurz trifft es härter als ein Satz mit Zahlen."
+          - text: "Jedes belege ich mit einem Vers, der im Gedicht steht."
             source: /ballade/john-maynard/#text
+          - text: "Zu jedem sage ich, was es beim Lesen bewirkt, nicht nur, dass es im Gedicht steht."
+            source: /ballade/john-maynard/#regel
         solution: |
           Zum Beispiel: „Lio, in der Meldung steht nur, was geschah. Die Ballade zählt herunter: ‚Und noch zehn Minuten bis
           Buffalo.‘ Ich frage mich bei jeder Zahl, ob er es schafft. Und sie lässt ihn antworten: ‚Ja, Herr, ich halt’s‘,

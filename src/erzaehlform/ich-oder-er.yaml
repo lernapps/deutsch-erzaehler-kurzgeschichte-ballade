@@ -36,7 +36,7 @@ blocks:
             info: Das „Ich“ in Text 1 ruft Lena in wörtlicher Rede. Erzählt wird mit „rief Lena“.
           - text: In Text 3
             correct: false
-            info: Hier ruft nur Lena „mir“ und „ich“, in Anführungszeichen. Erzählt wird mit „sagte Lena“.
+            info: Hier sagt nur Lena „mir“ und „ich“, in Anführungszeichen. Erzählt wird mit „sagte Lena“.
         explanation: Wer spricht, sagt „ich“. Wer erzählt, erkennst du erst an den Wörtern außerhalb der Anführungszeichen.
   - type: section
     id: ausprobieren
@@ -66,7 +66,7 @@ blocks:
           **Er-/Sie-Erzähler** erzählt über andere.
 
           Tückisch ist die wörtliche Rede: In „**Ich** komme gleich“, rief Ole, sagt nur Ole „ich“. Darum lass in Gedanken
-          alles weg, was in Anführungszeichen steht. Steht dann noch „ich“ oder „wir“ da, auch als „mich“, „mir“, „mein“
+          alles weg, was in Anführungszeichen steht, und auch Gedanken der Figuren („…, dachte sie“). Steht dann noch „ich“ oder „wir“ da, auch als „mich“, „mir“, „mein“
           oder „unser“, ist es die Ich-Form. Übrig bleibt „rief Ole“, also erzählt hier ein Er-/Sie-Erzähler.
 
           Die Form ändert auch die Wirkung. Ein Ich-Erzähler klingt nah und persönlich, weiß aber nur, was er selbst erlebt,
@@ -74,7 +74,7 @@ blocks:
           Haltestelle. Zur selben Zeit sah ihre Mutter zu Hause auf die Uhr.“ Mia als Ich-Erzählerin könnte das nicht sehen.
           Und auch ein „ich“ ist eine erfundene Figur, nicht die Autorin oder der Autor.
 
-          **Merke: Lass die wörtliche Rede weg. Sagt die Stimme dann noch „ich“ oder „wir“, ist es die Ich-Form.**
+          **Merke: Lass wörtliche Rede und Gedanken der Figuren weg. Sagt die Stimme dann noch „ich“ oder „wir“, ist es die Ich-Form.**
   - type: section
     id: uebung
     title: Bestimmen und begründen
@@ -180,7 +180,7 @@ blocks:
         points:
           - text: "Tom erzählt selbst: Außerhalb der wörtlichen Rede steht „ich“ statt „Tom“."
             source: /erzaehlform/ich-oder-er/#regel
-          - text: "Der Gedanke von Herr Yildiz und der Klavierhocker fehlen, denn Tom kann beides nicht wissen."
+          - text: "Der Gedanke von Herrn Yildiz und der Klavierhocker fehlen, denn Tom kann beides nicht wissen."
             source: /erzaehlform/ich-oder-er/#regel
           - text: "Geblieben ist, was Tom sehen kann (Paket, schwer, zweimal abgesetzt) und was er sich dabei fragt."
             source: /erzaehlform/ich-oder-er/#regel
@@ -190,6 +190,6 @@ blocks:
           Zum Beispiel: „**Ich** stand am Fenster. Herr Yildiz schleppte ein großes Paket ins Haus und musste zweimal
           absetzen. Was konnte da so schwer sein? **Ich** drückte die Nase an die Scheibe.“
 
-          An Dana: „Den Gedanken von Herr Yildiz habe ich gestrichen, weil Tom ihn nicht hören kann. Jetzt wissen die Leser
+          An Dana: „Den Gedanken von Herrn Yildiz habe ich gestrichen, weil Tom ihn nicht hören kann. Jetzt wissen die Leser
           nur so viel wie Tom und rätseln mit ihm.“
         hint: Frag bei jedem Satz, ob Tom ihn vom Fenster aus sehen, hören oder selbst denken kann.

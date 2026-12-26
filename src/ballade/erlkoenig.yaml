@@ -16,7 +16,7 @@ blocks:
     title: Lies und achte darauf, wer redet
     blocks:
       - type: text
-        text: "Ein Kind sieht jemanden, sein Vater nicht. Achte beim Lesen darauf, wer spricht, auch ohne Namen davor."
+        text: "Ein Kind sieht jemanden, sein Vater nicht. Markiere beim Lesen, wer spricht, auch wo kein Name davorsteht."
       - type: text
         text: "**Erlkönig** von Johann Wolfgang von Goethe"
       - type: vue-component
@@ -28,6 +28,7 @@ blocks:
             - { id: vater, name: Vater }
             - { id: sohn, name: Sohn }
             - { id: koenig, name: Erlkönig }
+            - { id: erzaehler, name: Erzählstimme }
           text: { file: erlkoenig }
           credit: { file: erlkoenig, as: credit }
         nojs: { file: erlkoenig }

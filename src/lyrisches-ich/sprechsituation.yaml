@@ -15,7 +15,7 @@ blocks:
     title: Zu wem spricht die Stimme?
     blocks:
       - type: text
-        text: "Lies das Gedicht und überlege, mit wem die Stimme eigentlich redet."
+        text: "Lies das Gedicht und markiere, wen die Stimme anredet und wie es ihr geht."
       - type: text
         text: "**Wandrers Nachtlied** von Johann Wolfgang von Goethe"
       - type: vue-component
@@ -68,7 +68,7 @@ blocks:
         options:
           - text: "Fröhlich und dankbar, belegt mit dem Vers „Doppelt mit Erquickung füllest“ am Anfang"
             correct: false
-            info: Die Erquickung ist eine Bitte, keine Freude, die schon da ist.
+            info: Der Vers sagt, was der Angeredete kann, nicht dass die Stimme schon erquickt ist.
           - text: "Friedlich, belegt mit „Süßer Friede“"
             correct: false
             info: Den Frieden wünscht sich die Stimme erst. Sie hat ihn noch nicht.
@@ -83,7 +83,7 @@ blocks:
           - text: "Zu niemandem Bestimmten, und wann, bleibt offen."
             correct: true
             info: "Richtig: Es gibt kein „du“ und keine Zeitangabe. Auch das ist eine Antwort."
-          - text: "Zum Wasser, denn es kommt am häufigsten vor."
+          - text: "Zum Wasser, denn um das Wasser geht es."
             correct: false
             info: "Das Wasser wird beschrieben, nicht angeredet."
           - text: "Zum Dichter, am Mittag in Rom."
@@ -117,7 +117,7 @@ blocks:
             source: /lyrisches-ich/sprechsituation/#regel
         solution: |
           Zum Beispiel: „Kim, es spricht ein lyrisches Ich, nicht die Dichterin. Ein Todesfall steht nirgends, das ist nur eine
-          Vermutung, und Abend und Küche auch nicht. Sicher ist: Das Ich wartet zu Hause auf jemanden, der nicht kommt. ‚Ich
+          Vermutung, und Abend und Küche auch nicht. Sicher ist: Das Ich wartet drinnen auf jemanden, der nicht kommt. ‚Ich
           zähle jeden Schritt im Flur, / doch vor der Tür macht keiner Halt.‘ Es klingt einsam. Wer fehlt und warum, bleibt
           offen.“
         hint: Frag bei jedem Satz von Kim, ob du mit dem Finger darauf zeigen kannst.

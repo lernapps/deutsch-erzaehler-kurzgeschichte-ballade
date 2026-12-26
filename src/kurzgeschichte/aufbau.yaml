@@ -16,7 +16,7 @@ blocks:
     title: Was bleibt auf der Kurve leer?
     blocks:
       - type: text
-        text: "Die Erzählkurve kennst du vielleicht schon: Einleitung, Spannungsaufbau, Höhepunkt, Schluss. Lege die Sätze aus „Der Anruf“ darauf. Passt alles?"
+        text: "Die Erzählkurve kennst du vielleicht schon: Einleitung, Spannungsaufbau, Höhepunkt (in der Kurzgeschichte der Wendepunkt), Schluss. Lege die Sätze aus „Der Anruf“ darauf. Passt alles?"
       - type: vue-component
         component: Erzaehlkurve
         props:
@@ -169,14 +169,14 @@ blocks:
               sie ihn danach. Paul erklärte, dass er ein Praktikum macht und am Freitag zurückkommt. Alle lachten, und Lea
               war froh.“
         points:
-          - text: "Die Vorstellung (Alter, Straße, Streit) soll weg: Der erste Satz steht mitten im Geschehen, etwa bei der Fahrkarte."
+          - text: "Die Vorstellung (Alter, Straße, Streit) soll weg: Der erste Satz steht mitten im Geschehen, etwa damit, dass Lea eine Jacke aufhebt."
             source: /kurzgeschichte/aufbau/#regel
           - text: "Der Fund der Fahrkarte ist der Wendepunkt und bleibt: Ab hier sieht Lea ihren Bruder anders."
             source: /kurzgeschichte/aufbau/#regel
           - text: "Die Erklärung mit Praktikum und Lachen soll weg, weil sie alles auflöst: Der neue letzte Satz lässt offen, ob Paul zurückkommt."
             source: /kurzgeschichte/aufbau/#regel
         solution: |
-          Zum Beispiel: „Liebe Samira, streich den Anfang über Lea und die Gartenstraße. Fang gleich an: ‚Die Fahrkarte
-          rutschte aus Pauls Jacke, Montag, nur hin.‘ Die Fahrkarte ist dein Wendepunkt, lass sie. Die Erklärung beim Abendessen
+          Zum Beispiel: „Liebe Samira, streich den Anfang über Lea und die Gartenstraße. Fang gleich an: ‚Lea hob Pauls Jacke
+          vom Boden auf.‘ Dann rutscht die Fahrkarte heraus, Montag, nur hin. Das ist dein Wendepunkt, lass ihn. Die Erklärung beim Abendessen
           nimmst du raus, sonst bleibt nichts zum Denken. Als Schluss: ‚Paul schob den Teller weg und sah sie lange an.‘“
         hint: Frag bei jedem Satz, ob er dem Leser etwas erklärt, was er sich besser selbst erschließt.

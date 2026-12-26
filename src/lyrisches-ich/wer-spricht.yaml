@@ -76,7 +76,7 @@ blocks:
     title: Ein Gedicht ohne „ich“
     blocks:
       - type: text
-        text: "**Der römische Brunnen** von Conrad Ferdinand Meyer"
+        text: "**Der römische Brunnen** von Conrad Ferdinand Meyer. Markiere beim Lesen die Bilder, die du siehst."
       - type: vue-component
         component: TextReader
         props:

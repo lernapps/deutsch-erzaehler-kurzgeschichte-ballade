@@ -117,9 +117,9 @@
     - {
         id: a5,
         fach: autor,
-        text: "Sie hat entschieden, dass die Geschichte in der Ich-Form erzählt wird.",
+        text: "Sie hat entschieden, dass in der Geschichte jemand mit „ich“ erzählt.",
         hinweis: "Wer baut die Kamera?",
-        grenzfall: "gehört zur Autorin, obwohl von der Ich-Form die Rede ist: Sie entscheidet, wie erzählt wird.",
+        grenzfall: "gehört zur Autorin, obwohl von „ich“ die Rede ist: Sie entscheidet, wie erzählt wird.",
       }
     - {
         id: a6,
@@ -143,9 +143,9 @@
     - {
         id: a9,
         fach: stimme,
-        text: "Sie steckt mitten in der Geschichte und kennt das Ende noch nicht.",
-        hinweis: "Wer steckt mitten in der Geschichte?",
-        grenzfall: "gehört zur Erzählstimme: Wer die Geschichte erfindet, kennt oder wählt das Ende, die Stimme darin nicht.",
+        text: "Sie steckt mitten im Geschehen und weiß noch nicht, wie es ausgeht.",
+        hinweis: "Wer weiß beim Schreiben schon, wie es ausgeht, und wer nicht?",
+        grenzfall: "gehört zur Figur in der Geschichte: Wer mitten im Geschehen steckt, lebt in der erzählten Welt.",
       }
     - {
         id: a10,
@@ -249,7 +249,7 @@
     - {
         "id": "so2",
         "fach": "sohn",
-        "text": "Mein Vater, mein Vater, und hörest du nicht, was Erlenkönig mir leise verspricht?",
+        "text": "Mein Vater, mein Vater, und hörest du nicht, / Was Erlenkönig mir leise verspricht?",
         "hinweis": "Wer sagt „Mein Vater“?",
       }
     - {
@@ -267,7 +267,7 @@
     - {
         "id": "va2",
         "fach": "vater",
-        "text": "Sei ruhig, bleibe ruhig, mein Kind; in dürren Blättern säuselt der Wind.",
+        "text": "Sei ruhig, bleibe ruhig, mein Kind; / In dürren Blättern säuselt der Wind.",
         "hinweis": "Wer will ein Kind beruhigen?",
       }
     - {
@@ -279,19 +279,19 @@
     - {
         "id": "ko1",
         "fach": "koenig",
-        "text": "Du liebes Kind, komm, geh mit mir!",
+        "text": "„Du liebes Kind, komm, geh mit mir!“",
         "hinweis": "Wer lockt mit sich zu gehen?",
       }
     - {
         "id": "ko2",
         "fach": "koenig",
-        "text": "Willst, feiner Knabe, du mit mir gehn?",
+        "text": "„Willst, feiner Knabe, du mit mir gehn?“",
         "hinweis": "Wer spricht das Kind als „Knabe“ an?",
       }
     - {
         "id": "ko3",
         "fach": "koenig",
-        "text": "Ich liebe dich, mich reizt deine schöne Gestalt.",
+        "text": "„Ich liebe dich, mich reizt deine schöne Gestalt.“",
         "hinweis": "Wer begehrt das Kind?",
       }
     - {
