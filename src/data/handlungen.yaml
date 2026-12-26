@@ -36,7 +36,7 @@
     - {
         id: b,
         text: "Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff.",
-        grund: "Das Feuer bricht erst aus, als alle noch froh sind.",
+        grund: "Erst sind alle froh, dann bricht das Feuer aus.",
       }
     - {
         id: c,

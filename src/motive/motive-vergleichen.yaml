@@ -66,7 +66,7 @@ blocks:
       - type: text
         text: |
           Dasselbe Motiv kann über **Worte** erzählt werden oder über **Gesten**. Beim Kater ruft, lacht und weint Frau Berg,
-          im „Koffer“ sagen sie wenig: Die Schwester sieht ihn nicht an und schiebt ihm doch den Zucker hin, „so wie früher“.
+          im „Koffer“ sagen die Geschwister wenig: Die Schwester sieht ihn nicht an und schiebt ihm doch den Zucker hin, „so wie früher“.
           Daran siehst du, was zwischen den beiden noch da ist.
 
           **Merke: Beim Vergleichen fragst du, was die Figuren sagen, was sie tun und was sie verschweigen.**
@@ -87,16 +87,16 @@ blocks:
         points:
           - text: "Ich habe an Nina belegt, dass nicht gefragt wird: „Ihre Mutter fragte nichts“, sie stellt nur den Teller hin und dreht das Radio leiser."
             source: /motive/motive-vergleichen/#regel
-          - text: "Ich habe eine Gemeinsamkeit mit meiner Geschichte an je einer Stelle gezeigt. Beim „Koffer“ etwa: Die Schwester schiebt wortlos den Zucker hin."
+          - text: "Ich habe eine Gemeinsamkeit zwischen Ninas Geschichte und der gewählten an je einer Stelle gezeigt. Beim „Koffer“ etwa: Die Schwester schiebt wortlos den Zucker hin."
             source: /motive/motive-vergleichen/#regel
-          - text: "Ich habe einen Unterschied genannt, etwa: Herr Baum war elf Jahre fort, Nina kommt drei Tage früher zurück."
+          - text: "Ich habe einen Unterschied genannt, etwa: Herr Baum war elf Jahre fort, Nina war nur im Ferienlager."
             source: /motive/motive-vergleichen/#lesen
           - text: "Wenn ich den Kater gewählt habe, habe ich erklärt, was trotz Rufen, Lachen und Weinen gleich ist."
             source: /motive/motive-vergleichen/#lesen
         solution: |
           Zum Beispiel: „Elif, lies sie nach dem ‚Koffer‘. Beide Male kommt jemand heim, Nina ‚kam … zurück‘. Auch hier wird
           nicht viel gesagt: Die Mutter stellt einen Teller hin, die Schwester schiebt den Zucker herüber. Anders ist, dass
-          Herr Baum elf Jahre weg war, Nina nur drei Tage früher als geplant kommt.“
+          Herr Baum elf Jahre weg war, Nina nur im Ferienlager.“
 
           Wer den Kater wählt, muss erklären, was daran ähnlich ist, etwa die Wärme, obwohl dort laut gerufen wird.
         hint: Schau, was die Person zu Hause tut, ohne etwas zu sagen.

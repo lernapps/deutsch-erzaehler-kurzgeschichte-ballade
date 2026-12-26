@@ -67,7 +67,7 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "„{karte}“: Was geschieht hier im Kern? Schau auf {signal}: {grund}"
+            falschMerkmal: "„{karte}“: Was geschieht hier im Kern? {grund}"
             falschGattung: "„{karte}“ liegt nicht richtig: {unterschied}"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."

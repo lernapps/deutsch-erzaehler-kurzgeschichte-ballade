@@ -38,8 +38,8 @@ blocks:
             leer: noch leer
             gelegt: Satz gelegt.
             zurueck: Satz zurückgelegt.
-            falschZone: "„{abschnitt}“ passt nicht zu „{gewaehlt}“. {grund}"
-            falschFolge: "Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Schau auf „{abschnitt}“. {grund}"
+            falschZone: "Dieser Satz passt nicht zu „{gewaehlt}“: {abschnitt} {grund}"
+            falschFolge: "Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Schau auf diesen Satz: {abschnitt} {grund}"
             leereZone: "Bei {zone} fehlt noch ein Satz. {frage}"
             einHoehepunkt: Genau ein Satz gehört zum Wendepunkt.
             unbeantwortet: Lege zuerst alle Sätze.

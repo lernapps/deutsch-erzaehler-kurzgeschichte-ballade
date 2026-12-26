@@ -119,7 +119,7 @@ blocks:
       - type: open-task
         id: signale-begruenden
         task: |
-          In eurer Klassengruppe leitet Noor den Text unten weiter und schreibt: „Ist das heute wirklich passiert? Die
+          In eurer Klassengruppe leitet Noor den Text unten weiter und schreibt: „Ist das wirklich passiert? Die
           Marktstraße gibt's doch!“ Antworte Noor in drei bis vier Sätzen: Ist das ein Bericht?
         material:
           - type: text
