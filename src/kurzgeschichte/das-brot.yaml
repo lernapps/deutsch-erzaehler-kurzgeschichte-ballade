@@ -124,9 +124,8 @@ blocks:
           rejected: [{ answer: [{ "from": 4, "to": 4 }], seed: 1 }]
       - type: text
         text: |
-          **Was nicht gesagt wird:** Sie sagt nicht, was sie sieht, weil sie ihn nicht beschämen will. Er lügt, sie spielt mit,
-          und am nächsten Abend gibt sie ihm von ihrem Brot, statt ihm etwas vorzuwerfen. Darum geschieht beim Reden über den
-          Wind sehr viel: Beide wissen mehr, als sie aussprechen.
+          **Warum sie nichts sagt:** Sie will ihn nicht beschämen. Darum redet sie mit ihm über den Wind, obwohl beide
+          mehr wissen, als sie aussprechen.
   - type: section
     id: selbst-schreiben
     title: Jetzt du
@@ -144,14 +143,14 @@ blocks:
         points:
           - text: "Es passiert etwas: Er hat heimlich Brot gegessen und lügt, sie merkt es und spielt mit (etwa Z. 41 oder 73)."
             source: /kurzgeschichte/das-brot/#text
-          - text: "Am nächsten Abend gibt sie ihm ihre Scheiben und sagt, sie vertrage das Brot nicht (Z. 81–85): Sie verzichtet, ohne ihn bloßzustellen."
+          - text: "Am nächsten Abend gibt sie ihm ihre Scheiben und sagt, sie vertrage das Brot nicht (Z. 81–86): Sie verzichtet, ohne ihn bloßzustellen."
             source: /kurzgeschichte/das-brot/#text
           - text: "Das Ende fehlt nicht, es ist offen: Was die beiden voneinander wissen, sagt niemand, der Leser soll es selbst denken."
             source: /kurzgeschichte/aufbau/#regel
         solution: |
           Zum Beispiel: „Milan, unter dem Gerede über den Wind passiert viel: Der Mann hat heimlich Brot gegessen und lügt,
           und seine Frau merkt es (‚weil sie nicht ertragen konnte, dass er log‘, Zeile 41). Sie stellt ihn nicht zur Rede.
-          Am nächsten Abend gibt sie ihm vier Scheiben und sagt, sie vertrage das Brot nicht (Zeile 81 bis 85). So hilft sie
+          Am nächsten Abend gibt sie ihm vier Scheiben und sagt, sie vertrage das Brot nicht (Zeile 81 bis 86). So hilft sie
           ihm, ohne ihn zu beschämen. Und das Ende fehlt nicht: Dass sie sich erst nach einer Weile zu ihm setzt, sagt nicht,
           was sie denkt. Das sollst du selbst überlegen.“
         hint: Such erst, was der Mann tut und was er behauptet, und dann, was sie am nächsten Abend tut.

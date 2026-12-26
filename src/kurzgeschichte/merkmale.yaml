@@ -166,7 +166,7 @@ blocks:
         options:
           - text: "Ja, denn der Text ist kurz, hat wenige Figuren und spielt im Alltag einer Schule."
             correct: false
-            info: "Zwei Merkmale reichen hier nicht. Der Text ist auf eine Pointe zum Lachen gebaut."
+            info: "Diese Merkmale reichen hier nicht. Der Text ist auf eine Pointe zum Lachen gebaut."
           - text: "Nein, denn in einer Kurzgeschichte darf niemand sprechen."
             correct: false
             info: "In Kurzgeschichten wird oft viel gesprochen."

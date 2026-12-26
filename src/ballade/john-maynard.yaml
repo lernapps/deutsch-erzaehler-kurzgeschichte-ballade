@@ -19,7 +19,7 @@ blocks:
           Gleich am Anfang steht, dass John Maynard sie gerettet hat und gestorben ist. Lies trotzdem weiter und achte
           darauf, was dich dann noch spannt.
       - type: text
-        text: "Du kannst beim Lesen markieren, was wiederkehrt und wer ruft. Manche Rufe stehen in doppelten Anführungszeichen. Deine Markierungen bleiben auf deinem Gerät."
+        text: "Du kannst beim Lesen markieren, was wiederkehrt und wer ruft. Manche Rufe haben die Anführungszeichen zweimal hintereinander. Deine Markierungen bleiben auf deinem Gerät."
       - type: text
         text: "**John Maynard** von Theodor Fontane"
       - type: vue-component
@@ -125,14 +125,10 @@ blocks:
               **Lio** (ausgedacht): „Steuermann rettet alle. Auf dem Erie-See brannte ein Schiff. Der Steuermann steuerte es
               an den Strand und starb. Alle anderen überlebten. Steht alles drin, die Strophen braucht keiner.“
         points:
-          - text: "Zum Beispiel die Minuten, die herunterzählen (30, 20, 15, 10): Bei jeder Zahl frage ich mich, ob er es schafft."
+          - text: "Ein erstes Ding, das der Meldung fehlt, mit Vers und Wirkung (etwa die herunterzählenden Minuten: Bei jeder Zahl frage ich mich, ob er es schafft)."
             source: /ballade/john-maynard/#text
-          - text: "Oder das Rufen und Antworten („Noch da, John Maynard?“ – „Ja, Herr. Ich bin.“): Ich höre, dass er durchhält und was es ihn kostet."
+          - text: "Ein zweites, ebenfalls mit Vers und Wirkung (etwa „mit ersterbender Stimme: ‚Ja, Herr, ich halt’s‘“: Ich höre, was es ihn kostet; oder „Zehntausend folgen oder mehr“: Ich merke, was er der Stadt bedeutet)."
             source: /ballade/john-maynard/#text
-          - text: "Oder die Trauer der Stadt („Zehntausend folgen oder mehr“): Ich merke, was er den Menschen bedeutet."
-            source: /ballade/john-maynard/#text
-          - text: "Zwei davon reichen. Zu jedem steht in meiner Antwort ein Vers und eine Wirkung."
-            source: /ballade/john-maynard/#regel
         solution: |
           Zum Beispiel: „Lio, in der Meldung steht nur, was geschah. Die Ballade zählt herunter: ‚Und noch zehn Minuten bis
           Buffalo.‘ Ich frage mich bei jeder Zahl, ob er es schafft. Und sie lässt ihn antworten: ‚Ja, Herr, ich halt’s‘,

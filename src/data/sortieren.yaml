@@ -210,7 +210,7 @@
         id: s5,
         fach: anfang,
         text: "Es war einmal eine Müllerin, die hatte drei Siebe.",
-        hinweis: "Welche Wörter zeigen, um welche Textsorte es geht?",
+        hinweis: "Womit fängt der Satz an?",
         grenzfall: "beginnt typisch für ein Märchen: „Es war einmal“ kündigt an, dass erzählt wird.",
       }
     - {
