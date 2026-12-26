@@ -155,7 +155,7 @@ Keine neuen Fakten und Quellen nötig: alle neuen Texte sind ausgedacht.
 
 - [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
 - [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
@@ -178,12 +178,15 @@ Keine neuen Fakten und Quellen nötig: alle neuen Texte sind ausgedacht.
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit: Vorschau-PR offen, CI grün. Checkpoints Recherche und Plan bestätigt; Veröffentlichung und Merge liegen bei der
+Orchestrator-Session.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+0 Nachrichten des Creators; eine Freigabe der Orchestrator-Session zu Recherche und Plan.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Branchname und Zuständigkeit für den Merge: nach Auftrag statt nach Planvorlage.
+- Doppelte Anführungszeichen in „John Maynard“: wie in der Quelle belassen und auf der Seite benannt.
+- „Das Brot“, „Iss doch man eine mehr“: nur gegen Online-Fassungen geprüft.
