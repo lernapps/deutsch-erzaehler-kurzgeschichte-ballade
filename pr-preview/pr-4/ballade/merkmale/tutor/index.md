@@ -52,15 +52,15 @@ alle mitfiebern, und erklären, warum manche Gedichte sich zum Spielen eignen un
 
 ### Erzählen, dichten, spielen
 
-In den zwei Versen passiert etwas, jemand spricht, und die Zeilen reimen sich. Diese drei Seiten zusammen machen
+In diesen vier Versen passiert etwas, jemand spricht, und die Zeilen reimen sich. Diese drei Seiten zusammen machen
 die Ballade aus. **Erzählend** ist sie, weil es eine Handlung mit einem Höhepunkt gibt. **Lyrisch** ist sie, weil
-sie in Versen und Strophen steht und sich meist reimt. **Dramatisch** ist sie, weil Figuren in Rede und Gegenrede
+sie in Versen und Strophen steht und sich meist reimt. **Dramatisch** ist sie, weil Figuren oft in Rede und Gegenrede
 sprechen, als stünden sie auf der Bühne.
 
 Ein Liebesgedicht kann sich reimen, ohne eine Ballade zu sein, denn darin geschieht vielleicht gar nichts. Prüfe
 also alle drei Seiten einzeln.
 
-**Merke: Reim allein genügt nicht. Frag: Geschieht etwas, spricht jemand, sind es Verse?**
+**Merke: Reim allein genügt nicht. Frag: Geschieht etwas, spricht meist jemand, sind es Verse?**
 
 ### Die drei Seiten prüfen
 
@@ -74,11 +74,11 @@ also alle drei Seiten einzeln.
 
 ### Aufgabe drei-dinge
 
-- Aufgabe: „‚Wer ist da?‘ – ‚Ich! Lass mich ein, der Regen rinnt, ich bin allein.‘ Sie schob den Riegel nicht zurück.“ Was steckt alles darin?
+- Aufgabe: Was steckt alles in diesen Versen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Gespräch, eine Handlung und Reime – Richtig: „ein“ und „allein“ reimen sich, zwei sprechen, und etwas geschieht.
-  - ✗ Nur ein Gespräch wie im Theater, ohne jede Handlung – Am Ende wird auch erzählt, was sie tut, und die Zeilen reimen sich.
+  - ✓ Ein Gespräch, eine Handlung und Reime – Richtig: „ein“ und „allein“, „an“ und „aufgetan“ reimen sich, zwei sind beteiligt, eine Stimme spricht, und etwas geschieht.
+  - ✗ Nur ein Gespräch wie im Theater, ohne jede Handlung – Es wird auch erzählt, was sie tut, und die Verse reimen sich.
   - ✗ Nur eine Erzählung in Sätzen – Erzählt wird auch, aber die Rede und die Reime gehören ebenso dazu.
 - Lösung: Ein Gespräch, eine Handlung und Reime
 - Erklärung: Diese Mischung ist typisch für Balladen.

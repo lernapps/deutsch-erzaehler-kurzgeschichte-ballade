@@ -64,7 +64,7 @@ Erzählt jemand als „ich“ oder über „er“ und „sie“? Der **Ich-Erzä
 **Er-/Sie-Erzähler** erzählt über andere.
 
 Tückisch ist die wörtliche Rede: In „**Ich** komme gleich“, rief Ole, sagt nur Ole „ich“. Darum lass in Gedanken
-alles weg, was in Anführungszeichen steht. Steht dann noch „ich“ oder „wir“ da, auch als „mich“, „mir“, „mein“
+alles weg, was in Anführungszeichen steht, und auch Gedanken der Figuren („…, dachte sie“). Steht dann noch „ich“ oder „wir“ da, auch als „mich“, „mir“, „mein“
 oder „unser“, ist es die Ich-Form. Übrig bleibt „rief Ole“, also erzählt hier ein Er-/Sie-Erzähler.
 
 Die Form ändert auch die Wirkung. Ein Ich-Erzähler klingt nah und persönlich, weiß aber nur, was er selbst erlebt,
@@ -72,7 +72,7 @@ hört oder sich denkt. Ein Er-/Sie-Erzähler kann Abstand halten und mehr überb
 Haltestelle. Zur selben Zeit sah ihre Mutter zu Hause auf die Uhr.“ Mia als Ich-Erzählerin könnte das nicht sehen.
 Und auch ein „ich“ ist eine erfundene Figur, nicht die Autorin oder der Autor.
 
-**Merke: Lass die wörtliche Rede weg. Sagt die Stimme dann noch „ich“ oder „wir“, ist es die Ich-Form.**
+**Merke: Lass wörtliche Rede und Gedanken der Figuren weg. Sagt die Stimme dann noch „ich“ oder „wir“, ist es die Ich-Form.**
 
 ### Bestimmen und begründen
 
@@ -99,7 +99,7 @@ Jetzt liest du Sätze und Szenen selbst und bestimmst die Form.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ In Text 2 – Richtig: Außerhalb der Anführungszeichen sagt die Stimme „ich“.
   - ✗ In Text 1 – Das „Ich“ in Text 1 ruft Lena in wörtlicher Rede. Erzählt wird mit „rief Lena“.
-  - ✗ In Text 3 – Hier ruft nur Lena „mir“ und „ich“, in Anführungszeichen. Erzählt wird mit „sagte Lena“.
+  - ✗ In Text 3 – Hier sagt nur Lena „mir“ und „ich“, in Anführungszeichen. Erzählt wird mit „sagte Lena“.
 - Lösung: In Text 2
 - Erklärung: Wer spricht, sagt „ich“. Wer erzählt, erkennst du erst an den Wörtern außerhalb der Anführungszeichen.
 - Link: [../?via=tutor#wer-erzaehlt](../?via=tutor#wer-erzaehlt)
@@ -152,8 +152,7 @@ Jetzt liest du Sätze und Szenen selbst und bestimmst die Form.
   - Nr. 37: Wer erzählt, „ich“ oder jemand anderes? Ich-Erzähler · Er-/Sie-Erzähler - „Du schaffst das“, sagte Oma, und ich glaubte ihr kein Wort. - „Uns erwischt keiner“, flüsterte Pia ihrem Hund zu. - „Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose. - Wer den Zettel geschrieben hatte, ahnte Frau Lange noch nicht. - Niemand hatte mir gesagt, dass der Turm ohne Geländer war. - „Wo ist meine Brille?“, fragte der alte Herr Petrov. → Lösung: - „Du schaffst das“, sagte Oma, und ich glaubte ihr kein Wort. → Ich-Erzähler - „Uns erwischt keiner“, flüsterte Pia ihrem Hund zu. → Er-/Sie-Erzähler - „Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose. → Er-/Sie-Erzähler - Wer den Zettel geschrieben hatte, ahnte Frau Lange noch nicht. → Er-/Sie-Erzähler - Niemand hatte mir gesagt, dass der Turm ohne Geländer war. → Ich-Erzähler - „Wo ist meine Brille?“, fragte der alte Herr Petrov. → Er-/Sie-Erzähler
   - Nr. 38: Wer erzählt, „ich“ oder jemand anderes? Ich-Erzähler · Er-/Sie-Erzähler - Sie wusste nicht, warum ihr Fahrrad plötzlich blau war. - „Wo ist meine Brille?“, fragte der alte Herr Petrov. - Am Abend saßen wir auf dem Dach, und unsere Füße baumelten. - Niemand hatte mir gesagt, dass der Turm ohne Geländer war. - Ben kippte die Kiste um und zählte jede einzelne Murmel. - Dass der Hamster Klavier spielen konnte, überraschte sogar mich. → Lösung: - Sie wusste nicht, warum ihr Fahrrad plötzlich blau war. → Er-/Sie-Erzähler - „Wo ist meine Brille?“, fragte der alte Herr Petrov. → Er-/Sie-Erzähler - Am Abend saßen wir auf dem Dach, und unsere Füße baumelten. → Ich-Erzähler - Niemand hatte mir gesagt, dass der Turm ohne Geländer war. → Ich-Erzähler - Ben kippte die Kiste um und zählte jede einzelne Murmel. → Er-/Sie-Erzähler - Dass der Hamster Klavier spielen konnte, überraschte sogar mich. → Ich-Erzähler
   - Nr. 39: Wer erzählt, „ich“ oder jemand anderes? Ich-Erzähler · Er-/Sie-Erzähler - „Wo ist meine Brille?“, fragte der alte Herr Petrov. - „Uns erwischt keiner“, flüsterte Pia ihrem Hund zu. - Ben kippte die Kiste um und zählte jede einzelne Murmel. - Am Abend saßen wir auf dem Dach, und unsere Füße baumelten. - „Du schaffst das“, sagte Oma, und ich glaubte ihr kein Wort. - „Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose. → Lösung: - „Wo ist meine Brille?“, fragte der alte Herr Petrov. → Er-/Sie-Erzähler - „Uns erwischt keiner“, flüsterte Pia ihrem Hund zu. → Er-/Sie-Erzähler - Ben kippte die Kiste um und zählte jede einzelne Murmel. → Er-/Sie-Erzähler - Am Abend saßen wir auf dem Dach, und unsere Füße baumelten. → Ich-Erzähler - „Du schaffst das“, sagte Oma, und ich glaubte ihr kein Wort. → Ich-Erzähler - „Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose. → Er-/Sie-Erzähler
-  - Nr. 40: Wer erzählt, „ich“ oder jemand anderes? Ich-Erzähler · Er-/Sie-Erzähler - Mein Bruder behauptet, sein Goldfisch könne rechnen. - „Uns erwischt keiner“, flüsterte Pia ihrem Hund zu. - Ben kippte die Kiste um und zählte jede einzelne Murmel. - Am Abend saßen wir auf dem Dach, und unsere Füße baumelten. - Niemand hatte mir gesagt, dass der Turm ohne Geländer war. - „Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose. → Lösung: - Mein Bruder behauptet, sein Goldfisch könne rechnen. → Ich-Erzähler - „Uns erwischt keiner“, flüsterte Pia ihrem Hund zu. → Er-/Sie-Erzähler - Ben kippte die Kiste um und zählte jede einzelne Murmel. → Er-/Sie-Erzähler - Am Abend saßen wir auf dem Dach, und unsere Füße baumelten. → Ich-Erzähler - Niemand hatte mir gesagt, dass der Turm ohne Geländer war. → Ich-Erzähler - „Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose. → Er-/Sie-Erzähler
-- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe erzaehler-kamera
 
@@ -228,10 +227,10 @@ Jetzt liest du Sätze und Szenen selbst und bestimmst die Form.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Tom erzählt selbst: Außerhalb der wörtlichen Rede steht „ich“ statt „Tom“. Quelle: [/erzaehlform/ich-oder-er/#regel](../../../erzaehlform/ich-oder-er/#regel)
-  - P2 (Inhalt) Der Gedanke von Herr Yildiz und der Klavierhocker fehlen, denn Tom kann beides nicht wissen. Quelle: [/erzaehlform/ich-oder-er/#regel](../../../erzaehlform/ich-oder-er/#regel)
+  - P2 (Inhalt) Der Gedanke von Herrn Yildiz und der Klavierhocker fehlen, denn Tom kann beides nicht wissen. Quelle: [/erzaehlform/ich-oder-er/#regel](../../../erzaehlform/ich-oder-er/#regel)
   - P3 (Inhalt) Geblieben ist, was Tom sehen kann (Paket, schwer, zweimal abgesetzt) und was er sich dabei fragt. Quelle: [/erzaehlform/ich-oder-er/#regel](../../../erzaehlform/ich-oder-er/#regel)
   - P4 (Inhalt) Ich habe Dana erklärt: In der Ich-Form wissen die Leser nicht mehr als Tom, darum rätseln sie mit ihm. Quelle: [/erzaehlform/ich-oder-er/#regel](../../../erzaehlform/ich-oder-er/#regel)
-- Musterantwort: Zum Beispiel: „**Ich** stand am Fenster. Herr Yildiz schleppte ein großes Paket ins Haus und musste zweimal absetzen. Was konnte da so schwer sein? **Ich** drückte die Nase an die Scheibe.“ An Dana: „Den Gedanken von Herr Yildiz habe ich gestrichen, weil Tom ihn nicht hören kann. Jetzt wissen die Leser nur so viel wie Tom und rätseln mit ihm.“
+- Musterantwort: Zum Beispiel: „**Ich** stand am Fenster. Herr Yildiz schleppte ein großes Paket ins Haus und musste zweimal absetzen. Was konnte da so schwer sein? **Ich** drückte die Nase an die Scheibe.“ An Dana: „Den Gedanken von Herrn Yildiz habe ich gestrichen, weil Tom ihn nicht hören kann. Jetzt wissen die Leser nur so viel wie Tom und rätseln mit ihm.“
 - Tipp der App: Frag bei jedem Satz, ob Tom ihn vom Fenster aus sehen, hören oder selbst denken kann.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#umschreiben](../?via=tutor#umschreiben)

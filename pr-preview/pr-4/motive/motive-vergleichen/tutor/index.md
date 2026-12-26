@@ -65,6 +65,10 @@ Das Motiv ist dasselbe. Der Unterschied liegt darin, **wie** erzählt wird.
 
 - Aufgabe `unterschied` (unten)
 
+### Eine dritte Heimkehr
+
+- Aufgabe `heimkehr-vergleich` (unten)
+
 ### Aufgabe unterschied
 
 - Aufgabe: Worin unterscheidet sich die Stimmung der Ankunft am stärksten?
@@ -76,3 +80,18 @@ Das Motiv ist dasselbe. Der Unterschied liegt darin, **wie** erzählt wird.
 - Lösung: Im „Koffer“ ist alles gedämpft, beim Kater wird laut gerufen, gelacht und geweint und geschimpft.
 - Erklärung: Dasselbe Motiv kann ganz verschieden klingen.
 - Link: [../?via=tutor#unterschied](../?via=tutor#unterschied)
+
+### Aufgabe heimkehr-vergleich
+
+- Aufgabe: Für die Lesenacht will Elif Ninas Geschichte unten nach einer der beiden vorlesen, und zwar nach der, der sie ähnlicher ist. Schreib Elif in drei bis vier Sätzen, welche du wählst, und belege es.
+- Material:
+
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich nenne das Motiv Heimkehr und zeige an einer Stelle, dass Nina zurückkommt. Quelle: [/motive/motive-erkennen/#regel](../../../motive/motive-erkennen/#regel)
+  - P2 (Inhalt) Ich wähle eine der beiden Geschichten und vergleiche an je einer Stelle, wie die Ankunft erzählt wird (laut oder leise, gefragt oder geschwiegen, kleine Geste). Quelle: [/motive/motive-vergleichen/#lesen](../../../motive/motive-vergleichen/#lesen)
+  - P3 (Inhalt) Ich nenne auch einen Unterschied zwischen Ninas Geschichte und der gewählten. Quelle: [/motive/motive-vergleichen/#lesen](../../../motive/motive-vergleichen/#lesen)
+- Musterantwort: Zum Beispiel: „Elif, lies sie nach dem ‚Koffer‘. Beide Male kommt jemand heim, Nina ‚kam … zurück‘. Auch hier wird nicht viel gesagt: Die Mutter stellt einen Teller hin, die Schwester schiebt den Zucker herüber. Anders ist, dass Herr Baum elf Jahre weg war, Nina nur ein paar Tage.“ Wer den Kater wählt, muss erklären, was daran ähnlich ist, etwa die Wärme, obwohl dort laut gerufen wird.
+- Tipp der App: Schau, was die Person zu Hause tut, ohne etwas zu sagen.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#heimkehr-vergleich](../?via=tutor#heimkehr-vergleich)

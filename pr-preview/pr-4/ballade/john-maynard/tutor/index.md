@@ -51,16 +51,19 @@ schon am Anfang erfährst, wie es ausgeht. Das hilft dir, wenn du selbst etwas e
 Gleich am Anfang steht, dass John Maynard sie gerettet hat und gestorben ist. Lies trotzdem weiter und achte
 darauf, was dich dann noch spannt.
 
+Du kannst beim Lesen markieren, was wiederkehrt und wer ruft. Deine Markierungen bleiben auf deinem Gerät.
+
 **John Maynard** von Theodor Fontane
 
 Interaktiv: John Maynard! „Wer ist John Maynard?“ „John Maynard war unser Steuermann, Aushielt er bis er das Ufer gewann, Er hat uns gerettet, er trägt die Kron’, Er starb für uns, unsre Liebe sein Lohn. John Maynard.“ Die „Schwalbe“ fliegt über den Erie-See, Gischt schäumt um den Bug wie Flocken von Schnee, Von Detroit fliegt sie nach Buffalo – Die Herzen aber sind frei und froh, Und die Passagiere, mit Kindern und Frau’n Im Dämmerlicht schon das Ufer schau’n Und plaudernd an John Maynard heran Tritt alles: „Wie weit noch, Steuermann?“ Der schaut nach vorn und schaut in die Rund’: „Noch dreißig Minuten … Halbe Stund’.“ Alle Herzen sind froh, alle Herzen sind frei – Da klingt’s aus dem Schiffsraum her wie Schrei, „Feuer“ war es, was da klang, Ein Qualm aus Kajütt’ und Luke drang, Ein Qualm, dann Flammen lichterloh, Und noch zwanzig Minuten bis Buffalo. Und die Passagiere, buntgemengt, Am Bugspriet stehn sie zusammengedrängt, Am Bugspriet vorn ist noch Luft und Licht, Am Steuer aber lagert sich’s dicht, Und ein Jammern wird laut: „Wo sind wir? wo?“ Und noch fünfzehn Minuten bis Buffalo, Der Zugwind wächst, doch die Qualmwolke steht, Der Kapitän nach dem Steuer späht, Er sieht nicht mehr seinen Steuermann, Aber durchs Sprachrohr fragt er an: „Noch da, John Maynard?“ „Ja, Herr. Ich bin.“ „„Auf den Strand. In die Brandung.““ „Ich halte drauf hin.“ Und das Schiffsvolk jubelt: „Halt aus. Halloh.“ Und noch zehn Minuten bis Buffalo. „„Noch da, John Maynard?““ Und Antwort schallt’s Mit ersterbender Stimme: „Ja, Herr, ich halt’s“ Und in die Brandung, was Klippe was Stein, Jagt er die „Schwalbe“ mitten hinein, Soll Rettung kommen, so kommt sie nur so. Rettung: der Strand von Buffalo. Das Schiff geborsten. Das Feuer verschweelt. Gerettet alle. Nur Einer fehlt! Alle Glocken gehn; ihre Töne schwell’n Himmelan aus Kirchen und Kapell’n, Ein Klingen und Läuten, sonst schweigt die Stadt, Ein Dienst nur, den sie heute hat: Zehntausend folgen oder mehr Und kein Aug’ im Zuge, das tränenleer. Sie lassen den Sarg in Blumen hinab, Mit Blumen schließen sie das Grab, Und mit goldner Schrift in den Marmorstein Schreibt die Stadt ihren Dankspruch ein: „Hier ruht John Maynard. In Qualm und Brand, Hielt er das Steuer fest in der Hand, Er hat uns gerettet, er trägt die Kron’, Er starb für uns, unsre Liebe sein Lohn. John Maynard.“
 
 ### Wie die Spannung entsteht
 
-Weil du das Ende kennst, fragst du nicht mehr, **ob** alle gerettet werden, sondern **wie**. Die Ballade zählt
-die Minuten bis Buffalo herunter, und sie lässt Kapitän und Steuermann rufen und antworten, bis die Antwort mit
-„ersterbender Stimme“ kommt. Am **Höhepunkt**, der Stelle höchster Spannung, jagt Maynard das Schiff in die
-Brandung. Er ist verwandt mit dem Wendepunkt, an dem die Lage kippt.
+Weil du das Ende kennst, fragst du nicht mehr, **ob** es gut ausgeht, sondern **wie**. Eine Ballade kann dich dabei
+führen: mit Zeilen, die wiederkehren und sich dabei verändern, und mit Stimmen, die mitten im Geschehen rufen.
+
+Die Stelle höchster Spannung heißt **Höhepunkt**: Hier entscheidet sich, wie es ausgeht. Er ist verwandt mit dem
+Wendepunkt, an dem die Lage kippt. Such ihn gleich selbst.
 
 ### Handlung und Wirkung
 
@@ -167,9 +170,9 @@ Brandung. Er ist verwandt mit dem Wendepunkt, an dem die Lage kippt.
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Es fehlen die ablaufenden Minuten („Und noch zehn Minuten bis Buffalo“): Sie machen die Zeit knapp und spannend. Quelle: [/ballade/john-maynard/#regel](../../../ballade/john-maynard/#regel)
-  - P2 (Inhalt) Es fehlt das Rufen und Antworten („Noch da, John Maynard?“): Man hört, wie seine Stimme schwächer wird. Quelle: [/ballade/john-maynard/#regel](../../../ballade/john-maynard/#regel)
-  - P3 (Inhalt) Zu meinem zweiten Unterschied passt auch: „Gerettet alle. Nur Einer fehlt!“ So kurz trifft es härter als ein Satz mit Zahlen. Quelle: [/ballade/john-maynard/#text](../../../ballade/john-maynard/#text)
+  - P1 (Inhalt) Ich nenne zwei Dinge, die der Meldung fehlen (etwa die herunterzählenden Minuten, das Rufen und Antworten, die Trauer der Stadt). Quelle: [/ballade/john-maynard/#regel](../../../ballade/john-maynard/#regel)
+  - P2 (Inhalt) Jedes belege ich mit einem Vers, der im Gedicht steht. Quelle: [/ballade/john-maynard/#text](../../../ballade/john-maynard/#text)
+  - P3 (Inhalt) Zu jedem sage ich, was es beim Lesen bewirkt, nicht nur, dass es im Gedicht steht. Quelle: [/ballade/john-maynard/#regel](../../../ballade/john-maynard/#regel)
 - Musterantwort: Zum Beispiel: „Lio, in der Meldung steht nur, was geschah. Die Ballade zählt herunter: ‚Und noch zehn Minuten bis Buffalo.‘ Ich frage mich bei jeder Zahl, ob er es schafft. Und sie lässt ihn antworten: ‚Ja, Herr, ich halt’s‘, mit ersterbender Stimme. Da höre ich, was ihn das kostet.“
 - Tipp der App: Lies die Strophen mit den Minuten und den Rufen noch einmal laut.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.

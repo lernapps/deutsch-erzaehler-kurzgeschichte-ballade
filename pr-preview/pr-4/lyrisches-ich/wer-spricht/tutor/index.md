@@ -66,7 +66,7 @@ hat?**
 
 ### Ein Gedicht ohne „ich“
 
-**Der römische Brunnen** von Conrad Ferdinand Meyer
+**Der römische Brunnen** von Conrad Ferdinand Meyer. Markiere beim Lesen die Bilder, die du siehst.
 
 Interaktiv: Aufsteigt der Strahl und fallend gießt Er voll der Marmorschale Rund, Die, sich verschleiernd, überfließt In einer zweiten Schale Grund; Die zweite gibt, sie wird zu reich, Der dritten wallend ihre Flut, Und jede nimmt und gibt zugleich Und strömt und ruht.
 

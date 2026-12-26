@@ -48,7 +48,7 @@ Lage** etwas sagt. Das ist wie bei einer Sprachnachricht ohne Namen: Wenn du die
 
 ### Zu wem spricht die Stimme?
 
-Lies das Gedicht und überlege, mit wem die Stimme eigentlich redet.
+Lies das Gedicht und markiere, wen die Stimme anredet und wie es ihr geht.
 
 **Wandrers Nachtlied** von Johann Wolfgang von Goethe
 
@@ -95,7 +95,7 @@ erfinden. Vermuten darfst du, aber als Vermutung.
 - Aufgabe: Welche Stimmung passt am besten, und welcher Vers belegt sie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Fröhlich und dankbar, belegt mit dem Vers „Doppelt mit Erquickung füllest“ am Anfang – Die Erquickung ist eine Bitte, keine Freude, die schon da ist.
+  - ✗ Fröhlich und dankbar, belegt mit dem Vers „Doppelt mit Erquickung füllest“ am Anfang – Der Vers sagt, was der Angeredete kann, nicht dass die Stimme schon erquickt ist.
   - ✗ Friedlich, belegt mit „Süßer Friede“ – Den Frieden wünscht sich die Stimme erst. Sie hat ihn noch nicht.
   - ✓ Müde und sehnsüchtig, belegt mit „Ach ich bin des Treibens müde!“ – Richtig: Die Stimme ist müde und ruft nach Ruhe.
 - Lösung: Müde und sehnsüchtig, belegt mit „Ach ich bin des Treibens müde!“
@@ -108,7 +108,7 @@ erfinden. Vermuten darfst du, aber als Vermutung.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zu niemandem Bestimmten, und wann, bleibt offen. – Richtig: Es gibt kein „du“ und keine Zeitangabe. Auch das ist eine Antwort.
-  - ✗ Zum Wasser, denn es kommt am häufigsten vor. – Das Wasser wird beschrieben, nicht angeredet.
+  - ✗ Zum Wasser, denn um das Wasser geht es. – Das Wasser wird beschrieben, nicht angeredet.
   - ✗ Zum Dichter, am Mittag in Rom. – Weder ein Mittag noch eine Anrede stehen im Gedicht.
 - Lösung: Zu niemandem Bestimmten, und wann, bleibt offen.
 - Erklärung: Erfinde nichts dazu, was nicht im Gedicht steht.
@@ -124,7 +124,7 @@ erfinden. Vermuten darfst du, aber als Vermutung.
   - P1 (Inhalt) Nicht die Dichterin spricht, sondern das lyrische Ich: Über ihr Leben weiß man aus dem Gedicht nichts. Quelle: [/lyrisches-ich/wer-spricht/#regel](../../../lyrisches-ich/wer-spricht/#regel)
   - P2 (Inhalt) Tod, Mann, Abend und Küche stehen nicht im Gedicht. Als Vermutung wäre ein Tod möglich, sicher ist er nicht. Quelle: [/lyrisches-ich/sprechsituation/#regel](../../../lyrisches-ich/sprechsituation/#regel)
   - P3 (Inhalt) Im Gedicht steht: Jemand wartet auf jemanden, der nicht kommt (kalte Tasse, gezählte Schritte, „doch vor der Tür macht keiner Halt“). Quelle: [/lyrisches-ich/sprechsituation/#regel](../../../lyrisches-ich/sprechsituation/#regel)
-- Musterantwort: Zum Beispiel: „Kim, es spricht ein lyrisches Ich, nicht die Dichterin. Ein Todesfall steht nirgends, das ist nur eine Vermutung, und Abend und Küche auch nicht. Sicher ist: Das Ich wartet zu Hause auf jemanden, der nicht kommt. ‚Ich zähle jeden Schritt im Flur, / doch vor der Tür macht keiner Halt.‘ Es klingt einsam. Wer fehlt und warum, bleibt offen.“
+- Musterantwort: Zum Beispiel: „Kim, es spricht ein lyrisches Ich, nicht die Dichterin. Ein Todesfall steht nirgends, das ist nur eine Vermutung, und Abend und Küche auch nicht. Sicher ist: Das Ich wartet drinnen auf jemanden, der nicht kommt. ‚Ich zähle jeden Schritt im Flur, / doch vor der Tür macht keiner Halt.‘ Es klingt einsam. Wer fehlt und warum, bleibt offen.“
 - Tipp der App: Frag bei jedem Satz von Kim, ob du mit dem Finger darauf zeigen kannst.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#neues-gedicht](../?via=tutor#neues-gedicht)

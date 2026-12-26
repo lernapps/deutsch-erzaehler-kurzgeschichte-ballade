@@ -49,12 +49,15 @@ kann, versteht mehr, in Geschichten und manchmal auch am Küchentisch.
 
 ### Ein Rätsel zum Mitnehmen
 
-Ein Mann lügt seine Frau an, und sie merkt es. Warum widerspricht sie ihm nicht? Lies mit dieser Frage.
+Nachts steht eine Frau in der Küche und sieht etwas auf dem Tisch. Warum sagt sie nicht, was sie sieht? Lies mit dieser
+Frage.
 
 Wolfgang Borchert schrieb die Geschichte kurz nach dem Zweiten Weltkrieg. Damals war Essen sehr knapp, und
 Brot wurde abgezählt.
 
 ### Der Text
+
+Du kannst beim Lesen markieren, was dir auffällt, etwa den Wendepunkt. Deine Markierungen bleiben auf deinem Gerät.
 
 **Das Brot** von Wolfgang Borchert
 
@@ -62,9 +65,9 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 
 ### Fragen zum Text
 
-- Aufgabe `lage` (unten)
-
 - Aufgabe `kippt` (unten)
+
+- Aufgabe `lage` (unten)
 
 - Aufgabe `form-sicht` (unten)
 
@@ -75,18 +78,6 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 ### Jetzt du
 
 - Aufgabe `belege` (unten)
-
-### Aufgabe lage
-
-- Aufgabe: Die Frau sieht Krümel und Messer. Was weiß sie jetzt, und wie verhält sie sich?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie weiß, dass ihr Mann heimlich Brot gegessen hat, und deckt seine Ausrede. – Richtig: Sie spricht vom Wind und von der Dachrinne, statt ihn bloßzustellen.
-  - ✗ Sie glaubt, ein Fremder war im Haus, und will ihn mit ihrem Gerede vom Wind vertreiben. – Von einem Fremden ist keine Rede. Die Spuren zeigen, dass ihr Mann sich Brot geschnitten hat.
-  - ✗ Sie glaubt ihm und geht beruhigt schlafen. – Sie merkt ausdrücklich, dass er lügt. Lies, was sie über seine Stimme denkt.
-- Lösung: Sie weiß, dass ihr Mann heimlich Brot gegessen hat, und deckt seine Ausrede.
-- Erklärung: Was die Figuren sagen, ist nicht immer, was sie meinen.
-- Link: [../?via=tutor#lage](../?via=tutor#lage)
 
 ### Aufgabe kippt
 
@@ -100,9 +91,21 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 - Erklärung: Am Wendepunkt ändert sich, was eine Figur weiß oder tut.
 - Link: [../?via=tutor#kippt](../?via=tutor#kippt)
 
+### Aufgabe lage
+
+- Aufgabe: Die Frau sieht Krümel und Messer. Was weiß sie jetzt, und wie verhält sie sich?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Sie weiß, dass ihr Mann heimlich Brot gegessen hat, und deckt seine Ausrede. – Richtig: Sie spricht vom Wind und von der Dachrinne, statt ihn bloßzustellen.
+  - ✗ Sie glaubt, ein Fremder war im Haus, und will ihn mit ihrem Gerede vom Wind vertreiben. – Von einem Fremden ist keine Rede. Die Spuren zeigen, dass ihr Mann sich Brot geschnitten hat.
+  - ✗ Sie glaubt ihm und geht beruhigt schlafen. – Sie merkt ausdrücklich, dass er lügt. Lies, was sie über seine Stimme denkt.
+- Lösung: Sie weiß, dass ihr Mann heimlich Brot gegessen hat, und deckt seine Ausrede.
+- Erklärung: Was die Figuren sagen, ist nicht immer, was sie meinen.
+- Link: [../?via=tutor#lage](../?via=tutor#lage)
+
 ### Aufgabe form-sicht
 
-- Aufgabe: „Sie sieht doch schon alt aus, dachte er“ (Zeile 34). Und in Zeile 30 steht, was sie über ihn findet. Wie wird erzählt?
+- Aufgabe: „Aber das liegt vielleicht an den Haaren“ (Zeile 35) ist ein Gedanke von ihm. In Zeile 30 steht, was sie über ihn findet. Wie wird erzählt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er-/Sie-Form, und die Stimme sieht in beide hinein. – Richtig: Du erfährst die Gedanken von ihm und von ihr.

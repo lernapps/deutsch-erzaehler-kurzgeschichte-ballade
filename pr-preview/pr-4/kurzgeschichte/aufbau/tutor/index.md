@@ -49,7 +49,7 @@ weiterdenken sollst, und du kannst so auch selbst schreiben.
 
 ### Was bleibt auf der Kurve leer?
 
-Die Erzählkurve kennst du vielleicht schon: Einleitung, Spannungsaufbau, Höhepunkt, Schluss. Lege die Sätze aus „Der Anruf“ darauf. Passt alles?
+Die Erzählkurve kennst du vielleicht schon: Einleitung, Spannungsaufbau, Höhepunkt (in der Kurzgeschichte der Wendepunkt), Schluss. Lege die Sätze aus „Der Anruf“ darauf. Passt alles?
 
 - Aufgabe `erzaehlkurve` (unten)
 
@@ -188,10 +188,10 @@ bei „Der Anruf“ mit dem Foto. Der Wendepunkt kann auch ganz am Ende stehen.
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Vorstellung (Alter, Straße, Streit) soll weg: Der erste Satz steht mitten im Geschehen, etwa bei der Fahrkarte. Quelle: [/kurzgeschichte/aufbau/#regel](../../../kurzgeschichte/aufbau/#regel)
+  - P1 (Inhalt) Die Vorstellung (Alter, Straße, Streit) soll weg: Der erste Satz steht mitten im Geschehen, etwa damit, dass Lea eine Jacke aufhebt. Quelle: [/kurzgeschichte/aufbau/#regel](../../../kurzgeschichte/aufbau/#regel)
   - P2 (Inhalt) Der Fund der Fahrkarte ist der Wendepunkt und bleibt: Ab hier sieht Lea ihren Bruder anders. Quelle: [/kurzgeschichte/aufbau/#regel](../../../kurzgeschichte/aufbau/#regel)
   - P3 (Inhalt) Die Erklärung mit Praktikum und Lachen soll weg, weil sie alles auflöst: Der neue letzte Satz lässt offen, ob Paul zurückkommt. Quelle: [/kurzgeschichte/aufbau/#regel](../../../kurzgeschichte/aufbau/#regel)
-- Musterantwort: Zum Beispiel: „Liebe Samira, streich den Anfang über Lea und die Gartenstraße. Fang gleich an: ‚Die Fahrkarte rutschte aus Pauls Jacke, Montag, nur hin.‘ Die Fahrkarte ist dein Wendepunkt, lass sie. Die Erklärung beim Abendessen nimmst du raus, sonst bleibt nichts zum Denken. Als Schluss: ‚Paul schob den Teller weg und sah sie lange an.‘“
+- Musterantwort: Zum Beispiel: „Liebe Samira, streich den Anfang über Lea und die Gartenstraße. Fang gleich an: ‚Lea hob Pauls Jacke vom Boden auf.‘ Dann rutscht die Fahrkarte heraus, Montag, nur hin. Das ist dein Wendepunkt, lass ihn. Die Erklärung beim Abendessen nimmst du raus, sonst bleibt nichts zum Denken. Als Schluss: ‚Paul schob den Teller weg und sah sie lange an.‘“
 - Tipp der App: Frag bei jedem Satz, ob er dem Leser etwas erklärt, was er sich besser selbst erschließt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-anfang](../?via=tutor#eigener-anfang)

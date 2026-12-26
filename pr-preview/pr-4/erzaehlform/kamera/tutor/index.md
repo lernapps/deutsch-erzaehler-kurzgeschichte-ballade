@@ -210,14 +210,14 @@ Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du 
 
 ### Aufgabe sicht-umschreiben
 
-- Aufgabe: Eure Klasse dreht Jonas' Text als kurzen Film ohne Ton und ohne Erzählstimme. Schreib die Szene für Jonas so um, dass die Kamera alles aufnehmen kann, und sag ihm in einem Satz, was beim Zuschauen anders ist als beim Lesen.
+- Aufgabe: Eure Klasse dreht Jonas' Text als kurzen Film ohne Ton und ohne Erzählstimme. Schreib die Szene für Jonas so um, dass die Kamera alles aufnehmen kann, auch das, was Aylin verbergen will, und sag ihm in einem Satz, was beim Zuschauen anders ist als beim Lesen.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Kein Gefühlswort bleibt stehen: nicht „sauer“, „Angst“ oder „erleichtert“. Quelle: [/erzaehlform/kamera/#regel](../../../erzaehlform/kamera/#regel)
   - P2 (Inhalt) Ärger und Sorge sieht man an Zeichen, etwa am Blick aufs Handy oder an der Uhr. Quelle: [/erzaehlform/kamera/#regel](../../../erzaehlform/kamera/#regel)
-  - P3 (Inhalt) Die Erleichterung, die sie verbergen will, zeigt sich in zwei Zeichen, die sich widersprechen. Quelle: [/erzaehlform/kamera/#regel](../../../erzaehlform/kamera/#regel)
+  - P3 (Inhalt) Man merkt, dass sie erleichtert ist und es verstecken will, etwa an zwei Zeichen, die nicht zusammenpassen. Quelle: [/erzaehlform/kamera/#regel](../../../erzaehlform/kamera/#regel)
   - P4 (Inhalt) Mein Satz an Jonas sagt: Die Zuschauer müssen die Gefühle selbst deuten und können sich dabei irren. Quelle: [/erzaehlform/kamera/#regel](../../../erzaehlform/kamera/#regel)
 - Musterantwort: Zum Beispiel: „Aylin steht vor dem Kino. Sie schaut auf die Uhr, dann aufs Handy, dann wieder die Straße hinunter und tritt gegen eine Dose. Ben kommt angelaufen. Ihre Schultern sinken, sie atmet aus. Dann verschränkt sie die Arme und schaut weg.“ An Jonas: „Beim Lesen erfährst du, was sie fühlt. Im Film musst du es aus Uhr, Schultern und Armen erraten und kannst auch danebenliegen.“
 - Tipp der App: Ersetze jedes Gefühl durch etwas, das man an Händen, Gesicht oder Körper sehen kann.
