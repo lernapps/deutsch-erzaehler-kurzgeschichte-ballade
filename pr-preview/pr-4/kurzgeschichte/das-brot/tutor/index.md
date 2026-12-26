@@ -75,6 +75,10 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 
 - Aufgabe `marking-exercise` (unten)
 
+**Was nicht gesagt wird:** Sie sagt nicht, was sie sieht, weil sie ihn nicht beschämen will. Er lügt, sie spielt mit,
+und am nächsten Abend gibt sie ihm von ihrem Brot, statt ihm etwas vorzuwerfen. Darum geschieht beim Reden über den
+Wind sehr viel: Beide wissen mehr, als sie aussprechen.
+
 ### Jetzt du
 
 - Aufgabe `belege` (unten)
@@ -86,7 +90,7 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Als sie den Brotteller, das Messer und die Krümel sieht. – Richtig: Ab jetzt weiß sie, dass er heimlich gegessen hat, und muss entscheiden, was sie sagt.
   - ✗ Als sie aufwacht und auf die Uhr achtet. – Da weiß sie noch nichts. Etwas stört sie, aber nichts hat sich geändert.
-  - ✗ Als beide wieder im Bett liegen und vom Wind reden. – Da hat sie sich längst entschieden mitzuspielen.
+  - ✗ Als beide wieder im Bett liegen und über den Wind draußen reden. – Da hat sie sich längst entschieden mitzuspielen.
 - Lösung: Als sie den Brotteller, das Messer und die Krümel sieht.
 - Erklärung: Am Wendepunkt ändert sich, was eine Figur weiß oder tut.
 - Link: [../?via=tutor#kippt](../?via=tutor#kippt)
@@ -120,7 +124,7 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 - Aufgabe: Was tut die Frau am nächsten Abend, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie stellt ihn beim Abendbrot wegen der nächtlichen Lüge zur Rede und verlangt eine Entschuldigung. – Kein Vorwurf steht da. Sie spricht vom Abendbrot.
+  - ✗ Sie stellt ihn wegen der Lüge zur Rede, damit er sich entschuldigt. – Kein Vorwurf steht da. Sie spricht vom Abendbrot.
   - ✗ Sie isst selbst vier Scheiben, um ihm zu zeigen, dass es reicht. – Sie schiebt ihm das Brot hin und isst selbst weniger.
   - ✓ Sie gibt ihm eine Scheibe mehr und behauptet, sie vertrage das Brot nicht. – Richtig: Sie verzichtet, damit er satt wird, und verschont sein Gesicht.
 - Lösung: Sie gibt ihm eine Scheibe mehr und behauptet, sie vertrage das Brot nicht.

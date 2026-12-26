@@ -61,6 +61,9 @@ Anfang, wer da reitet, und berichtet am Ende, wie es ausgeht. Der **Sohn** ruft 
 antwortet mit Erklärungen aus der Natur, und was in Anführungszeichen steht, sagt der **Erlkönig**. So wird aus
 der Erzählung eine Szene wie auf der Bühne, in der zwei dasselbe verschieden wahrnehmen.
 
+Wer recht hat, entscheidet der Text nicht: Der Vater erklärt alles natürlich, das Kind sieht und hört den
+Erlkönig, und am Ende ist das Kind tot.
+
 ### Stimmen und Figuren
 
 - Aufgabe `sortieren` (unten)
@@ -211,7 +214,7 @@ fast alles aus seinen eigenen Worten oder aus dem, was das Kind sieht.
   - P1 (Inhalt) Ich habe gesagt: Das Wort Fieber steht nicht im Text, die Fieber-Deutung ist möglich, aber nicht sicher. Quelle: [/ballade/erlkoenig/#text](../../../ballade/erlkoenig/#text)
   - P2 (Inhalt) Ich habe mit einem Vers belegt, was der Vater wahrnimmt (Nebel, Wind oder alte Weiden). Quelle: [/ballade/erlkoenig/#text](../../../ballade/erlkoenig/#text)
   - P3 (Inhalt) Ich habe mit einem Vers belegt, was das Kind wahrnimmt oder wie es ausgeht („das Kind war tot“). Quelle: [/ballade/erlkoenig/#text](../../../ballade/erlkoenig/#text)
-  - P4 (Inhalt) Meine Sprechweise für den Erlkönig passt zu meiner Deutung und ich sage warum. Quelle: [/ballade/erlkoenig/#regel](../../../ballade/erlkoenig/#regel)
+  - P4 (Inhalt) Ich habe gesagt, wie der Erlkönig klingt und was das bedeutet: Eine eigene Stimme lässt offen, ob es ihn gibt. Spricht ihn das Kind, ist es die Fieber-Deutung. Quelle: [/ballade/erlkoenig/#regel](../../../ballade/erlkoenig/#regel)
 - Musterantwort: Zum Beispiel: „Paul, sicher ist das nicht. Der Vater sieht nur einen ‚Nebelstreif‘ und ‚alte Weiden‘, das spricht für deine Idee. Aber das Kind hört den König versprechen und ruft ‚jetzt fasst er mich an‘, und am Ende ‚das Kind war tot‘. Ich würde den König von einer eigenen, leisen Stimme sprechen lassen: Dann bleibt offen, ob es ihn gibt.“ Wer Pauls Vorschlag folgt, kann das auch begründen, muss aber dieselben Verse nennen und sagen, dass der Text es offenlässt.
 - Tipp der App: Such zuerst, was der Vater sieht, und dann, was das Kind hört.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.

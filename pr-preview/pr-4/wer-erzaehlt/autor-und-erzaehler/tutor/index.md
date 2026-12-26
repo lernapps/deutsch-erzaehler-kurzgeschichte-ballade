@@ -161,7 +161,7 @@ Küchentisch, als sie den Satz schrieb.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Er wohnt selbst in einem Altenheim und verschweigt das in der Schule. – Das verrät der Satz nicht. Er gehört zur erzählten Welt.
   - ✓ Er hat eine alte Figur erfunden und lässt sie aus ihrem Leben erzählen. – Richtig: Autor und Erzählstimme müssen nichts gemeinsam haben.
-  - ✗ Er hat beim Schreiben einen Fehler gemacht, denn ein „ich“ im Text muss immer zum Alter des Autors passen. – Eine Erzählstimme darf jedes Alter haben, auch achtzig.
+  - ✗ Er hat sich vertan, denn das „ich“ muss so alt sein wie der Autor. – Eine Erzählstimme darf jedes Alter haben, auch achtzig.
 - Lösung: Er hat eine alte Figur erfunden und lässt sie aus ihrem Leben erzählen.
 - Erklärung: Eine Autorin oder ein Autor darf jede Stimme erfinden, jünger, älter oder auch ein Tier.
 - Link: [../?via=tutor#alte-stimme](../?via=tutor#alte-stimme)

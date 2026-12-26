@@ -60,7 +60,7 @@ Interaktiv: Der du von dem Himmel bist, Alles Leid und Schmerzen stillest, Den, 
 
 ### Die Sprechsituation
 
-Die Stimme redet mit dem „Süßen Frieden“, als wäre er eine Person. Wer so fragt, erschließt die
+Die Stimme redet mit dem „Süßen Frieden“, als wäre er eine Person. Zu wem sie spricht, gehört zur
 **Sprechsituation**: **Wer** spricht, **zu wem**, **wo und wann**, in welcher **Lage** und mit welcher **Stimmung**?
 Die Antworten holst du aus den Versen: eine Anrede zeigt, an wen sich die Stimme wendet, und Wörter wie „müde“
 zeigen, wie es ihr geht. Nicht alles steht da. Manche Frage bleibt offen, und dann sagst du das, statt etwas zu
@@ -104,11 +104,11 @@ erfinden. Vermuten darfst du, aber als Vermutung.
 
 ### Aufgabe brunnen-fragen
 
-- Aufgabe: In Meyers „Der römische Brunnen“ beschreibt eine Stimme, wie das Wasser von Schale zu Schale fließt. Ein „du“ und eine Uhrzeit kommen nicht vor. Zu wem spricht die Stimme dort, und wann?
+- Aufgabe: Zu wem spricht die Stimme in diesem Gedicht, und wann?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zu niemandem Bestimmten, und wann, bleibt offen. – Richtig: Es gibt kein „du“ und keine Zeitangabe. Auch das ist eine Antwort.
-  - ✗ Zum Wasser, denn um das Wasser geht es. – Das Wasser wird beschrieben, nicht angeredet.
+  - ✗ Zum Wasser, denn das ganze Gedicht handelt vom Wasser. – Das Wasser wird beschrieben, nicht angeredet.
   - ✗ Zum Dichter, am Mittag in Rom. – Weder ein Mittag noch eine Anrede stehen im Gedicht.
 - Lösung: Zu niemandem Bestimmten, und wann, bleibt offen.
 - Erklärung: Erfinde nichts dazu, was nicht im Gedicht steht.

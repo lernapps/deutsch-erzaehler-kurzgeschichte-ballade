@@ -87,8 +87,8 @@ kann von vorn bis hinten erfunden sein.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ An Text B, denn die Stimme weiß, was Jonas denkt und was die Mutter nicht ahnt. – Richtig: Gefragt hat ihn niemand. So etwas weiß nur eine erfundene Stimme.
-  - ✗ An der Fünf in Mathe in Text B, denn über Schulnoten dürfen Zeitungen in einem Bericht gar nicht schreiben. – Auch ein Bericht kann von Noten handeln. Auf das Thema allein kommt es nicht an.
-  - ✗ An der Länge von Text A, denn Berichte sind immer die kürzeren Texte. – Berichte können lang sein, Erzählungen kurz. Die Länge sagt nichts.
+  - ✗ An der Fünf in Mathe in Text B, denn Noten stehen nie in Berichten. – Auch ein Bericht kann von Noten handeln. Auf das Thema allein kommt es nicht an.
+  - ✗ An der Länge von Text A, denn ein Bericht ist immer kürzer als eine Erzählung. – Berichte können lang sein, Erzählungen kurz. Die Länge sagt nichts.
 - Lösung: An Text B, denn die Stimme weiß, was Jonas denkt und was die Mutter nicht ahnt.
 - Erklärung: Text A nennt, was jemand prüfen kann, mit Zeit, Ort und Quelle. Text B schaut in Köpfe.
 - Link: [../?via=tutor#textpaar-signal](../?via=tutor#textpaar-signal)

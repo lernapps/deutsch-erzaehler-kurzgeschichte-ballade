@@ -51,7 +51,7 @@ schon am Anfang erfährst, wie es ausgeht. Das hilft dir, wenn du selbst etwas e
 Gleich am Anfang steht, dass John Maynard sie gerettet hat und gestorben ist. Lies trotzdem weiter und achte
 darauf, was dich dann noch spannt.
 
-Du kannst beim Lesen markieren, was wiederkehrt und wer ruft. Deine Markierungen bleiben auf deinem Gerät.
+Du kannst beim Lesen markieren, was wiederkehrt und wer ruft. Manche Rufe stehen in doppelten Anführungszeichen. Deine Markierungen bleiben auf deinem Gerät.
 
 **John Maynard** von Theodor Fontane
 
@@ -145,8 +145,8 @@ Wendepunkt, an dem die Lage kippt. Such ihn gleich selbst.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ohne sie fehlte der Takt der ablaufenden Zeit, der die Spannung steigert. – Richtig: Die kleiner werdende Zahl drängt zum Höhepunkt.
-  - ✗ Ohne sie ginge nichts verloren als die Auskunft, wie viele Meilen es noch bis nach Buffalo sind. – Die Zeilen nennen Minuten, nicht Meilen, und sie kehren wieder. Das hat eine Wirkung.
-  - ✗ Ohne sie wäre die Ballade keine Ballade mehr, sondern ein Gespräch. – Erzählung und Verse blieben. Es fehlte aber die Wirkung der wiederkehrenden Zeile.
+  - ✗ Es fehlte bloß die Auskunft, wie weit es noch ist. – Die Zeilen kehren mit immer kleinerer Zahl wieder. Das hat eine Wirkung.
+  - ✗ Ohne sie wäre die Ballade keine Ballade mehr, sondern nur noch ein langes Gespräch. – Erzählung und Verse blieben. Es fehlte aber die Wirkung der wiederkehrenden Zeile.
 - Lösung: Ohne sie fehlte der Takt der ablaufenden Zeit, der die Spannung steigert.
 - Erklärung: Wiederholungen mit kleinen Änderungen bauen Spannung auf.
 - Link: [../?via=tutor#countdown](../?via=tutor#countdown)
@@ -156,8 +156,8 @@ Wendepunkt, an dem die Lage kippt. Such ihn gleich selbst.
 - Aufgabe: Schon der Anfang verrät, dass John Maynard das Schiff gerettet hat und gestorben ist. Was bewirkt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Spannung ist weg, deshalb ist die Strophe ein Fehler. – Die Spannung verschiebt sich: Du fragst nicht ob, sondern wie.
-  - ✗ Du erfährst dadurch schon vorher ganz genau, was der Steuermann im Feuer beim Steuern denkt und fühlt. – Gedanken nennt der Anfang nicht.
+  - ✗ Die Spannung ist damit ganz weg. – Die Spannung verschiebt sich: Du fragst nicht ob, sondern wie.
+  - ✗ Du erfährst vorher, was der Steuermann beim Steuern denkt. – Gedanken nennt der Anfang nicht.
   - ✓ Du liest mit der Frage, wie er das geschafft hat, und ahnst bei jeder Minute, was es kostet. – Richtig: Wissen macht die Minuten noch schwerer.
 - Lösung: Du liest mit der Frage, wie er das geschafft hat, und ahnst bei jeder Minute, was es kostet.
 - Erklärung: Ein vorweggenommenes Ende lenkt den Blick auf das Wie.
@@ -170,9 +170,10 @@ Wendepunkt, an dem die Lage kippt. Such ihn gleich selbst.
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich nenne zwei Dinge, die der Meldung fehlen (etwa die herunterzählenden Minuten, das Rufen und Antworten, die Trauer der Stadt). Quelle: [/ballade/john-maynard/#regel](../../../ballade/john-maynard/#regel)
-  - P2 (Inhalt) Jedes belege ich mit einem Vers, der im Gedicht steht. Quelle: [/ballade/john-maynard/#text](../../../ballade/john-maynard/#text)
-  - P3 (Inhalt) Zu jedem sage ich, was es beim Lesen bewirkt, nicht nur, dass es im Gedicht steht. Quelle: [/ballade/john-maynard/#regel](../../../ballade/john-maynard/#regel)
+  - P1 (Inhalt) Zum Beispiel die Minuten, die herunterzählen (30, 20, 15, 10): Bei jeder Zahl frage ich mich, ob er es schafft. Quelle: [/ballade/john-maynard/#text](../../../ballade/john-maynard/#text)
+  - P2 (Inhalt) Oder das Rufen und Antworten („Noch da, John Maynard?“ – „Ja, Herr. Ich bin.“): Ich höre, dass er durchhält und was es ihn kostet. Quelle: [/ballade/john-maynard/#text](../../../ballade/john-maynard/#text)
+  - P3 (Inhalt) Oder die Trauer der Stadt („Zehntausend folgen oder mehr“): Ich merke, was er den Menschen bedeutet. Quelle: [/ballade/john-maynard/#text](../../../ballade/john-maynard/#text)
+  - P4 (Inhalt) Zwei davon reichen. Zu jedem steht in meiner Antwort ein Vers und eine Wirkung. Quelle: [/ballade/john-maynard/#regel](../../../ballade/john-maynard/#regel)
 - Musterantwort: Zum Beispiel: „Lio, in der Meldung steht nur, was geschah. Die Ballade zählt herunter: ‚Und noch zehn Minuten bis Buffalo.‘ Ich frage mich bei jeder Zahl, ob er es schafft. Und sie lässt ihn antworten: ‚Ja, Herr, ich halt’s‘, mit ersterbender Stimme. Da höre ich, was ihn das kostet.“
 - Tipp der App: Lies die Strophen mit den Minuten und den Rufen noch einmal laut.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.

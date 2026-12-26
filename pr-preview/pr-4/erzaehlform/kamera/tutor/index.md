@@ -71,7 +71,7 @@ und selbst deuten, das kann spannend sein. Innen und fern erzählt Gefühle nur 
 
 Interaktiv: Die Szene „Der letzte Bus“ in mehreren Fassungen, zum Beispiel von innen: „Ich schämte mich.“ Von außen steht nur da, was man sieht: das Mädchen zieht das Handy aus der Tasche.
 
-Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann zurück auf innen und den Abstand auf fern (von außen und fern gibt es diese Szene nicht): Jetzt erzählt die Stimme einen ganzen Winter auf einmal.
+Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann zurück auf innen und den Abstand auf fern, die Sicht bleibt innen: Jetzt erzählt die Stimme einen ganzen Winter auf einmal.
 
 ### Kamera einstellen
 
@@ -200,10 +200,10 @@ Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du 
 - Aufgabe: Ein Autor will, dass du selbst rätselst, warum ein Mann nachts im Garten gräbt. Welche Einstellung und Begründung passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sicht innen, weil du dann alle Gedanken des Mannes mitliest. – Dann wüsstest du sofort, warum er gräbt. Es gäbe nichts zu rätseln.
+  - ✗ Sicht innen, weil du dann seine Gedanken liest und mit ihm zusammen weiter rätseln kannst. – Dann wüsstest du sofort, warum er gräbt. Es gäbe nichts zu rätseln.
   - ✓ Sicht außen, weil du nur sein Verhalten siehst und den Grund selbst erschließen musst. – Richtig: Außensicht lässt die Gründe offen.
   - ✗ Sicht innen, weil die Außensicht nichts Spannendes zeigen kann. – Gerade verschwiegene Gründe machen neugierig.
-  - ✗ Sicht außen, weil dann die Autorin oder der Autor selbst mit eigenen Augen in den nächtlichen Garten schaut. – Die Kamera steht in der erzählten Welt. Der Mensch, der schreibt, bleibt draußen.
+  - ✗ Sicht außen, weil dann der Autor selbst in den Garten schaut. – Die Kamera steht in der erzählten Welt. Der Mensch, der schreibt, bleibt draußen.
 - Lösung: Sicht außen, weil du nur sein Verhalten siehst und den Grund selbst erschließen musst.
 - Erklärung: Die Sicht entscheidet, wie viel du über die Gründe einer Figur erfährst.
 - Link: [../?via=tutor#welche-kamera](../?via=tutor#welche-kamera)

@@ -77,9 +77,9 @@ also alle drei Seiten einzeln.
 - Aufgabe: Was steckt alles in diesen Versen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Gespräch, eine Handlung und Reime – Richtig: „ein“ und „allein“, „an“ und „aufgetan“ reimen sich, zwei sind beteiligt, eine Stimme spricht, und etwas geschieht.
-  - ✗ Nur ein Gespräch wie im Theater, ohne jede Handlung – Es wird auch erzählt, was sie tut, und die Verse reimen sich.
-  - ✗ Nur eine Erzählung in Sätzen – Erzählt wird auch, aber die Rede und die Reime gehören ebenso dazu.
+  - ✓ Ein Gespräch, eine Handlung und Reime – Richtig: „ein“ und „allein“, „an“ und „aufgetan“ reimen sich, jemand bittet um Einlass, und sie öffnet die Tür.
+  - ✗ Ein Gespräch und Reime, aber keine Handlung – Es wird auch erzählt, was sie tut, und die Verse reimen sich.
+  - ✗ Eine Handlung und Reime, aber niemand spricht – Lies die ersten beiden Verse: Da spricht jemand.
 - Lösung: Ein Gespräch, eine Handlung und Reime
 - Erklärung: Diese Mischung ist typisch für Balladen.
 - Link: [../?via=tutor#drei-dinge](../?via=tutor#drei-dinge)
@@ -136,10 +136,10 @@ also alle drei Seiten einzeln.
 - Aufgabe: „Der Müller lief die ganze Nacht, / er hat das Kind nach Haus gebracht.“ So geht es über sechs Strophen, doch niemand spricht. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Keine Ballade, denn ohne wörtliche Rede gibt es keine. – Rede ist häufig, aber nicht der einzige Teil. Handlung und Gedichtform sind hier da.
-  - ✗ Ganz sicher eine Ballade, denn ein langes Gedicht in sechs Strophen, das sich durchgehend reimt, ist immer eine. – Reime allein reichen nicht. Entscheidend ist auch die Handlung.
-  - ✓ Sie erzählt und ist ein Gedicht, nur die Rede fehlt: Sie hat zwei der drei Seiten einer Ballade. – Richtig: So kannst du genau begründen, was dafür und was dagegen spricht.
-- Lösung: Sie erzählt und ist ein Gedicht, nur die Rede fehlt: Sie hat zwei der drei Seiten einer Ballade.
+  - ✗ Keine Ballade, denn ohne wörtliche Rede, in der Figuren sprechen, gibt es überhaupt keine Ballade. – Rede ist häufig, aber nicht der einzige Teil. Handlung und Gedichtform sind hier da.
+  - ✗ Ganz sicher eine Ballade, denn jedes lange Gedicht, das sich reimt, ist eine. – Reime allein reichen nicht. Entscheidend ist auch die Handlung.
+  - ✓ Wahrscheinlich eine Ballade: Sie erzählt in Versen. Rede ist häufig, aber nicht Pflicht. – Richtig: Handlung und Verse sind da. Im Merksatz steht „spricht meist jemand“.
+- Lösung: Wahrscheinlich eine Ballade: Sie erzählt in Versen. Rede ist häufig, aber nicht Pflicht.
 - Erklärung: Prüfe jedes der drei Felder einzeln.
 - Link: [../?via=tutor#nur-reim](../?via=tutor#nur-reim)
 
