@@ -75,9 +75,8 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 
 - Aufgabe `marking-exercise` (unten)
 
-**Was nicht gesagt wird:** Sie sagt nicht, was sie sieht, weil sie ihn nicht beschämen will. Er lügt, sie spielt mit,
-und am nächsten Abend gibt sie ihm von ihrem Brot, statt ihm etwas vorzuwerfen. Darum geschieht beim Reden über den
-Wind sehr viel: Beide wissen mehr, als sie aussprechen.
+**Warum sie nichts sagt:** Sie will ihn nicht beschämen. Darum redet sie mit ihm über den Wind, obwohl beide
+mehr wissen, als sie aussprechen.
 
 ### Jetzt du
 
@@ -153,9 +152,9 @@ Wind sehr viel: Beide wissen mehr, als sie aussprechen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Es passiert etwas: Er hat heimlich Brot gegessen und lügt, sie merkt es und spielt mit (etwa Z. 41 oder 73). Quelle: [/kurzgeschichte/das-brot/#text](../../../kurzgeschichte/das-brot/#text)
-  - P2 (Inhalt) Am nächsten Abend gibt sie ihm ihre Scheiben und sagt, sie vertrage das Brot nicht (Z. 81–85): Sie verzichtet, ohne ihn bloßzustellen. Quelle: [/kurzgeschichte/das-brot/#text](../../../kurzgeschichte/das-brot/#text)
+  - P2 (Inhalt) Am nächsten Abend gibt sie ihm ihre Scheiben und sagt, sie vertrage das Brot nicht (Z. 81–86): Sie verzichtet, ohne ihn bloßzustellen. Quelle: [/kurzgeschichte/das-brot/#text](../../../kurzgeschichte/das-brot/#text)
   - P3 (Inhalt) Das Ende fehlt nicht, es ist offen: Was die beiden voneinander wissen, sagt niemand, der Leser soll es selbst denken. Quelle: [/kurzgeschichte/aufbau/#regel](../../../kurzgeschichte/aufbau/#regel)
-- Musterantwort: Zum Beispiel: „Milan, unter dem Gerede über den Wind passiert viel: Der Mann hat heimlich Brot gegessen und lügt, und seine Frau merkt es (‚weil sie nicht ertragen konnte, dass er log‘, Zeile 41). Sie stellt ihn nicht zur Rede. Am nächsten Abend gibt sie ihm vier Scheiben und sagt, sie vertrage das Brot nicht (Zeile 81 bis 85). So hilft sie ihm, ohne ihn zu beschämen. Und das Ende fehlt nicht: Dass sie sich erst nach einer Weile zu ihm setzt, sagt nicht, was sie denkt. Das sollst du selbst überlegen.“
+- Musterantwort: Zum Beispiel: „Milan, unter dem Gerede über den Wind passiert viel: Der Mann hat heimlich Brot gegessen und lügt, und seine Frau merkt es (‚weil sie nicht ertragen konnte, dass er log‘, Zeile 41). Sie stellt ihn nicht zur Rede. Am nächsten Abend gibt sie ihm vier Scheiben und sagt, sie vertrage das Brot nicht (Zeile 81 bis 86). So hilft sie ihm, ohne ihn zu beschämen. Und das Ende fehlt nicht: Dass sie sich erst nach einer Weile zu ihm setzt, sagt nicht, was sie denkt. Das sollst du selbst überlegen.“
 - Tipp der App: Such erst, was der Mann tut und was er behauptet, und dann, was sie am nächsten Abend tut.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)

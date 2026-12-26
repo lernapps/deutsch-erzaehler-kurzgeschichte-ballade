@@ -52,15 +52,15 @@ alle mitfiebern, und erklären, warum manche Gedichte sich zum Spielen eignen un
 
 ### Erzählen, dichten, spielen
 
-In diesen vier Versen passiert etwas, jemand spricht, und die Zeilen reimen sich. Diese drei Seiten zusammen machen
-die Ballade aus. **Erzählend** ist sie, weil es eine Handlung mit einem Höhepunkt gibt. **Lyrisch** ist sie, weil
+In diesen vier Versen passiert etwas, jemand spricht, und die Zeilen reimen sich. Diese drei Seiten gehören zur
+Ballade, die Rede kommt meistens vor, muss aber nicht. **Erzählend** ist sie, weil es eine Handlung mit einem Höhepunkt gibt. **Lyrisch** ist sie, weil
 sie in Versen und Strophen steht und sich meist reimt. **Dramatisch** ist sie, weil Figuren oft in Rede und Gegenrede
 sprechen, als stünden sie auf der Bühne.
 
 Ein Liebesgedicht kann sich reimen, ohne eine Ballade zu sein, denn darin geschieht vielleicht gar nichts. Prüfe
 also alle drei Seiten einzeln.
 
-**Merke: Reim allein genügt nicht. Frag: Geschieht etwas, spricht meist jemand, sind es Verse?**
+**Merke: Reim allein genügt nicht. Frag: Geschieht etwas? Sind es Verse? Spricht jemand (meistens ja)?**
 
 ### Die drei Seiten prüfen
 
@@ -136,9 +136,9 @@ also alle drei Seiten einzeln.
 - Aufgabe: „Der Müller lief die ganze Nacht, / er hat das Kind nach Haus gebracht.“ So geht es über sechs Strophen, doch niemand spricht. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Keine Ballade, denn ohne wörtliche Rede, in der Figuren sprechen, gibt es überhaupt keine Ballade. – Rede ist häufig, aber nicht der einzige Teil. Handlung und Gedichtform sind hier da.
+  - ✗ Keine Ballade, denn ohne wörtliche Rede, in der Figuren sprechen, gibt es überhaupt keine Ballade. – Rede ist häufig, aber nicht Pflicht. Handlung und Gedichtform sind hier da.
   - ✗ Ganz sicher eine Ballade, denn jedes lange Gedicht, das sich reimt, ist eine. – Reime allein reichen nicht. Entscheidend ist auch die Handlung.
-  - ✓ Wahrscheinlich eine Ballade: Sie erzählt in Versen. Rede ist häufig, aber nicht Pflicht. – Richtig: Handlung und Verse sind da. Im Merksatz steht „spricht meist jemand“.
+  - ✓ Wahrscheinlich eine Ballade: Sie erzählt in Versen. Rede ist häufig, aber nicht Pflicht. – Richtig: Handlung und Verse sind da. Gesprochen wird in Balladen nur meistens.
 - Lösung: Wahrscheinlich eine Ballade: Sie erzählt in Versen. Rede ist häufig, aber nicht Pflicht.
 - Erklärung: Prüfe jedes der drei Felder einzeln.
 - Link: [../?via=tutor#nur-reim](../?via=tutor#nur-reim)

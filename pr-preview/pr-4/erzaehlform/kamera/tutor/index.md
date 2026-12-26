@@ -71,7 +71,7 @@ und selbst deuten, das kann spannend sein. Innen und fern erzählt Gefühle nur 
 
 Interaktiv: Die Szene „Der letzte Bus“ in mehreren Fassungen, zum Beispiel von innen: „Ich schämte mich.“ Von außen steht nur da, was man sieht: das Mädchen zieht das Handy aus der Tasche.
 
-Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann zurück auf innen und den Abstand auf fern, die Sicht bleibt innen: Jetzt erzählt die Stimme einen ganzen Winter auf einmal.
+Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann die Sicht zurück auf innen und den Abstand auf fern: Jetzt erzählt die Stimme einen ganzen Winter auf einmal.
 
 ### Kamera einstellen
 

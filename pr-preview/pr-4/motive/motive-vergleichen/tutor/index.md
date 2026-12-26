@@ -67,7 +67,7 @@ Das Motiv ist dasselbe. Der Unterschied liegt darin, **wie** erzählt wird.
 
 ### Laut oder leise erzählt
 
-Dasselbe Motiv kann über **Worte** erzählt werden oder über **Gesten**. Beim Kater rufen und weinen die Figuren,
+Dasselbe Motiv kann über **Worte** erzählt werden oder über **Gesten**. Beim Kater ruft, lacht und weint Frau Berg,
 im „Koffer“ sagen sie wenig: Die Schwester sieht ihn nicht an und schiebt ihm doch den Zucker hin, „so wie früher“.
 Daran siehst du, was zwischen den beiden noch da ist.
 
@@ -96,11 +96,11 @@ Daran siehst du, was zwischen den beiden noch da ist.
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe an Nina belegt, dass nicht gefragt wird: Die Mutter stellt den Teller hin und dreht das Radio leiser. Quelle: [/motive/motive-vergleichen/#regel](../../../motive/motive-vergleichen/#regel)
-  - P2 (Inhalt) Ich habe gesagt, dass das dem „Koffer“ gleicht: Die Schwester sieht ihn nicht an und schiebt den Zucker hin. Quelle: [/motive/motive-vergleichen/#regel](../../../motive/motive-vergleichen/#regel)
-  - P3 (Inhalt) Beim Kater wird gerufen, gelacht und geweint, deshalb passt er weniger. Wer ihn wählt, braucht eine Stelle, die trotzdem gleich ist. Quelle: [/motive/motive-vergleichen/#lesen](../../../motive/motive-vergleichen/#lesen)
-  - P4 (Inhalt) Ich habe einen Unterschied genannt, etwa: Herr Baum war elf Jahre fort, Nina kommt drei Tage zu früh. Quelle: [/motive/motive-vergleichen/#lesen](../../../motive/motive-vergleichen/#lesen)
-- Musterantwort: Zum Beispiel: „Elif, lies sie nach dem ‚Koffer‘. Beide Male kommt jemand heim, Nina ‚kam … zurück‘. Auch hier wird nicht viel gesagt: Die Mutter stellt einen Teller hin, die Schwester schiebt den Zucker herüber. Anders ist, dass Herr Baum elf Jahre weg war, Nina nur ein paar Tage.“ Wer den Kater wählt, muss erklären, was daran ähnlich ist, etwa die Wärme, obwohl dort laut gerufen wird.
+  - P1 (Inhalt) Ich habe an Nina belegt, dass nicht gefragt wird: „Ihre Mutter fragte nichts“, sie stellt nur den Teller hin und dreht das Radio leiser. Quelle: [/motive/motive-vergleichen/#regel](../../../motive/motive-vergleichen/#regel)
+  - P2 (Inhalt) Ich habe eine Gemeinsamkeit mit meiner Geschichte an je einer Stelle gezeigt. Beim „Koffer“ etwa: Die Schwester schiebt wortlos den Zucker hin. Quelle: [/motive/motive-vergleichen/#regel](../../../motive/motive-vergleichen/#regel)
+  - P3 (Inhalt) Ich habe einen Unterschied genannt, etwa: Herr Baum war elf Jahre fort, Nina kommt drei Tage früher zurück. Quelle: [/motive/motive-vergleichen/#lesen](../../../motive/motive-vergleichen/#lesen)
+  - P4 (Inhalt) Wenn ich den Kater gewählt habe, habe ich erklärt, was trotz Rufen, Lachen und Weinen gleich ist. Quelle: [/motive/motive-vergleichen/#lesen](../../../motive/motive-vergleichen/#lesen)
+- Musterantwort: Zum Beispiel: „Elif, lies sie nach dem ‚Koffer‘. Beide Male kommt jemand heim, Nina ‚kam … zurück‘. Auch hier wird nicht viel gesagt: Die Mutter stellt einen Teller hin, die Schwester schiebt den Zucker herüber. Anders ist, dass Herr Baum elf Jahre weg war, Nina nur drei Tage früher als geplant kommt.“ Wer den Kater wählt, muss erklären, was daran ähnlich ist, etwa die Wärme, obwohl dort laut gerufen wird.
 - Tipp der App: Schau, was die Person zu Hause tut, ohne etwas zu sagen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#heimkehr-vergleich](../?via=tutor#heimkehr-vergleich)

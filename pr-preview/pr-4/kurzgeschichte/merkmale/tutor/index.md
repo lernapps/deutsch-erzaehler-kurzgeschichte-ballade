@@ -165,7 +165,7 @@ ein Witz ist ebenfalls kurz.
 - Aufgabe: „Fritzchen kommt zu spät. ‚Warum?‘, fragt die Lehrerin. ‚Auf dem Schild stand: Schule, langsam fahren.‘ Alle lachen.“ Ist das eine Kurzgeschichte?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja, denn der Text ist kurz, hat wenige Figuren und spielt im Alltag einer Schule. – Zwei Merkmale reichen hier nicht. Der Text ist auf eine Pointe zum Lachen gebaut.
+  - ✗ Ja, denn der Text ist kurz, hat wenige Figuren und spielt im Alltag einer Schule. – Diese Merkmale reichen hier nicht. Der Text ist auf eine Pointe zum Lachen gebaut.
   - ✗ Nein, denn in einer Kurzgeschichte darf niemand sprechen. – In Kurzgeschichten wird oft viel gesprochen.
   - ✓ Nein, es ist ein Witz: Am Ende steht eine Pointe, nichts bleibt offen. – Richtig: Kürze und wenige Figuren hat auch ein Witz.
 - Lösung: Nein, es ist ein Witz: Am Ende steht eine Pointe, nichts bleibt offen.
