@@ -20,9 +20,9 @@ blocks:
         material:
           - type: text
             text: |
-              „Wer ist da?“ – „Ich! Lass mich ein,\\
-              der Regen rinnt, ich bin allein.“\\
-              Sie hörte stumm die Stimme an,\\
+              „Wer ist da?“ – „Ich! Lass mich ein,\
+              der Regen rinnt, ich bin allein.“\
+              Sie hörte stumm die Stimme an,\
               dann hat sie leise aufgetan.
         options:
           - text: Ein Gespräch, eine Handlung und Reime
