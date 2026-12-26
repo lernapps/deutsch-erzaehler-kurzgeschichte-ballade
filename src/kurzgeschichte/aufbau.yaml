@@ -1,42 +1,22 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Ohne Einleitung, mit Wendepunkt
-description: Den Aufbau einer Kurzgeschichte erkennen.
+description: Eine Geschichte auf die Erzählkurve legen, fehlende Teile finden und eine zu brave Geschichte zur Kurzgeschichte machen.
 competencies: [kurzgeschichte]
 scope: |
-  Aufbau der Kurzgeschichte: oft ohne Einleitung, Wendepunkt, offenes Ende. Fehlende Teile sind gewollt.
+  Aufbau der Kurzgeschichte: oft ohne Einleitung, mit Wendepunkt und offenem Ende. Die fehlenden Teile sind gewollt und
+  lassen den Leser selbst denken.
 blocks:
+  - type: text
+    text: |
+      Die Merkmale hast du einzeln gesehen. Zwei davon betreffen den **Bau**: der Anfang ohne Einführung und das offene
+      Ende. Wenn du den Bau durchschaust, merkst du beim Lesen, ob dir wirklich etwas fehlt oder ob du gerade selbst
+      weiterdenken sollst, und du kannst so auch selbst schreiben.
   - type: section
     id: einstieg
-    title: Wo ist der Anfang?
-    blocks:
-      - type: single-choice
-        id: fehlt-was
-        text: "Eine Geschichte hört damit auf: „Er stand lange vor der Tür und hob die Hand nicht.“ Was meinst du dazu?"
-        options:
-          - text: Der Schluss wurde vergessen.
-            correct: false
-            info: Ein Autor kann ein Ende bewusst offenlassen. Vergessen ist das nicht.
-          - text: Das Ende ist offen, du sollst selbst weiterdenken.
-            correct: true
-            info: "Richtig: Du erfährst nicht, ob er klingelt."
-          - text: Die Geschichte bricht ab, weil nichts mehr geschehen kann.
-            correct: false
-            info: "Es kann durchaus weitergehen: Er kann klingeln oder umkehren. Gerade das bleibt offen."
-        explanation: Ein offenes Ende ist ein Stilmittel.
-  - type: section
-    id: regel
-    title: Der Aufbau
+    title: Was bleibt auf der Kurve leer?
     blocks:
       - type: text
-        text: |
-          Nach dieser Seite kannst du sagen, **welche Teile in einer Kurzgeschichte fehlen** und **wo der Wendepunkt liegt**.
-
-          Eine Erzählung hat oft Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Die Kurzgeschichte lässt häufig die
-          **Einleitung** weg und endet **offen**. Der **Wendepunkt** liegt, wo sonst oft der Höhepunkt liegt: Ab dort sieht alles anders aus. Er kann ganz am Ende stehen.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
+        text: "Die Erzählkurve kennst du vielleicht schon: Einleitung, Spannungsaufbau, Höhepunkt (in der Kurzgeschichte der Wendepunkt), Schluss. Lege die Sätze aus „Der Anruf“ darauf. Passt alles?"
       - type: vue-component
         component: Erzaehlkurve
         props:
@@ -58,8 +38,8 @@ blocks:
             leer: noch leer
             gelegt: Satz gelegt.
             zurueck: Satz zurückgelegt.
-            falschZone: "„{abschnitt}“ passt nicht zu „{gewaehlt}“. {grund}"
-            falschFolge: "Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Schau auf „{abschnitt}“. {grund}"
+            falschZone: "Dieser Satz passt nicht zu „{gewaehlt}“: {abschnitt} {grund}"
+            falschFolge: "Die Reihenfolge im Spannungsaufbau stimmt noch nicht. Schau auf diesen Satz: {abschnitt} {grund}"
             leereZone: "Bei {zone} fehlt noch ein Satz. {frage}"
             einHoehepunkt: Genau ein Satz gehört zum Wendepunkt.
             unbeantwortet: Lege zuerst alle Sätze.
@@ -94,6 +74,24 @@ blocks:
                 seed: 1,
               },
             ]
+  - type: section
+    id: regel
+    title: Was mit Absicht fehlt
+    blocks:
+      - type: text
+        text: |
+          Zwei Plätze sind leer geblieben. Niemand stellt Finn und Noah vor: Die **Einleitung** fehlt, du bist sofort in der
+          Lage. Und du erfährst nicht, was Finn antwortet: Das **Ende ist offen**. Beides ist kein Versehen. Weil keine
+          Einleitung dir die Figuren erklärt, musst du genau lesen, und weil kein Schluss alles auflöst, denkst du weiter.
+
+          Wo sonst der Höhepunkt liegt, hat die Kurzgeschichte ihren **Wendepunkt**: Ab hier sieht die Figur alles anders,
+          bei „Der Anruf“ mit dem Foto. Der Wendepunkt kann auch ganz am Ende stehen.
+
+          **Merke: Fehlende Einleitung und offenes Ende gehören zum Bau. Sie machen dich zum Mitdenker.**
+  - type: section
+    id: uebung
+    title: Wendepunkt finden und Ende abwägen
+    blocks:
       - type: vue-component
         component: Handlungstreppe
         props:
@@ -130,41 +128,56 @@ blocks:
         id: einleitung
         text: "Welcher Anfang wäre eine Einleitung, wie sie „Der Anruf“ gerade nicht hat?"
         options:
-          - text: "„Und dann klingelte es schon wieder.“"
+          - text: "„Und dann klingelte es schon wieder, gerade als Finn das Handy weglegen wollte.“"
             correct: false
             info: "Das setzt mitten im Geschehen ein."
+          - text: "„Warum antwortete Noah nicht, wo er doch sonst immer sofort zurückschrieb?“"
+            correct: false
+            info: "Eine Frage ohne Vorstellung wirft dich ins Geschehen."
           - text: "„Finn und Noah spielten seit drei Jahren in derselben Mannschaft und gingen in dieselbe Klasse.“"
             correct: true
             info: "Richtig: Figuren und Lage werden vorgestellt, bevor etwas passiert."
-          - text: "„Warum antwortete er nicht?“"
-            correct: false
-            info: "Eine Frage ohne Vorstellung wirft dich ins Geschehen."
         explanation: "Eine Einleitung stellt Figuren, Ort oder Zeit vor."
       - type: single-choice
         id: warum-offen
         text: "Jemand hängt an „Der Anruf“ an: „Finn rief an, die beiden vertrugen sich und lachten.“ Was geht dadurch verloren?"
         options:
-          - text: "Der Wendepunkt, denn das Foto kommt dann nicht mehr vor."
-            correct: false
-            info: "Das Foto steht weiter da. Der angehängte Satz kommt erst danach."
-          - text: "Nichts, denn jede Geschichte braucht so einen Schluss."
-            correct: false
-            info: "Kurzgeschichten kommen oft ohne ausgeführten Schluss aus."
-          - text: "Die offene Frage, was Finn jetzt tut: Du musst nicht mehr selbst darüber nachdenken."
+          - text: "Die offene Frage, was Finn tut: Darüber musst du nicht mehr nachdenken."
             correct: true
             info: "Richtig: Der neue Schluss beantwortet, was vorher offen war."
+          - text: "Der Wendepunkt, denn das Foto spielt dann in der Geschichte keine Rolle mehr."
+            correct: false
+            info: "Das Foto steht weiter da. Der angehängte Satz kommt erst danach."
+          - text: "Nichts, denn jede Geschichte braucht einen Schluss, der alles beantwortet."
+            correct: false
+            info: "Kurzgeschichten kommen oft ohne ausgeführten Schluss aus."
         explanation: "Ein offenes Ende überlässt dir die Deutung."
+  - type: section
+    id: selbst-schreiben
+    title: Für die Schülerzeitung
+    blocks:
       - type: open-task
         id: eigener-anfang
         task: |
-          Schreib vier bis sechs Sätze wie den Kern einer Kurzgeschichte: mittenrein, mit einem Wendepunkt und offenem Ende.
-          Nenne danach den Satz, der dein Wendepunkt ist.
+          Samira reicht für die Rubrik „Kurzgeschichten“ den Text unten ein. Er ist noch keine. Schreib Samira, was sie
+          streichen oder ändern soll und warum, und schlag ihr einen neuen ersten und letzten Satz vor.
+        material:
+          - type: text
+            text: |
+              (ausgedacht) „Lea ist dreizehn, wohnt in der Gartenstraße und hat einen älteren Bruder, Paul. Die beiden
+              streiten oft. Am Samstag fand Lea in Pauls Jacke eine Zugfahrkarte für Montag, nur hin. Beim Abendessen fragte
+              sie ihn danach. Paul erklärte, dass er ein Praktikum macht und am Freitag zurückkommt. Alle lachten, und Lea
+              war froh.“
         points:
-          - { text: "Der erste Satz setzt ohne Einführung ein.", source: /kurzgeschichte/aufbau/#regel }
-          - { text: "Ein Satz ändert, was die Figur weiß oder tut.", source: /kurzgeschichte/aufbau/#regel }
-          - { text: "Der Schluss lässt eine Frage offen.", source: /kurzgeschichte/aufbau/#regel }
+          - text: "Die Vorstellung (Alter, Straße, Streit) soll weg: Der erste Satz steht mitten im Geschehen, etwa damit, dass Lea eine Jacke aufhebt."
+            source: /kurzgeschichte/aufbau/#regel
+          - text: "Der Fund der Fahrkarte ist der Wendepunkt und bleibt: Ab hier sieht Lea ihren Bruder anders."
+            source: /kurzgeschichte/aufbau/#regel
+          - text: "Die Erklärung mit Praktikum und Lachen soll weg, weil sie alles auflöst: Der neue letzte Satz lässt offen, ob Paul zurückkommt."
+            source: /kurzgeschichte/aufbau/#regel
         solution: |
-          Zum Beispiel: „Der Zettel lag immer noch auf dem Tisch. Mama hatte ihn also nicht gelesen. Oder doch? Neben dem
-          Zettel stand jetzt ihre Lieblingstasse, noch warm. Aus dem Flur kamen Schritte.“ Wendepunkt ist der Satz mit der
-          Tasse.
-        hint: Beginne mit einem Gegenstand, der schon da liegt, und lass am Ende jemanden kommen.
+          Zum Beispiel: „Liebe Samira, streich den Anfang über Lea und die Gartenstraße, denn eine Kurzgeschichte
+          beginnt mittendrin. Fang gleich an: ‚Lea hob Pauls Jacke
+          vom Boden auf.‘ Dann rutscht die Fahrkarte heraus, Montag, nur hin. Das ist dein Wendepunkt, lass ihn. Die Erklärung beim Abendessen
+          nimmst du raus, sonst bleibt nichts zum Denken. Als Schluss: ‚Paul schob den Teller weg und sah sie lange an.‘“
+        hint: Frag bei jedem Satz, ob er dem Leser etwas erklärt, was er sich besser selbst erschließt.

@@ -1,14 +1,20 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Ich oder er?
-description: Ich-Erzähler und Er-/Sie-Erzähler unterscheiden und ihre Wirkung beschreiben.
+description: An drei Sätzen über Lena herausfinden, wer erzählt, und wählen, welche Erzählform eine Szene braucht.
 competencies: [erzaehlform]
 scope: |
-  Ich-Erzähler und Er-/Sie-Erzähler unterscheiden, auch bei „ich“ in wörtlicher Rede. Der Ich-Erzähler ist nicht die
-  Autorin oder der Autor. Wirkung beider Formen.
+  Ich-Erzähler und Er-/Sie-Erzähler unterscheiden, auch bei „ich“ in wörtlicher Rede. Der Ich-Erzähler ist eine Figur
+  und nicht die Autorin oder der Autor. Er weiß nur, was er erlebt, hört oder sich denkt. Ein Er-/Sie-Erzähler kann mehr
+  überblicken.
 blocks:
+  - type: text
+    text: |
+      Du weißt: Die Kamera steht in der erzählten Welt. Jetzt kommt es darauf an, **wo** sie dort steht: in einer Figur
+      oder daneben. Das entscheidest du selbst, jedes Mal, wenn du ein Erlebnis aufschreibst, und es ändert, was deine
+      Leser erfahren und wie nah es ihnen geht.
   - type: section
     id: einstieg
-    title: Drei Sätze, eine Szene
+    title: Dreimal „ich“, aber von wem?
     blocks:
       - type: single-choice
         id: wer-erzaehlt
@@ -30,56 +36,14 @@ blocks:
             info: Das „Ich“ in Text 1 ruft Lena in wörtlicher Rede. Erzählt wird mit „rief Lena“.
           - text: In Text 3
             correct: false
-            info: Hier ruft nur Lena „mir“ und „ich“, in Anführungszeichen. Erzählt wird mit „sagte Lena“.
+            info: Hier sagt nur Lena „mir“ und „ich“, in Anführungszeichen. Erzählt wird mit „sagte Lena“.
         explanation: Wer spricht, sagt „ich“. Wer erzählt, erkennst du erst an den Wörtern außerhalb der Anführungszeichen.
-  - type: section
-    id: regel
-    title: Zwei Erzählformen
-    blocks:
-      - type: text
-        text: |
-          Nach dieser Seite kannst du sagen, **in welcher Form erzählt wird** und **was das bewirkt**.
-          Die **Erzählform** beantwortet die Frage: Erzählt jemand als „ich“ oder über „er“ und „sie“?
-
-          - Der **Ich-Erzähler** ist selbst eine Figur der Geschichte und erzählt, was um ihn geschieht.
-          - Der **Er-/Sie-Erzähler** erzählt über andere. Er nennt die Figuren beim Namen oder sagt „er“ und „sie“.
-      - type: note
-        title: Die Probe
-        blocks:
-          - type: text
-            text: |
-              Lass alles weg, was in Anführungszeichen steht. Steht dann noch „ich“ oder „wir“ da, auch als „mich“,
-              „mir“, „mein“, „uns“ oder „unser“? Dann ist es ein Ich-Erzähler. Sonst ein Er-/Sie-Erzähler.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „**Ich** komme gleich“, rief Ole.
-
-              Hier sagt nur Ole „ich“, in wörtlicher Rede. Lässt du die Rede weg, bleibt „rief Ole“. Also: Er-/Sie-Form.
-      - type: text
-        text: |
-          Der Ich-Erzähler ist **nicht** die Autorin oder der Autor. Eine 50-jährige Frau kann eine Geschichte schreiben,
-          in der ein zehnjähriger Junge „ich“ sagt. Sie baut die Kamera. Der Junge ist eine Figur, die sie erfunden hat.
-      - type: single-choice
-        id: ich-und-autorin
-        text: "Die Schriftstellerin Kim Berger ist 52. Ihr Buch beginnt: „Ich bin zehn, und morgen haue ich ab.“ Wer ist „ich“?"
-        options:
-          - text: Kim Berger, so wie sie heute ist
-            correct: false
-            info: Kim Berger ist 52, die Stimme ist zehn. Autorin und Erzählstimme sind zwei verschiedene.
-          - text: Kim Berger, als sie zehn war
-            correct: false
-            info: Vielleicht steckt Erinnertes darin, aber das verrät der Text nicht. Erzählt eine Figur, gilt sie als erfunden.
-          - text: Eine Figur, die Kim Berger erfunden hat
-            correct: true
-            info: "Richtig: Die Ich-Erzählstimme ist eine Figur."
-        explanation: Auch wenn jemand „ich“ sagt, erzählt nicht die Person, die das Buch geschrieben hat.
   - type: section
     id: ausprobieren
     title: Verstell die Kamera
     blocks:
+      - type: text
+        text: "Probier selbst aus, was die Stellung der Kamera ändert. Stell die Form um und achte darauf, welche Wörter sich ändern (sie sind unterstrichen) und was gleich bleibt."
       - type: vue-component
         component: ErzaehlerKameraAnzeige
         props:
@@ -91,30 +55,32 @@ blocks:
         nojs: |
           Die Szene „Der letzte Bus“ in zwei Fassungen: „Ich sah die Rücklichter des Busses um die Ecke biegen.“ (Ich-Form)
           und „Mia sah die Rücklichter des Busses um die Ecke biegen.“ (Er-/Sie-Form).
-      - type: text
-        text: "Stell die Form um. Die geänderten Wörter sind unterstrichen: Namen und Fürwörter. Gedanken und Gefühle bleiben gleich, die Form ändert also nicht, was du über die Figur erfährst."
   - type: section
-    id: wirkung
-    title: Was die Form bewirkt
+    id: regel
+    title: In der Figur oder daneben
     blocks:
-      - type: table
-        caption: Was kann jede Erzählform, und was nicht?
-        header: ["Form", "Wirkung", "Grenze"]
-        rows:
-          - ["Ich-Erzähler", "nah und persönlich", "weiß nur, was er erlebt, hört oder sich denkt"]
-          - ["Er-/Sie-Erzähler", "kann mehr Abstand halten und überblicken", "kann dann weniger vertraut wirken"]
-      - type: example
-        title: Überblicken
-        blocks:
-          - type: text
-            text: |
-              „Mia wartete an der Haltestelle. Zur selben Zeit sah ihre Mutter zu Hause auf die Uhr.“
+      - type: text
+        text: |
+          Du hast es eben gesehen: Nur Namen und Fürwörter haben sich geändert. Die **Erzählform** beantwortet die Frage:
+          Erzählt jemand als „ich“ oder über „er“ und „sie“? Der **Ich-Erzähler** ist selbst eine Figur der Geschichte. Der
+          **Er-/Sie-Erzähler** erzählt über andere.
 
-              So erzählt meist ein Er-/Sie-Erzähler. Mia als Ich-Erzählerin könnte nicht sehen, was zu Hause geschieht.
+          Tückisch ist die wörtliche Rede: In „**Ich** komme gleich“, rief Ole, sagt nur Ole „ich“. Darum lass in Gedanken
+          alles weg, was in Anführungszeichen steht, und auch Gedanken der Figuren („…, dachte sie“). Steht dann noch „ich“ oder „wir“ da, auch als „mich“, „mir“, „mein“
+          oder „unser“, ist es die Ich-Form. Übrig bleibt „rief Ole“, also erzählt hier ein Er-/Sie-Erzähler.
+
+          Die Form ändert auch die Wirkung. Ein Ich-Erzähler klingt nah und persönlich, weiß aber nur, was er selbst erlebt,
+          hört oder sich denkt. Ein Er-/Sie-Erzähler kann Abstand halten und mehr überblicken: „Mia wartete an der
+          Haltestelle. Zur selben Zeit sah ihre Mutter zu Hause auf die Uhr.“ Mia als Ich-Erzählerin könnte das nicht sehen.
+          Und auch ein „ich“ ist eine erfundene Figur, nicht die Autorin oder der Autor.
+
+          **Merke: Lass wörtliche Rede und Gedanken der Figuren weg. Sagt die Stimme dann noch „ich“ oder „wir“, ist es die Ich-Form.**
   - type: section
     id: uebung
-    title: Übung
+    title: Bestimmen und begründen
     blocks:
+      - type: text
+        text: Jetzt liest du Sätze und Szenen selbst und bestimmst die Form.
       - type: vue-component
         component: Sortieren
         props:
@@ -151,6 +117,34 @@ blocks:
           accepted: [{ answer: { "form": "ich" }, seed: 1 }]
           rejected: [{ answer: { "form": "nicht-ich" }, seed: 1 }]
       - type: single-choice
+        id: ich-und-autorin
+        text: "Die Schriftstellerin Kim Berger ist 52. Ihr Buch beginnt: „Ich bin zehn, und morgen haue ich ab.“ Wer ist „ich“?"
+        options:
+          - text: Eine Figur, die Kim Berger erfunden hat
+            correct: true
+            info: "Richtig: Die Ich-Erzählstimme ist eine Figur."
+          - text: Kim Berger, so wie sie heute ist
+            correct: false
+            info: Kim Berger ist 52, die Stimme ist zehn. Autorin und Erzählstimme sind zwei verschiedene.
+          - text: "Kim Berger in der Zeit, als sie selbst zehn war"
+            correct: false
+            info: Vielleicht steckt Erinnertes darin, aber das verrät der Text nicht. Erzählt eine Figur, gilt sie als erfunden.
+        explanation: Auch wenn jemand „ich“ sagt, erzählt nicht die Person, die das Buch geschrieben hat.
+      - type: single-choice
+        id: wer-beobachtet
+        text: "„Ich sah, wie mein Nachbar Paul einen Kürbis unter die Jacke schob. Was er dabei dachte, weiß ich nicht.“ Wer erzählt hier?"
+        options:
+          - text: Paul in der Ich-Form
+            correct: false
+            info: Paul wird von außen beobachtet und „er“ genannt.
+          - text: Eine andere Figur in der Ich-Form
+            correct: true
+            info: "Richtig: Der Ich-Erzähler muss nicht die Hauptfigur sein. Er kann auch zusehen."
+          - text: Ein Er-/Sie-Erzähler, weil es um Paul geht
+            correct: false
+            info: Es geht um Paul, aber die Stimme sagt „Ich sah“ und gehört also selbst dazu.
+        explanation: Entscheidend ist nicht, um wen es geht, sondern ob die erzählende Stimme selbst dazugehört.
+      - type: single-choice
         id: wirkung-begruenden
         text: "Ein Junge sucht seinen Hund. Die Geschichte soll klingen, als vertraue er dir alles an, und du sollst genauso wenig wissen wie er. Welche Wahl und Begründung passt?"
         options:
@@ -167,44 +161,35 @@ blocks:
             correct: true
             info: "Richtig: Die Grenze der Ich-Form wird hier zum Vorteil."
         explanation: Die Form wählt man nach der Wirkung. Nähe und begrenztes Wissen sprechen für die Ich-Form.
-      - type: single-choice
-        id: wer-beobachtet
-        text: "„Ich sah, wie mein Nachbar Paul einen Kürbis unter die Jacke schob. Was er dabei dachte, weiß ich nicht.“ Wer erzählt hier?"
-        options:
-          - text: Paul in der Ich-Form
-            correct: false
-            info: Paul wird von außen beobachtet und „er“ genannt.
-          - text: Eine andere Figur in der Ich-Form
-            correct: true
-            info: "Richtig: Der Ich-Erzähler muss nicht die Hauptfigur sein. Er kann auch zusehen."
-          - text: Ein Er-/Sie-Erzähler, weil es um Paul geht
-            correct: false
-            info: Es geht um Paul, aber die Stimme sagt „Ich sah“ und gehört also selbst dazu.
-        explanation: Entscheidend ist nicht, um wen es geht, sondern ob die erzählende Stimme selbst dazugehört.
   - type: section
     id: selbst-schreiben
-    title: Jetzt du
+    title: Danas Wettbewerbstext
     blocks:
       - type: open-task
         id: umschreiben
         task: |
-          Schreib diese Szene in die Ich-Form um: „Tom öffnete die Tür. In der Küche saß ein Fuchs und las die Zeitung.
-          Tom schloss die Tür wieder.“
-
-          Häng zwei eigene Sätze an. Erkläre danach in einem Satz, was in deiner Fassung anders wirkt als vorher.
+          Deine Freundin Dana schreibt für einen Schreibwettbewerb. Sie will: „Man soll mit Tom mitfiebern und bis zum
+          Ende **nicht** wissen, was in dem Paket ist.“ Ihr Entwurf verrät es aber zu früh. Schreib die Szene für Dana in
+          der Ich-Form um und erkläre ihr in ein bis zwei Sätzen, was du weggelassen hast und warum.
+        material:
+          - type: text
+            text: |
+              (ausgedacht) „Tom stand am Fenster. Herr Yildiz schleppte ein großes Paket ins Haus und musste zweimal
+              absetzen. Hoffentlich merkt der Junge gegenüber nicht, dass da ein Klavierhocker für ihn drin ist, dachte
+              Herr Yildiz. Tom fragte sich, was da so schwer sein konnte.“
         points:
-          - {
-              text: "Außerhalb der wörtlichen Rede sagt die Erzählstimme „ich“.",
-              source: /erzaehlform/ich-oder-er/#regel,
-            }
-          - {
-              text: "Deine zwei neuen Sätze verraten nichts, was die Figur nicht wissen kann.",
-              source: /erzaehlform/ich-oder-er/#wirkung,
-            }
-          - { text: "Deine Erklärung vergleicht beide Fassungen.", source: /erzaehlform/ich-oder-er/#wirkung }
+          - text: "Tom erzählt selbst: Außerhalb der wörtlichen Rede steht „ich“ statt „Tom“."
+            source: /erzaehlform/ich-oder-er/#regel
+          - text: "Der Gedanke von Herrn Yildiz und der Klavierhocker fehlen, denn Tom kann beides nicht wissen."
+            source: /erzaehlform/ich-oder-er/#regel
+          - text: "Geblieben ist, was Tom sehen kann (Paket, schwer, zweimal abgesetzt) und was er sich dabei fragt."
+            source: /erzaehlform/ich-oder-er/#regel
+          - text: "Ich habe Dana erklärt: In der Ich-Form wissen die Leser nicht mehr als Tom, darum rätseln sie mit ihm."
+            source: /erzaehlform/ich-oder-er/#regel
         solution: |
-          Zum Beispiel: „**Ich** öffnete die Tür. In der Küche saß ein Fuchs und las die Zeitung. **Ich** schloss die Tür wieder.
-          Hatte **ich** das wirklich gesehen? Hinter dem Holz hörte **ich** Papier rascheln.“
+          Zum Beispiel: „**Ich** stand am Fenster. Herr Yildiz schleppte ein großes Paket ins Haus und musste zweimal
+          absetzen. Was konnte da so schwer sein? **Ich** drückte die Nase an die Scheibe.“
 
-          Vergleich: Vorher schaute man Tom zu. Jetzt erschrickt man mit ihm, weil er selbst erzählt und zweifelt.
-        hint: Ersetze zuerst jedes „Tom“. Prüfe danach, ob sich auch die Verbformen ändern.
+          An Dana: „Den Gedanken von Herrn Yildiz habe ich gestrichen, weil Tom ihn nicht hören kann. Jetzt wissen die Leser
+          nur so viel wie Tom und rätseln mit ihm.“
+        hint: Frag bei jedem Satz, ob Tom ihn vom Fenster aus sehen, hören oder selbst denken kann.

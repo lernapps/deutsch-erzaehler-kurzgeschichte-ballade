@@ -1,48 +1,49 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wer spricht im Gedicht?
-description: Das lyrische Ich vom Autor unterscheiden.
+description: Das lyrische Ich von der Dichterin oder dem Dichter unterscheiden, auch ohne das Wort „ich“.
 competencies: [lyrisches-ich]
 scope: |
-  Das lyrische Ich (lyrischer Sprecher) ist nicht die Autorin oder der Autor, auch im Gedicht ohne „ich“ spricht jemand.
+  Das lyrische Ich (lyrischer Sprecher) ist die Stimme im Gedicht, nicht einfach die Dichterin oder der Dichter. Auch ein
+  Gedicht ohne „ich“ hat eine Stimme.
 blocks:
+  - type: text
+    text: |
+      In der Ballade sprachen Figuren. In vielen Gedichten spricht nur eine Stimme, und oft sagt sie „ich“. Wie bei
+      Liedtexten heißt das nicht, dass jemand über sein eigenes Leben singt. Wenn du das auseinanderhältst, deutest du
+      Gedichte, ohne dem Menschen etwas anzudichten.
   - type: section
     id: einstieg
-    title: Ein Ich im Gedicht
+    title: Ein Ich, das Regen sammelt
     blocks:
       - type: single-choice
         id: kaktus
         text: "Ein Gedicht beginnt: „Ich bin ein Kaktus und sammle Regen.“ Wer ist „ich“?"
         options:
-          - text: Die Dichterin selbst, so wie sie im Alltag ist
-            correct: false
-            info: "Im Alltag ist sie kein Kaktus. Sprechen tut die Stimme, die sie erfunden hat."
           - text: Eine Sprechstimme, die die Dichterin erfunden hat
             correct: true
             info: "Richtig: Das Ich im Gedicht darf alles sein."
+          - text: "Die Dichterin selbst, die hier aus ihrem eigenen Alltag erzählt"
+            correct: false
+            info: "Im Alltag ist sie kein Kaktus. Sprechen tut die Stimme, die sie erfunden hat."
           - text: Ein echter Kaktus, denn so steht es da
             correct: false
             info: "Gedichte dürfen alles sprechen lassen. Der Kaktus ist die Stimme, aber erfunden."
         explanation: Wie beim Erzählen ist die Stimme im Gedicht eine erfundene.
   - type: section
     id: regel
-    title: Das lyrische Ich
+    title: Die Stimme im Gedicht
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du **das lyrische Ich vom Menschen unterscheiden, der das Gedicht geschrieben hat**.
+          Ein Kaktus kann kein Gedicht schreiben. Jemand hat ihn sprechen lassen. Die Stimme, die im Gedicht spricht, heißt
+          **lyrisches Ich** (auch: lyrischer Sprecher). Sie ist wie die Erzählstimme nicht einfach die Dichterin oder der
+          Dichter. Sie kann „ich“ oder „wir“ sagen, aber auch ganz ohne diese Wörter sprechen.
 
-          Das **lyrische Ich** (auch: lyrischer Sprecher) ist die Stimme, die im Gedicht spricht. Wie die Erzählstimme ist
-          sie nicht einfach die Dichterin oder der Dichter. Sie kann „ich“ oder „wir“ sagen, sie kann aber auch ganz ohne
-          diese Wörter sprechen.
-      - type: note
-        title: Die Probe
-        blocks:
-          - type: text
-            text: |
-              Frage: Steht das im Gedicht, oder weißt du es nur über den Menschen, der es geschrieben hat?
+          Wenn du unsicher bist, frag: **Steht das im Gedicht, oder weißt du es nur über den Menschen, der es geschrieben
+          hat?**
   - type: section
     id: uebung
-    title: Übung
+    title: Trennen
     blocks:
       - type: vue-component
         component: Sortieren
@@ -75,7 +76,7 @@ blocks:
     title: Ein Gedicht ohne „ich“
     blocks:
       - type: text
-        text: "**Der römische Brunnen** von Conrad Ferdinand Meyer"
+        text: "**Der römische Brunnen** von Conrad Ferdinand Meyer. Markiere beim Lesen die Bilder, die du siehst."
       - type: vue-component
         component: TextReader
         props:

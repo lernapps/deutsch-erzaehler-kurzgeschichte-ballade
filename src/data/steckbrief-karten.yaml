@@ -1,6 +1,6 @@
 # Textstellen für den Steckbrief (K-06). Für diese App geschrieben (CC BY 4.0).
 - id: kg-anfang
-  text: "‚Schon wieder kalt‘, sagte er und stellte die Tasse ab."
+  text: "Der erste Satz: ‚Schon wieder kalt‘, sagte er und stellte die Tasse ab."
   zeigt:
     [
       {
@@ -11,27 +11,27 @@
     ]
   unterschied: "Ein Märchen führt erst Zeit und Figur ein, die Kurzgeschichte beginnt mittendrin."
 - id: kg-ende
-  text: "So endet der Text: Sie sah lange auf das Telefon."
+  text: "Die letzten Worte: Sie sah lange auf das Telefon."
   zeigt:
     [
       {
         gattung: kurzgeschichte,
         merkmal: anfang-schluss,
-        grund: "„So endet der Text“, und wie es weitergeht, bleibt offen.",
+        grund: "Es sind „die letzten Worte“, und wie es weitergeht, bleibt offen.",
       },
     ]
   unterschied: "Das Märchen erzählt sein Ende aus, die Kurzgeschichte lässt es oft offen."
 - id: kg-ort
-  text: "Ihm blieben zehn Minuten, dann schloss der Supermarkt an der Ecke."
+  text: "Alles spielt an der Bushaltestelle, in den zehn Minuten vor dem letzten Bus."
   zeigt:
     [
       {
         gattung: kurzgeschichte,
         merkmal: ort-zeit,
-        grund: "„Supermarkt“ und „zehn Minuten“: ein alltäglicher Ort und eine kurze Zeit.",
+        grund: "„Bushaltestelle“ und „zehn Minuten“: ein alltäglicher Ort und eine kurze Zeit.",
       },
     ]
-  unterschied: "Ein Märchen spielt irgendwo und irgendwann, nicht im Supermarkt an der Ecke."
+  unterschied: "Ein Märchen spielt irgendwo und irgendwann, nicht an einer Bushaltestelle."
 - id: kg-figuren
   text: "In der Küche saßen nur Vater und Sohn und schwiegen."
   zeigt:
@@ -159,13 +159,13 @@
   }
 - {
     "id": "v2",
-    "text": "Seit dem Umzug war aus dem stillen Mädchen eine geworden, die alle zum Lachen brachte.",
+    "text": "Nach dem Sommer erkannte keiner Herrn Vogt wieder: Der mürrische Nachbar grüßte jeden und verschenkte Kirschen.",
     "zeigt":
       [
         {
           "gattung": "motive",
           "merkmal": "verwandlung",
-          "grund": "„war … geworden“: Sie ist jetzt jemand anderes als vorher.",
+          "grund": "„erkannte keiner … wieder“: Er ist jetzt ganz anders als vorher.",
         },
       ],
   }

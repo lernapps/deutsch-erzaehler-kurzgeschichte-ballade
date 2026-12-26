@@ -1,63 +1,67 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Signale für Erfundenes
-description: Erkennen, dass ein Text erzählt und erfindet.
+title: Bericht oder Erzählung?
+description: An zwei Texten über denselben Stromausfall Signale finden, die zeigen, dass erzählt und erfunden wird.
 competencies: [fiktionalitaetssignale]
 scope: |
-  Fiktionalitätssignale: Unmögliches, Wissen über Gedanken anderer, typischer Anfang, Gattungsangabe. Ein Signal zeigt,
-  dass erzählt wird, nicht, ob es so passieren könnte.
+  Fiktionalitätssignale: Unmögliches, Wissen über Gedanken, die niemand gesagt hat, typischer Anfang, Gattungsangabe.
+  Ein Signal zeigt, dass erzählt wird, nicht, ob es so passieren könnte. Fehlt ein Signal, beweist das nichts.
 blocks:
+  - type: text
+    text: |
+      Du weißt jetzt: Die Stimme im Text ist nicht der Mensch, der schreibt. Aber woran merkst du, dass eine Stimme
+      erfindet und nicht berichtet? Diese Frage stellt sich, wenn in der Klassengruppe ein Text herumgeht und jemand
+      schreibt: „Krass, ist das wirklich passiert?“
   - type: section
-    id: einstieg
-    title: Kann das sein?
+    id: textpaar
+    title: Ein Stromausfall, zwei Texte
     blocks:
+      - type: table
+        caption: Zwei Texte über denselben Stromausfall (ausgedacht)
+        header: ["Text", "Wortlaut"]
+        rows:
+          - [
+              "A",
+              "Am Dienstagabend fiel im Viertel Nord für 40 Minuten der Strom aus. Ursache war nach Angaben der Stadtwerke ein defektes Kabel.",
+            ]
+          - [
+              "B",
+              "Als das Licht ausging, war Jonas erleichtert. Endlich, dachte er, würde niemand seine Fünf in Mathe sehen. Seine Mutter suchte Kerzen und ahnte nichts.",
+            ]
       - type: single-choice
-        id: was-verraet
-        text: "„Frau Weiß schloss den Laden ab und dachte an das Abendbrot. Ihr Nachbar am Fenster überlegte, ob er sie grüßen sollte.“ Was verrät, dass der Text erzählt und erfindet?"
+        id: textpaar-signal
+        text: "Einer der beiden Texte ist eine Erzählung. Woran sieht man das am deutlichsten?"
         options:
-          - text: Die Stimme weiß, was beide denken.
+          - text: An Text B, denn die Stimme weiß, was Jonas denkt und was die Mutter nicht ahnt.
             correct: true
-            info: "Richtig: In unserer Welt sieht niemand in zwei Köpfe zugleich."
-          - text: Die Geschichte kann gar nicht so passieren.
+            info: "Richtig: Gefragt hat ihn niemand. So etwas weiß nur eine erfundene Stimme."
+          - text: "An der Fünf in Mathe in Text B, denn Noten stehen nie in Berichten."
             correct: false
-            info: Laden abschließen und grüßen sind ganz alltäglich.
-          - text: Im Satz steht das Wort „ich“.
+            info: "Auch ein Bericht kann von Noten handeln. Auf das Thema allein kommt es nicht an."
+          - text: An der Länge von Text A, denn ein Bericht ist immer kürzer als eine Erzählung.
             correct: false
-            info: Hier steht kein „ich“. Außerdem verrät „ich“ allein nichts Erfundenes.
-        explanation: Auch eine wahrscheinliche Geschichte kann erfunden sein. Ein Signal zeigt, dass erzählt wird.
+            info: Berichte können lang sein, Erzählungen kurz. Die Länge sagt nichts.
+        explanation: Text A nennt, was jemand prüfen kann, mit Zeit, Ort und Quelle. Text B schaut in Köpfe.
   - type: section
     id: regel
-    title: Vier Signale
+    title: Was eine erzählende Stimme verrät
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du **Signale nennen**, die zeigen, dass ein Text erzählt und erfindet.
-      - type: table
-        caption: Woran du es merken kannst
-        header: ["Signal", "Beispiel"]
-        rows:
-          - ["Unmögliches", "Ein Stuhl läuft davon."]
-          - ["Gedanken", "„Er fürchtete sich.“"]
-          - ["Anfang", "„Es war einmal …“"]
-          - ["Gattung", "„Roman“ unter dem Titel"]
-      - type: note
-        title: Die Proben
-        blocks:
-          - type: text
-            text: |
-              Kann das in unserer Welt sein? Wer kann wissen, was jemand denkt? Fängt so ein Bericht an? Nennt das Wort
-              eine erzählende Textsorte?
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Das ist ganz normal, das muss wahr sein.“
+          Text B verrät sich, weil er mehr weiß, als ein Mensch wissen kann. Solche Stellen heißen
+          **Fiktionalitätssignale**: Sie zeigen dir, dass erzählt und erfunden wird.
 
-              Falsch: Auch eine Geschichte über den Schulbus kann von vorn bis hinten erfunden sein. Ein fehlendes
-              Signal beweist nichts.
+          Das deutlichste ist **Unmögliches**: Ein Stuhl läuft davon. Ebenso verraten **Gedanken**, die niemand
+          ausgesprochen hat: „Er fürchtete sich insgeheim.“ Ein Bericht darf nur schreiben, was jemand gesehen, gehört oder
+          gesagt bekommen hat. Manchmal verrät schon der **Anfang** die Erzählung („Es war einmal“), und manchmal sagt es die
+          **Gattungsangabe** selbst, etwa „Roman“ unter dem Titel.
+
+          Echte Straßen, Uhrzeiten und alltägliche Dinge sind dagegen kein Beweis: Auch eine Geschichte über den Schulbus
+          kann von vorn bis hinten erfunden sein.
+
+          **Merke: Ein Signal zeigt, dass erzählt wird. Fehlt es, beweist das nichts.**
   - type: section
     id: uebung
-    title: Übung
+    title: Welches Signal?
     blocks:
       - type: vue-component
         component: Sortieren
@@ -94,52 +98,44 @@ blocks:
                 seed: 1,
               },
             ]
-  - type: section
-    id: textpaar
-    title: Ein Ereignis, zwei Texte
-    blocks:
-      - type: table
-        caption: Zwei Texte über denselben Stromausfall
-        header: ["Text", "Wortlaut"]
-        rows:
-          - [
-              "A",
-              "Am Dienstagabend fiel im Viertel Nord für 40 Minuten der Strom aus. Ursache war nach Angaben der Stadtwerke ein defektes Kabel.",
-            ]
-          - [
-              "B",
-              "Als das Licht ausging, war Jonas erleichtert. Endlich, dachte er, würde niemand seine Fünf in Mathe sehen. Seine Mutter suchte Kerzen und ahnte nichts.",
-            ]
       - type: single-choice
-        id: textpaar-signal
-        text: "Text B ist eine Erzählung. Woran sieht man das am deutlichsten?"
+        id: echte-strasse
+        text: "Emil liest eine Geschichte, die am Hauptbahnhof spielt, und sagt: „Den Bahnhof gibt es, also ist sie wahr.“ Was antwortest du?"
         options:
-          - text: An der Fünf in Mathe, denn Noten gehören nicht in Berichte.
-            correct: false
-            info: "Auch ein Bericht kann von Noten handeln. Auf den Inhalt allein kommt es nicht an."
-          - text: An der Länge, denn Berichte sind immer kürzer.
-            correct: false
-            info: Berichte können lang sein, Erzählungen kurz. Die Länge sagt nichts.
-          - text: Die Stimme weiß, was Jonas denkt und was die Mutter nicht ahnt.
+          - text: "Ein echter Ort beweist nichts, denn auch erfundene Geschichten können dort spielen."
             correct: true
-            info: "Richtig: Das kann nur eine erfundene Stimme wissen."
-        explanation: Text A nennt, was jemand prüfen kann, mit Zeit, Ort und Quelle. Text B schaut in Köpfe.
+            info: "Richtig: Ob erzählt wird, zeigt sich daran, was die Stimme wissen kann und was geschieht."
+          - text: "Stimmt, ein Text mit einem echten Ort kann keine erfundene Geschichte sein."
+            correct: false
+            info: "Viele Geschichten spielen an Orten, die es gibt."
+          - text: "Stimmt nur, wenn in der Geschichte auch eine genaue Uhrzeit genannt wird."
+            correct: false
+            info: "Auch eine genaue Uhrzeit kann erfunden sein."
+        explanation: Echte Orte und Zeiten machen eine Geschichte glaubhaft, aber nicht wahr.
+  - type: section
+    id: selbst
+    title: Die Rolltreppe
+    blocks:
       - type: open-task
         id: signale-begruenden
         task: |
-          Schreib zu Text A drei bis vier Sätze, die aus dem Bericht eine Erzählung machen. Nenne danach die Signale, die du
-          eingebaut hast, und erkläre, warum deine Sätze jetzt erzählt und erfunden klingen.
+          In eurer Klassengruppe leitet Noor den Text unten weiter und schreibt: „Ist das wirklich passiert? Die
+          Marktstraße gibt's doch!“ Antworte Noor in drei bis vier Sätzen: Ist das ein Bericht?
+        material:
+          - type: text
+            text: |
+              (ausgedacht) „Gestern um 18 Uhr blieb die Rolltreppe im Kaufhaus an der Marktstraße stehen. Herr Wenzel stand
+              genau in der Mitte und dachte, dass sein Goldfisch zu Hause nun verhungern würde. Die Rolltreppe hatte ein
+              schlechtes Gewissen.“
         points:
-          - { text: "Deine Sätze enthalten mindestens eines der vier Signale.", source: /wer-erzaehlt/signale/#regel }
-          - { text: "Du nennst das Signal beim Namen.", source: /wer-erzaehlt/signale/#regel }
-          - {
-              text: "Du sagst, warum das Signal im Bericht nicht stehen könnte.",
-              source: /wer-erzaehlt/signale/#textpaar,
-            }
+          - text: "Die Rolltreppe mit schlechtem Gewissen ist unmöglich, also wird hier erzählt."
+            source: /wer-erzaehlt/signale/#regel
+          - text: "Was Herr Wenzel denkt, könnte ein Bericht nur wissen, wenn er es gesagt hätte. Davon steht nichts da."
+            source: /wer-erzaehlt/signale/#regel
+          - text: "Die echte Straße und die Uhrzeit beweisen nicht, dass es passiert ist."
+            source: /wer-erzaehlt/signale/#regel
         solution: |
-          Zum Beispiel: „Frau Krüger tastete nach dem Sicherungskasten. Sie hoffte, ihr Sohn werde ihr Zittern nicht sehen.
-          Der Kühlschrank seufzte erleichtert.“
-
-          Signale: Gedanken von anderen („Sie hoffte“) und Unmögliches („Der Kühlschrank seufzte“). Ein Bericht darf nur
-          aufschreiben, was jemand beobachten oder prüfen kann.
-        hint: Lass die Stimme in einen Kopf schauen oder etwas Unmögliches geschehen.
+          Zum Beispiel: „Nein, das ist eine erfundene Geschichte, Noor. Eine Rolltreppe kann kein schlechtes Gewissen haben.
+          Und woher soll der Text wissen, was Herr Wenzel über seinen Goldfisch denkt? Die Marktstraße gibt es, aber das macht
+          die Geschichte nicht wahr.“
+        hint: Suche den Satz, den niemand beobachtet haben kann.

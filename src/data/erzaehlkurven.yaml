@@ -13,7 +13,7 @@
         id: s2,
         zone: spannungsaufbau,
         rang: 2,
-        text: "Seit gestern hatte Noah nicht geantwortet, obwohl sie sonst jeden Abend schrieben.",
+        text: "Er scrollte hoch: Seit gestern war keine Antwort von Noah da.",
         grund: "Der Satz erklärt, warum die Sorge wächst. Es steigt weiter.",
       }
     - {
